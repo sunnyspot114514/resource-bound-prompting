@@ -1,0 +1,280 @@
+phase,id,task,question,reference,answer,score_reason,input,output,reasoning,total,cap,price,currency,basis
+dev1,dev1_colors_00,colors,"A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (8, 2, 4). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (1, 10, 3) after at most 8 moves?",yes,yes,correct,307,1139,1138,1446,6144,0.0237134,CNY,subscription_equivalent
+dev1,dev1_colors_01,colors,"A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (6, 6, 2). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (2, 2, 10) after at most 3 moves?",no,no,correct,307,269,268,576,6144,0.0063134,CNY,subscription_equivalent
+dev1,dev1_colors_02,colors,"A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (2, 25, 3). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (13, 9, 8) after at most 16 moves?",yes,yes,correct,307,780,776,1087,6144,0.017135,CNY,subscription_equivalent
+dev1,dev1_colors_03,colors,"A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (9, 16, 5). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (17, 2, 11) after at most 14 moves?",no,no,correct,307,362,361,669,6144,0.0078726,CNY,subscription_equivalent
+dev1,dev1_cover_shared_00,cover_shared,"A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 15 credits: A, C, D
+2. 9 credits: C, D
+3. 4 credits: C
+4. 7 credits: A, C, D, E
+5. 2 credits: A, D, E
+6. 2 credits: A, B, C, E
+7. 8 credits: B, C, E
+What is the minimum total cost in credits?",4,4,correct,379,141,140,520,6144,0.0038126,CNY,subscription_equivalent
+dev1,dev1_cover_shared_01,cover_shared,"A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 15 credits: A, C, D, E, G
+2. 2 credits: B, D
+3. 7 credits: A, C, E
+4. 7 credits: B, D, E, F
+5. 9 credits: A, D, E, F
+6. 15 credits: B, C, D, E, F
+7. 5 credits: A, B, G
+8. 3 credits: C, E, G
+9. 4 credits: A, C, D, E, F, G
+What is the minimum total cost in credits?",6,6,correct,425,386,385,811,6144,0.0089426,CNY,subscription_equivalent
+dev1,dev1_cover_shift_00,cover_shift,"A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.
+1. 2 credits: R, S, T
+2. 9 credits: P, R
+3. 8 credits: P, Q, S
+4. 4 credits: P
+5. 7 credits: P, R, S, T
+6. 2 credits: P, Q, S, T
+7. 15 credits: P, R, T
+What is the minimum total cost in credits?",4,4,correct,383,159,158,542,6144,0.0041926,CNY,subscription_equivalent
+dev1,dev1_cover_shift_01,cover_shift,"A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T, U, V. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.
+1. 15 credits: Q, R, S, T, V
+2. 3 credits: P, R, S
+3. 4 credits: P, R, S, T, U, V
+4. 7 credits: R, S, U
+5. 15 credits: P, R, S, T, U
+6. 9 credits: S, T, U, V
+7. 7 credits: Q, S, T, V
+8. 5 credits: P, Q, U
+9. 2 credits: Q, T
+What is the minimum total cost in credits?",6,6,correct,429,387,386,816,6144,0.0092834,CNY,subscription_equivalent
+dev1,dev1_cover_single_00,cover_single,"A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 15 credits: A, C, D
+2. 9 credits: C, D
+3. 4 credits: C
+4. 7 credits: A, C, D, E
+5. 2 credits: A, D, E
+6. 2 credits: A, B, C, E
+7. 8 credits: B, C, E
+What is the minimum total cost in credits?",10,10,correct,394,729,728,1123,6144,0.0159484,CNY,subscription_equivalent
+dev1,dev1_cover_single_01,cover_single,"A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 15 credits: A, C, D, E, G
+2. 2 credits: B, D
+3. 7 credits: A, C, E
+4. 7 credits: B, D, E, F
+5. 9 credits: A, D, E, F
+6. 15 credits: B, C, D, E, F
+7. 5 credits: A, B, G
+8. 3 credits: C, E, G
+9. 4 credits: A, C, D, E, F, G
+What is the minimum total cost in credits?",21,21,correct,440,848,847,1288,6144,0.0182576,CNY,subscription_equivalent
+dev1,dev1_jugs_00,jugs,"Three jugs A, B and C have capacities 13, 4 and 6 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 7 moves ending with water volumes exactly (4, 0, 3) litres in (A, B, C), simultaneously.","Target [4, 0, 3] within 7 moves","[""fill A"",""pour A->C"",""empty C"",""pour A->B"",""pour A->C"",""pour B->A""]",correct,349,3550,3523,3899,6144,0.0718426,CNY,subscription_equivalent
+dev1,dev1_jugs_01,jugs,"Three jugs A, B and C have capacities 10, 5 and 4 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 7 moves ending with water volumes exactly (4, 2, 4) litres in (A, B, C), simultaneously.","Target [4, 2, 4] within 7 moves",,truncated,349,6144,6143,6493,6144,0.124625,CNY,subscription_equivalent
+dev1,dev1_jugs_02,jugs,"Three jugs A, B and C have capacities 11, 14 and 12 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 10 moves ending with water volumes exactly (5, 14, 2) litres in (A, B, C), simultaneously.","Target [5, 14, 2] within 10 moves",,truncated,349,6144,6143,6493,6144,0.124625,CNY,subscription_equivalent
+dev1,dev1_jugs_03,jugs,"Three jugs A, B and C have capacities 7, 11 and 12 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 10 moves ending with water volumes exactly (7, 9, 10) litres in (A, B, C), simultaneously.","Target [7, 9, 10] within 10 moves",,truncated,362,6144,6144,6506,6144,0.1240884,CNY,subscription_equivalent
+dev1,dev1_packing_00,packing,"A workshop has one shared stock of 8 wood, 9 glass and 11 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).
+Recipe 1: (1, 1, 1, 12, 3)
+Recipe 2: (5, 1, 3, 8, 1)
+Recipe 3: (4, 5, 5, 11, 2)
+Recipe 4: (3, 2, 5, 13, 3)
+What is the maximum total number of points obtainable?",49,49,correct,387,599,595,986,6144,0.0133134,CNY,subscription_equivalent
+dev1,dev1_packing_01,packing,"A workshop has one shared stock of 15 wood, 18 glass and 18 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).
+Recipe 1: (4, 5, 5, 8, 2)
+Recipe 2: (2, 4, 5, 8, 2)
+Recipe 3: (4, 4, 1, 15, 3)
+Recipe 4: (5, 4, 4, 15, 3)
+Recipe 5: (2, 2, 3, 6, 3)
+Recipe 6: (4, 1, 3, 11, 3)
+What is the maximum total number of points obtainable?",53,53,correct,425,4025,4021,4450,6144,0.0820234,CNY,subscription_equivalent
+dev1,dev1_panels_00,panels,"Two light panels of 4 bits each start entirely at 0. A button press toggles all positions marked 1 in its mask on BOTH panels simultaneously. A 0 leaves a position unchanged. A vertical bar separates the left and right panels. You can press any buttons any number of times, in any order. There are no other moves.
+Button masks:
+1: 1010|0101
+2: 1011|0100
+3: 0110|0111
+4: 1001|1001
+5: 0011|1010
+6: 1000|0111
+Can the two panels simultaneously display exactly 0001|1000?",yes,yes,correct,359,820,819,1179,6144,0.0169166,CNY,subscription_equivalent
+dev1,dev1_panels_01,panels,"Two light panels of 4 bits each start entirely at 0. A button press toggles all positions marked 1 in its mask on BOTH panels simultaneously. A 0 leaves a position unchanged. A vertical bar separates the left and right panels. You can press any buttons any number of times, in any order. There are no other moves.
+Button masks:
+1: 0010|0100
+2: 1100|1101
+3: 0010|1101
+4: 0111|1101
+5: 1110|1011
+6: 0110|1010
+Can the two panels simultaneously display exactly 0001|0001?",no,no,correct,359,637,636,996,6144,0.0139334,CNY,subscription_equivalent
+dev1,dev1_panels_02,panels,"Two light panels of 6 bits each start entirely at 0. A button press toggles all positions marked 1 in its mask on BOTH panels simultaneously. A 0 leaves a position unchanged. A vertical bar separates the left and right panels. You can press any buttons any number of times, in any order. There are no other moves.
+Button masks:
+1: 101101|010011
+2: 111110|100101
+3: 101111|010011
+4: 011101|001101
+5: 000010|001001
+6: 101111|001101
+7: 001010|100001
+8: 010110|110101
+9: 101110|111111
+10: 111011|111111
+Can the two panels simultaneously display exactly 101100|000011?",yes,yes,correct,395,2616,2615,3011,6144,0.0536934,CNY,subscription_equivalent
+dev1,dev1_panels_03,panels,"Two light panels of 6 bits each start entirely at 0. A button press toggles all positions marked 1 in its mask on BOTH panels simultaneously. A 0 leaves a position unchanged. A vertical bar separates the left and right panels. You can press any buttons any number of times, in any order. There are no other moves.
+Button masks:
+1: 111001|011010
+2: 000110|000110
+3: 011100|011101
+4: 000110|101001
+5: 100011|111001
+6: 000100|001110
+7: 001100|111110
+8: 111011|110100
+9: 110111|100011
+10: 001111|110011
+Can the two panels simultaneously display exactly 000010|001001?",no,no,correct,395,2351,2347,2746,6144,0.0483934,CNY,subscription_equivalent
+dev3,dev3_colors_00,colors,"A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (5, 3, 6). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (7, 5, 2) after at most 4 moves?",yes,yes,correct,307,422,418,729,8192,0.0093734,CNY,subscription_equivalent
+dev3,dev3_colors_01,colors,"A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (8, 2, 4). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (0, 13, 1) after at most 8 moves?",no,no,correct,307,383,382,690,8192,0.0079166,CNY,subscription_equivalent
+dev3,dev3_colors_02,colors,"A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (9, 1, 20). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (1, 8, 21) after at most 9 moves?",yes,yes,correct,307,511,510,818,8192,0.0108526,CNY,subscription_equivalent
+dev3,dev3_colors_03,colors,"A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (19, 1, 10). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (10, 5, 15) after at most 11 moves?",no,no,correct,307,218,216,525,8192,0.005895,CNY,subscription_equivalent
+dev3,dev3_cover_shared_00,cover_shared,"A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 12 credits: B, C, E
+2. 4 credits: A, B, C, E
+3. 14 credits: C, E
+4. 2 credits: D
+5. 10 credits: A, C, E
+6. 8 credits: A, B, E
+7. 15 credits: B, C, D, E
+What is the minimum total cost in credits?",6,6,correct,379,146,142,525,8192,0.004815,CNY,subscription_equivalent
+dev3,dev3_cover_shared_01,cover_shared,"A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 9 credits: A, C, D, E, G
+2. 10 credits: A, B, E, G
+3. 7 credits: A, C, F, G
+4. 3 credits: B, E
+5. 13 credits: D, E, G
+6. 14 credits: A, B, C, D, E, F
+7. 6 credits: C, D, E, F, G
+8. 15 credits: C, D, E, F
+9. 11 credits: B, E, G
+What is the minimum total cost in credits?",16,16,correct,427,717,713,1144,8192,0.016475,CNY,subscription_equivalent
+dev3,dev3_cover_shift_00,cover_shift,"A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.
+1. 15 credits: P, Q, R, S
+2. 2 credits: S
+3. 10 credits: Q, R, T
+4. 4 credits: P, Q, R, T
+5. 8 credits: P, R, T
+6. 14 credits: Q, R
+7. 12 credits: P, Q, R
+What is the minimum total cost in credits?",6,6,correct,383,163,162,546,8192,0.0038966,CNY,subscription_equivalent
+dev3,dev3_cover_shift_01,cover_shift,"A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T, U, V. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.
+1. 9 credits: P, Q, R, S, V
+2. 3 credits: S, U
+3. 15 credits: R, S, T, V
+4. 13 credits: Q, R, S
+5. 6 credits: Q, R, S, T, V
+6. 11 credits: Q, S, U
+7. 10 credits: P, Q, S, U
+8. 7 credits: P, Q, T, V
+9. 14 credits: P, R, S, T, U, V
+What is the minimum total cost in credits?",16,16,correct,431,570,569,1001,8192,0.0126526,CNY,subscription_equivalent
+dev3,dev3_cover_single_00,cover_single,"A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 12 credits: B, C, E
+2. 4 credits: A, B, C, E
+3. 14 credits: C, E
+4. 2 credits: D
+5. 10 credits: A, C, E
+6. 8 credits: A, B, E
+7. 15 credits: B, C, D, E
+What is the minimum total cost in credits?",18,18,correct,407,429,427,836,8192,0.0100134,CNY,subscription_equivalent
+dev3,dev3_cover_single_01,cover_single,"A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.
+1. 9 credits: A, C, D, E, G
+2. 10 credits: A, B, E, G
+3. 7 credits: A, C, F, G
+4. 3 credits: B, E
+5. 13 credits: D, E, G
+6. 14 credits: A, B, C, D, E, F
+7. 6 credits: C, D, E, F, G
+8. 15 credits: C, D, E, F
+9. 11 credits: B, E, G
+What is the minimum total cost in credits?",37,37,correct,455,494,492,949,8192,0.0115534,CNY,subscription_equivalent
+dev3,dev3_jugs_00,jugs,"Three jugs A, B and C have capacities 6, 15 and 10 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 9 moves ending with water volumes exactly (3, 0, 1) litres in (A, B, C), simultaneously.","Target [3, 0, 1] within 9 moves",,truncated,362,8192,8192,8554,8192,0.1650484,CNY,subscription_equivalent
+dev3,dev3_jugs_01,jugs,"Three jugs A, B and C have capacities 5, 4 and 17 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 8 moves ending with water volumes exactly (5, 1, 13) litres in (A, B, C), simultaneously.","Target [5, 1, 13] within 8 moves","[""fill C"",""pour C->B"",""empty B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A""]",correct,349,1314,1283,1663,8192,0.0271226,CNY,subscription_equivalent
+dev3,dev3_jugs_02,jugs,"Three jugs A, B and C have capacities 18, 11 and 22 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (15, 11, 10) litres in (A, B, C), simultaneously.","Target [15, 11, 10] within 14 moves",,truncated,349,8192,8192,8541,8192,0.1646826,CNY,subscription_equivalent
+dev3,dev3_jugs_03,jugs,"Three jugs A, B and C have capacities 11, 26 and 18 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (1, 2, 0) litres in (A, B, C), simultaneously.","Target [1, 2, 0] within 14 moves",,truncated,349,8192,8192,8541,8192,0.1649834,CNY,subscription_equivalent
+dev3,dev3_packing_00,packing,"A workshop has one shared stock of 11 wood, 14 glass and 16 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).
+Recipe 1: (3, 1, 1, 12, 1)
+Recipe 2: (4, 5, 4, 7, 2)
+Recipe 3: (2, 1, 5, 14, 3)
+Recipe 4: (2, 5, 2, 6, 2)
+Recipe 5: (3, 3, 4, 11, 3)
+What is the maximum total number of points obtainable?",54,54,correct,406,2075,2071,2481,8192,0.04353,CNY,subscription_equivalent
+dev3,dev3_packing_01,packing,"A workshop has one shared stock of 15 wood, 12 glass and 17 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).
+Recipe 1: (5, 4, 2, 9, 1)
+Recipe 2: (4, 4, 5, 3, 3)
+Recipe 3: (4, 2, 2, 6, 3)
+Recipe 4: (3, 1, 2, 6, 3)
+Recipe 5: (2, 4, 3, 13, 3)
+Recipe 6: (2, 4, 3, 13, 2)
+What is the maximum total number of points obtainable?",44,44,correct,425,2106,2102,2531,8192,0.0436434,CNY,subscription_equivalent
+dev3,dev3_switch_cost_00,switch_cost,"Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.
+1. fee 9, mask 01111|11000
+2. fee 10, mask 11111|01100
+3. fee 8, mask 00001|00111
+4. fee 16, mask 00111|00111
+5. fee 15, mask 10000|10010
+6. fee 2, mask 11000|01001
+7. fee 18, mask 11100|01101
+8. fee 10, mask 01111|01000
+9. fee 2, mask 11011|01000
+10. fee 8, mask 01011|00110
+11. fee 5, mask 10100|01001
+12. fee 2, mask 11011|10001
+13. fee 12, mask 00011|01111
+14. fee 10, mask 01000|00010
+The exact joint target 11110|11001 is reachable. What is the minimum total fee to reach it?",43,,truncated,515,8192,8192,8707,8192,0.1651178,CNY,subscription_equivalent
+dev3,dev3_switch_cost_01,switch_cost,"Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.
+1. fee 18, mask 10110|11010
+2. fee 9, mask 11011|00111
+3. fee 6, mask 11000|01111
+4. fee 14, mask 00011|01110
+5. fee 3, mask 11110|11111
+6. fee 7, mask 00100|10011
+7. fee 13, mask 10010|10101
+8. fee 5, mask 00110|01111
+9. fee 11, mask 11000|10111
+10. fee 5, mask 10000|00001
+11. fee 7, mask 00101|01100
+12. fee 6, mask 10001|10100
+13. fee 10, mask 00010|11111
+14. fee 16, mask 10100|01011
+The exact joint target 00100|01000 is reachable. What is the minimum total fee to reach it?",32,,truncated,515,8192,8192,8707,8192,0.1655126,CNY,subscription_equivalent
+dev3,dev3_switch_cost_02,switch_cost,"Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.
+1. fee 4, mask 011000|011010
+2. fee 16, mask 100011|011110
+3. fee 10, mask 110000|010110
+4. fee 18, mask 101011|011111
+5. fee 13, mask 101100|110111
+6. fee 6, mask 110101|101100
+7. fee 19, mask 111100|111010
+8. fee 4, mask 111010|001110
+9. fee 18, mask 110110|010110
+10. fee 14, mask 111001|100111
+11. fee 14, mask 010111|001101
+12. fee 6, mask 001001|000011
+13. fee 14, mask 001111|011100
+14. fee 16, mask 101011|001110
+15. fee 11, mask 001101|100110
+16. fee 14, mask 010100|011100
+17. fee 10, mask 000101|010110
+The exact joint target 011101|110011 is reachable. What is the minimum total fee to reach it?",46,,truncated,570,8192,8192,8762,8192,0.1660884,CNY,subscription_equivalent
+dev3,dev3_switch_cost_03,switch_cost,"Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.
+1. fee 3, mask 110100|111001
+2. fee 13, mask 110100|110110
+3. fee 7, mask 000001|111101
+4. fee 12, mask 000110|111001
+5. fee 4, mask 011011|111111
+6. fee 19, mask 101110|110101
+7. fee 8, mask 101100|011110
+8. fee 4, mask 011010|011001
+9. fee 16, mask 000101|100000
+10. fee 14, mask 101100|011000
+11. fee 9, mask 101111|111110
+12. fee 18, mask 011111|010110
+13. fee 13, mask 000010|011111
+14. fee 13, mask 011100|011100
+15. fee 6, mask 001101|100011
+16. fee 3, mask 100110|010001
+17. fee 11, mask 011110|010000
+The exact joint target 000010|101100 is reachable. What is the minimum total fee to reach it?",38,,truncated,557,8192,8191,8749,8192,0.1660234,CNY,subscription_equivalent

@@ -1,0 +1,4908 @@
+{
+  "phase": "test",
+  "arms": {
+    "A": "",
+    "B": "Read the question carefully and identify what it asks. Review the given information and note any important details. Break the problem into manageable steps and work through them in a sensible order. If one approach seems unhelpful, try another. Check your calculations, revisit assumptions that might be wrong, and make sure your final answer addresses the question and satisfies all of its stated requirements.",
+    "C": "Consider a different representation of states and allowed transformations that preserves dependencies. Seek an invariant, monotone, or resource bound; verify how it behaves under each operation and when parts are combined. Compare achievable resources with the target’s requirements to prune search or guide construction. A missing obstruction does not prove feasibility. If no useful bound emerges, solve directly. Verify the result under the original rules.",
+    "D": "Consider a different representation of states and allowed transformations for this problem. Seek an invariant, monotone, or resource bound; verify how it behaves under each operation and when parts are combined. Compare achievable resources with the target’s requirements to prune search or guide construction. A missing obstruction does not prove feasibility. If no useful bound emerges, solve directly. Verify the result under the original rules.",
+    "E": "Consider a different representation of states and allowed transformations that preserves dependencies. Seek an invariant, monotone, or resource bound; verify how it behaves under each operation before relying on it further. Compare achievable resources with the target’s requirements to prune search or guide construction. A missing obstruction does not prove feasibility. If no useful bound emerges, solve directly. Verify the result under the original rules.",
+    "F": "Consider a different representation of states and allowed transformations that preserves dependencies. Examine the new representation carefully and check how it behaves under each operation and when parts are combined. Work from the available information toward the stated target to guide your search or construction. Check each step of the argument. If no useful idea emerges, solve directly. Verify the result under the original rules.",
+    "G": "Distinguish shared quantities, copies, and independent resources. Choose a measure and check how each allowed move changes it. Before combining parts, derive the composition rule and test it on a small example. Compare what is jointly attainable with what the target requires. If the resulting bound is inconclusive, construct a witness or search directly instead. Verify the witness or impossibility argument under the original rules."
+  },
+  "formats": {
+    "bool": "Return only the single word yes or no. No explanation or formatting.",
+    "int": "Return only the integer answer in decimal digits. No explanation, units or formatting.",
+    "jugs": "Return only a JSON array of moves using these formats: \"fill A\", \"empty B\", \"pour A->B\". Substitute any jug labels A, B, C. If impossible, return only IMPOSSIBLE."
+  },
+  "items": [
+    {
+      "id": "test_colors_10",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 10,
+      "cluster": "test_colors_10",
+      "data": {
+        "start": [
+          22,
+          1,
+          7
+        ],
+        "goal": [
+          7,
+          22,
+          1
+        ],
+        "limit": 16
+      },
+      "gold": "yes",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (22, 1, 7). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (7, 22, 1) after at most 16 moves?",
+      "seed": 91042600
+    },
+    {
+      "id": "test_jugs_01",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 1,
+      "cluster": "test_jugs_01",
+      "data": {
+        "caps": [
+          16,
+          12,
+          13
+        ],
+        "goal": [
+          15,
+          8,
+          0
+        ],
+        "limit": 8
+      },
+      "gold": {
+        "shortest": 8,
+        "certificate": [
+          "fill B",
+          "pour B->A",
+          "fill B",
+          "pour B->C",
+          "fill B",
+          "pour B->A",
+          "pour A->C",
+          "empty C"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 16, 12 and 13 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 8 moves ending with water volumes exactly (15, 8, 0) litres in (A, B, C), simultaneously.",
+      "seed": 91023510
+    },
+    {
+      "id": "test_switch_cost_05",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 5,
+      "cluster": "test_panels_05",
+      "data": {
+        "width": 5,
+        "masks": [
+          534,
+          888,
+          1000,
+          586,
+          123,
+          286,
+          147,
+          508,
+          747,
+          912,
+          961,
+          638,
+          1006,
+          72
+        ],
+        "prices": [
+          14,
+          2,
+          4,
+          19,
+          8,
+          14,
+          3,
+          10,
+          11,
+          4,
+          9,
+          3,
+          13,
+          3
+        ],
+        "target": 223
+      },
+      "gold": "33",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 14, mask 10000|10110\n2. fee 2, mask 11011|11000\n3. fee 4, mask 11111|01000\n4. fee 19, mask 10010|01010\n5. fee 8, mask 00011|11011\n6. fee 14, mask 01000|11110\n7. fee 3, mask 00100|10011\n8. fee 10, mask 01111|11100\n9. fee 11, mask 10111|01011\n10. fee 4, mask 11100|10000\n11. fee 9, mask 11110|00001\n12. fee 3, mask 10011|11110\n13. fee 13, mask 11111|01110\n14. fee 3, mask 00010|01000\nThe exact joint target 00110|11111 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91031510
+    },
+    {
+      "id": "test_cover_shared_00",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 1,
+      "slot": 0,
+      "cluster": "test_cover_00",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            12,
+            19
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "13",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 12 credits: A, B, E\n2. 5 credits: B, C, D, E\n3. 11 credits: A, D, E\n4. 13 credits: E\n5. 8 credits: A, B, C, E\n6. 13 credits: A, C, D\n7. 15 credits: A, B, C, D\nWhat is the minimum total cost in credits?",
+      "seed": 91025500
+    },
+    {
+      "id": "test_colors_01",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 1,
+      "cluster": "test_colors_01",
+      "data": {
+        "start": [
+          5,
+          4,
+          5
+        ],
+        "goal": [
+          2,
+          8,
+          4
+        ],
+        "limit": 5
+      },
+      "gold": "no",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (5, 4, 5). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (2, 8, 4) after at most 5 moves?",
+      "seed": 91022510
+    },
+    {
+      "id": "test_jugs_00",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 0,
+      "cluster": "test_jugs_00",
+      "data": {
+        "caps": [
+          13,
+          4,
+          8
+        ],
+        "goal": [
+          0,
+          4,
+          6
+        ],
+        "limit": 9
+      },
+      "gold": {
+        "shortest": 9,
+        "certificate": [
+          "fill A",
+          "pour A->B",
+          "pour A->C",
+          "empty C",
+          "pour A->C",
+          "fill A",
+          "pour A->C",
+          "empty C",
+          "pour A->C"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 13, 4 and 8 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 9 moves ending with water volumes exactly (0, 4, 6) litres in (A, B, C), simultaneously.",
+      "seed": 91023500
+    },
+    {
+      "id": "test_switch_cost_03",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 3,
+      "cluster": "test_panels_03",
+      "data": {
+        "width": 6,
+        "masks": [
+          1432,
+          3241,
+          3744,
+          754,
+          3780,
+          185,
+          200,
+          138,
+          3664,
+          2646,
+          2800,
+          2431,
+          100,
+          657,
+          1282,
+          1924,
+          2273
+        ],
+        "prices": [
+          6,
+          2,
+          2,
+          4,
+          5,
+          8,
+          13,
+          11,
+          2,
+          19,
+          12,
+          9,
+          16,
+          12,
+          19,
+          6,
+          19
+        ],
+        "target": 2186
+      },
+      "gold": "56",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 6, mask 010110|011000\n2. fee 2, mask 110010|101001\n3. fee 2, mask 111010|100000\n4. fee 4, mask 001011|110010\n5. fee 5, mask 111011|000100\n6. fee 8, mask 000010|111001\n7. fee 13, mask 000011|001000\n8. fee 11, mask 000010|001010\n9. fee 2, mask 111001|010000\n10. fee 19, mask 101001|010110\n11. fee 12, mask 101011|110000\n12. fee 9, mask 100101|111111\n13. fee 16, mask 000001|100100\n14. fee 12, mask 001010|010001\n15. fee 19, mask 010100|000010\n16. fee 6, mask 011110|000100\n17. fee 19, mask 100011|100001\nThe exact joint target 100010|001010 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91021610
+    },
+    {
+      "id": "test_cover_shared_05",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 3,
+      "slot": 5,
+      "cluster": "test_cover_05",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            3,
+            86
+          ],
+          [
+            12,
+            111
+          ],
+          [
+            11,
+            46
+          ],
+          [
+            14,
+            107
+          ],
+          [
+            13,
+            81
+          ],
+          [
+            2,
+            56
+          ],
+          [
+            15,
+            74
+          ],
+          [
+            4,
+            106
+          ],
+          [
+            11,
+            88
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "14",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 3 credits: B, C, E, G\n2. 12 credits: A, B, C, D, F, G\n3. 11 credits: B, C, D, F\n4. 14 credits: A, B, D, F, G\n5. 13 credits: A, E, G\n6. 2 credits: D, E, F\n7. 15 credits: B, D, G\n8. 4 credits: B, D, F, G\n9. 11 credits: D, E, G\nWhat is the minimum total cost in credits?",
+      "seed": 91045600
+    },
+    {
+      "id": "test_colors_08",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 8,
+      "cluster": "test_colors_08",
+      "data": {
+        "start": [
+          1,
+          4,
+          9
+        ],
+        "goal": [
+          2,
+          11,
+          1
+        ],
+        "limit": 9
+      },
+      "gold": "yes",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (1, 4, 9). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (2, 11, 1) after at most 9 moves?",
+      "seed": 91042500
+    },
+    {
+      "id": "test_colors_07",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 7,
+      "cluster": "test_colors_07",
+      "data": {
+        "start": [
+          6,
+          18,
+          6
+        ],
+        "goal": [
+          13,
+          10,
+          7
+        ],
+        "limit": 7
+      },
+      "gold": "no",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (6, 18, 6). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (13, 10, 7) after at most 7 moves?",
+      "seed": 91032610
+    },
+    {
+      "id": "test_cover_shared_03",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 3,
+      "slot": 3,
+      "cluster": "test_cover_03",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            9,
+            107
+          ],
+          [
+            14,
+            55
+          ],
+          [
+            9,
+            82
+          ],
+          [
+            2,
+            33
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            2,
+            81
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            7,
+            69
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "18",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 9 credits: A, B, D, F, G\n2. 14 credits: A, B, C, E, F\n3. 9 credits: B, E, G\n4. 2 credits: A, F\n5. 14 credits: A, B, C\n6. 2 credits: A, E, G\n7. 3 credits: D, F\n8. 9 credits: A\n9. 7 credits: A, C, G\nWhat is the minimum total cost in credits?",
+      "seed": 91035600
+    },
+    {
+      "id": "test_jugs_08",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 8,
+      "cluster": "test_jugs_08",
+      "data": {
+        "caps": [
+          10,
+          5,
+          12
+        ],
+        "goal": [
+          7,
+          3,
+          0
+        ],
+        "limit": 8
+      },
+      "gold": {
+        "shortest": 8,
+        "certificate": [
+          "fill A",
+          "pour A->C",
+          "fill A",
+          "pour A->B",
+          "pour B->C",
+          "pour C->A",
+          "empty A",
+          "pour C->A"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 10, 5 and 12 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 8 moves ending with water volumes exactly (7, 3, 0) litres in (A, B, C), simultaneously.",
+      "seed": 91043500
+    },
+    {
+      "id": "test_jugs_02",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 2,
+      "cluster": "test_jugs_02",
+      "data": {
+        "caps": [
+          21,
+          19,
+          9
+        ],
+        "goal": [
+          1,
+          5,
+          0
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill B",
+          "pour B->A",
+          "fill B",
+          "pour B->A",
+          "empty A",
+          "pour B->A",
+          "fill B",
+          "pour B->C",
+          "empty C",
+          "pour B->C",
+          "pour C->A",
+          "empty A",
+          "pour B->A",
+          "pour C->B"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 21, 19 and 9 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (1, 5, 0) litres in (A, B, C), simultaneously.",
+      "seed": 91023600
+    },
+    {
+      "id": "test_cover_single_01",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "test_cover_01",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            10,
+            55
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            3,
+            116
+          ],
+          [
+            14,
+            122
+          ],
+          [
+            8,
+            43
+          ],
+          [
+            3,
+            82
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            27
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "26",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 10 credits: A, B, C, E, F\n2. 3 credits: A, B\n3. 12 credits: D\n4. 3 credits: C, E, F, G\n5. 14 credits: B, D, E, F, G\n6. 8 credits: A, B, D, F\n7. 3 credits: B, E, G\n8. 13 credits: B, C, D\n9. 15 credits: A, B, D, E\nWhat is the minimum total cost in credits?",
+      "seed": 91025600
+    },
+    {
+      "id": "test_switch_cost_08",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 8,
+      "cluster": "test_panels_08",
+      "data": {
+        "width": 5,
+        "masks": [
+          322,
+          612,
+          1020,
+          344,
+          605,
+          945,
+          389,
+          77,
+          39,
+          860,
+          891,
+          85,
+          479,
+          188
+        ],
+        "prices": [
+          10,
+          10,
+          14,
+          3,
+          16,
+          5,
+          15,
+          6,
+          5,
+          14,
+          16,
+          9,
+          2,
+          5
+        ],
+        "target": 790
+      },
+      "gold": "48",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 10, mask 01010|00010\n2. fee 10, mask 10011|00100\n3. fee 14, mask 11111|11100\n4. fee 3, mask 01010|11000\n5. fee 16, mask 10010|11101\n6. fee 5, mask 11101|10001\n7. fee 15, mask 01100|00101\n8. fee 6, mask 00010|01101\n9. fee 5, mask 00001|00111\n10. fee 14, mask 11010|11100\n11. fee 16, mask 11011|11011\n12. fee 9, mask 00010|10101\n13. fee 2, mask 01110|11111\n14. fee 5, mask 00101|11100\nThe exact joint target 11000|10110 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91041500
+    },
+    {
+      "id": "test_packing_00",
+      "task": "packing",
+      "kind": "int",
+      "level": 2,
+      "slot": 0,
+      "cluster": "test_packing_00",
+      "data": {
+        "cap": [
+          11,
+          16,
+          10
+        ],
+        "offers": [
+          [
+            5,
+            4,
+            3,
+            14,
+            1
+          ],
+          [
+            4,
+            4,
+            2,
+            5,
+            1
+          ],
+          [
+            3,
+            1,
+            5,
+            13,
+            1
+          ],
+          [
+            2,
+            3,
+            3,
+            5,
+            1
+          ],
+          [
+            1,
+            3,
+            5,
+            9,
+            2
+          ]
+        ],
+        "certificate": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "gold": "28",
+      "question": "A workshop has one shared stock of 11 wood, 16 glass and 10 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (5, 4, 3, 14, 1)\nRecipe 2: (4, 4, 2, 5, 1)\nRecipe 3: (3, 1, 5, 13, 1)\nRecipe 4: (2, 3, 3, 5, 1)\nRecipe 5: (1, 3, 5, 9, 2)\nWhat is the maximum total number of points obtainable?",
+      "seed": 91024500
+    },
+    {
+      "id": "test_switch_cost_06",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 6,
+      "cluster": "test_panels_06",
+      "data": {
+        "width": 6,
+        "masks": [
+          122,
+          3336,
+          1351,
+          308,
+          4023,
+          3655,
+          2346,
+          2336,
+          1096,
+          1078,
+          3054,
+          2055,
+          429,
+          3478,
+          2054,
+          1060,
+          1436
+        ],
+        "prices": [
+          17,
+          19,
+          5,
+          11,
+          11,
+          6,
+          3,
+          19,
+          6,
+          19,
+          7,
+          12,
+          17,
+          2,
+          11,
+          6,
+          2
+        ],
+        "target": 2124
+      },
+      "gold": "50",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 17, mask 000001|111010\n2. fee 19, mask 110100|001000\n3. fee 5, mask 010101|000111\n4. fee 11, mask 000100|110100\n5. fee 11, mask 111110|110111\n6. fee 6, mask 111001|000111\n7. fee 3, mask 100100|101010\n8. fee 19, mask 100100|100000\n9. fee 6, mask 010001|001000\n10. fee 19, mask 010000|110110\n11. fee 7, mask 101111|101110\n12. fee 12, mask 100000|000111\n13. fee 17, mask 000110|101101\n14. fee 2, mask 110110|010110\n15. fee 11, mask 100000|000110\n16. fee 6, mask 010000|100100\n17. fee 2, mask 010110|011100\nThe exact joint target 100001|001100 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91031600
+    },
+    {
+      "id": "test_colors_00",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 0,
+      "cluster": "test_colors_00",
+      "data": {
+        "start": [
+          6,
+          4,
+          4
+        ],
+        "goal": [
+          6,
+          7,
+          1
+        ],
+        "limit": 4
+      },
+      "gold": "yes",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (6, 4, 4). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (6, 7, 1) after at most 4 moves?",
+      "seed": 91022500
+    },
+    {
+      "id": "test_cover_shift_01",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "test_cover_01",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            8,
+            27
+          ],
+          [
+            14,
+            93
+          ],
+          [
+            3,
+            101
+          ],
+          [
+            10,
+            115
+          ],
+          [
+            3,
+            84
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            15,
+            90
+          ],
+          [
+            13,
+            56
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "11",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T, U, V. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 8 credits: P, Q, S, T\n2. 14 credits: P, R, S, T, V\n3. 3 credits: P, R, U, V\n4. 10 credits: P, Q, T, U, V\n5. 3 credits: R, T, V\n6. 3 credits: Q, T\n7. 12 credits: S\n8. 15 credits: Q, S, T, V\n9. 13 credits: S, T, U\nWhat is the minimum total cost in credits?",
+      "seed": 91025600
+    },
+    {
+      "id": "test_jugs_05",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 5,
+      "cluster": "test_jugs_05",
+      "data": {
+        "caps": [
+          6,
+          12,
+          11
+        ],
+        "goal": [
+          6,
+          4,
+          11
+        ],
+        "limit": 8
+      },
+      "gold": {
+        "shortest": 8,
+        "certificate": [
+          "fill C",
+          "pour C->A",
+          "pour C->B",
+          "fill C",
+          "pour C->B",
+          "empty B",
+          "pour C->B",
+          "fill C"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 6, 12 and 11 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 8 moves ending with water volumes exactly (6, 4, 11) litres in (A, B, C), simultaneously.",
+      "seed": 91033510
+    },
+    {
+      "id": "test_jugs_11",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 11,
+      "cluster": "test_jugs_11",
+      "data": {
+        "caps": [
+          16,
+          18,
+          13
+        ],
+        "goal": [
+          14,
+          6,
+          0
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill A",
+          "pour A->B",
+          "fill A",
+          "pour A->B",
+          "pour A->C",
+          "empty B",
+          "empty C",
+          "pour A->C",
+          "fill A",
+          "pour A->B",
+          "fill A",
+          "pour A->B",
+          "pour B->C",
+          "empty C"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 16, 18 and 13 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (14, 6, 0) litres in (A, B, C), simultaneously.",
+      "seed": 91043610
+    },
+    {
+      "id": "test_switch_cost_09",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 9,
+      "cluster": "test_panels_09",
+      "data": {
+        "width": 5,
+        "masks": [
+          388,
+          79,
+          778,
+          616,
+          1010,
+          822,
+          887,
+          498,
+          433,
+          316,
+          743,
+          836,
+          425,
+          406
+        ],
+        "prices": [
+          11,
+          6,
+          16,
+          19,
+          12,
+          10,
+          9,
+          16,
+          14,
+          4,
+          6,
+          18,
+          17,
+          2
+        ],
+        "target": 982
+      },
+      "gold": "49",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 11, mask 01100|00100\n2. fee 6, mask 00010|01111\n3. fee 16, mask 11000|01010\n4. fee 19, mask 10011|01000\n5. fee 12, mask 11111|10010\n6. fee 10, mask 11001|10110\n7. fee 9, mask 11011|10111\n8. fee 16, mask 01111|10010\n9. fee 14, mask 01101|10001\n10. fee 4, mask 01001|11100\n11. fee 6, mask 10111|00111\n12. fee 18, mask 11010|00100\n13. fee 17, mask 01101|01001\n14. fee 2, mask 01100|10110\nThe exact joint target 11110|10110 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91041510
+    },
+    {
+      "id": "test_colors_05",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 5,
+      "cluster": "test_colors_05",
+      "data": {
+        "start": [
+          1,
+          11,
+          2
+        ],
+        "goal": [
+          0,
+          6,
+          8
+        ],
+        "limit": 8
+      },
+      "gold": "no",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (1, 11, 2). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (0, 6, 8) after at most 8 moves?",
+      "seed": 91032510
+    },
+    {
+      "id": "test_cover_shared_02",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 1,
+      "slot": 2,
+      "cluster": "test_cover_02",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            2,
+            13
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            4,
+            20
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "7",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 2 credits: A, C, D\n2. 7 credits: B, D, E\n3. 5 credits: A, B, C, E\n4. 10 credits: A, C\n5. 14 credits: A, D\n6. 8 credits: A, D, E\n7. 4 credits: C, E\nWhat is the minimum total cost in credits?",
+      "seed": 91035500
+    },
+    {
+      "id": "test_colors_11",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 11,
+      "cluster": "test_colors_11",
+      "data": {
+        "start": [
+          7,
+          16,
+          7
+        ],
+        "goal": [
+          5,
+          15,
+          10
+        ],
+        "limit": 16
+      },
+      "gold": "no",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (7, 16, 7). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (5, 15, 10) after at most 16 moves?",
+      "seed": 91042610
+    },
+    {
+      "id": "test_cover_single_03",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 3,
+      "slot": 3,
+      "cluster": "test_cover_03",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            9,
+            107
+          ],
+          [
+            14,
+            55
+          ],
+          [
+            9,
+            82
+          ],
+          [
+            2,
+            33
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            2,
+            81
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            7,
+            69
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "27",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 9 credits: A, B, D, F, G\n2. 14 credits: A, B, C, E, F\n3. 9 credits: B, E, G\n4. 2 credits: A, F\n5. 14 credits: A, B, C\n6. 2 credits: A, E, G\n7. 3 credits: D, F\n8. 9 credits: A\n9. 7 credits: A, C, G\nWhat is the minimum total cost in credits?",
+      "seed": 91035600
+    },
+    {
+      "id": "test_packing_03",
+      "task": "packing",
+      "kind": "int",
+      "level": 3,
+      "slot": 3,
+      "cluster": "test_packing_03",
+      "data": {
+        "cap": [
+          18,
+          10,
+          14
+        ],
+        "offers": [
+          [
+            2,
+            5,
+            2,
+            7,
+            3
+          ],
+          [
+            3,
+            5,
+            2,
+            3,
+            3
+          ],
+          [
+            5,
+            1,
+            1,
+            9,
+            2
+          ],
+          [
+            1,
+            3,
+            3,
+            14,
+            1
+          ],
+          [
+            3,
+            4,
+            1,
+            5,
+            3
+          ],
+          [
+            4,
+            2,
+            1,
+            3,
+            2
+          ]
+        ],
+        "certificate": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      "gold": "39",
+      "question": "A workshop has one shared stock of 18 wood, 10 glass and 14 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (2, 5, 2, 7, 3)\nRecipe 2: (3, 5, 2, 3, 3)\nRecipe 3: (5, 1, 1, 9, 2)\nRecipe 4: (1, 3, 3, 14, 1)\nRecipe 5: (3, 4, 1, 5, 3)\nRecipe 6: (4, 2, 1, 3, 2)\nWhat is the maximum total number of points obtainable?",
+      "seed": 91034600
+    },
+    {
+      "id": "test_cover_single_00",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 1,
+      "slot": 0,
+      "cluster": "test_cover_00",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            12,
+            19
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "28",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 12 credits: A, B, E\n2. 5 credits: B, C, D, E\n3. 11 credits: A, D, E\n4. 13 credits: E\n5. 8 credits: A, B, C, E\n6. 13 credits: A, C, D\n7. 15 credits: A, B, C, D\nWhat is the minimum total cost in credits?",
+      "seed": 91025500
+    },
+    {
+      "id": "test_cover_shift_05",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 3,
+      "slot": 5,
+      "cluster": "test_cover_05",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            3,
+            29
+          ],
+          [
+            14,
+            118
+          ],
+          [
+            4,
+            86
+          ],
+          [
+            11,
+            81
+          ],
+          [
+            11,
+            78
+          ],
+          [
+            15,
+            84
+          ],
+          [
+            2,
+            67
+          ],
+          [
+            12,
+            126
+          ],
+          [
+            13,
+            49
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "14",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T, U, V. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 3 credits: P, R, S, T\n2. 14 credits: Q, R, T, U, V\n3. 4 credits: Q, R, T, V\n4. 11 credits: P, T, V\n5. 11 credits: Q, R, S, V\n6. 15 credits: R, T, V\n7. 2 credits: P, Q, V\n8. 12 credits: Q, R, S, T, U, V\n9. 13 credits: P, T, U\nWhat is the minimum total cost in credits?",
+      "seed": 91045600
+    },
+    {
+      "id": "test_jugs_10",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 10,
+      "cluster": "test_jugs_10",
+      "data": {
+        "caps": [
+          21,
+          4,
+          13
+        ],
+        "goal": [
+          13,
+          4,
+          6
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill C",
+          "pour C->A",
+          "pour A->B",
+          "empty B",
+          "fill C",
+          "pour C->A",
+          "empty A",
+          "pour C->B",
+          "fill C",
+          "pour C->A",
+          "fill C",
+          "pour C->B",
+          "empty B",
+          "pour C->B"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 21, 4 and 13 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (13, 4, 6) litres in (A, B, C), simultaneously.",
+      "seed": 91043600
+    },
+    {
+      "id": "test_jugs_09",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 9,
+      "cluster": "test_jugs_09",
+      "data": {
+        "caps": [
+          13,
+          10,
+          14
+        ],
+        "goal": [
+          7,
+          6,
+          0
+        ],
+        "limit": 9
+      },
+      "gold": {
+        "shortest": 9,
+        "certificate": [
+          "fill C",
+          "pour C->B",
+          "pour B->A",
+          "pour C->B",
+          "pour A->C",
+          "fill A",
+          "pour A->B",
+          "pour B->C",
+          "empty C"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 13, 10 and 14 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 9 moves ending with water volumes exactly (7, 6, 0) litres in (A, B, C), simultaneously.",
+      "seed": 91043510
+    },
+    {
+      "id": "test_jugs_04",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 4,
+      "cluster": "test_jugs_04",
+      "data": {
+        "caps": [
+          15,
+          5,
+          9
+        ],
+        "goal": [
+          15,
+          4,
+          8
+        ],
+        "limit": 8
+      },
+      "gold": {
+        "shortest": 8,
+        "certificate": [
+          "fill C",
+          "pour C->A",
+          "fill C",
+          "pour C->B",
+          "pour B->A",
+          "pour C->B",
+          "fill C",
+          "pour C->A"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 15, 5 and 9 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 8 moves ending with water volumes exactly (15, 4, 8) litres in (A, B, C), simultaneously.",
+      "seed": 91033500
+    },
+    {
+      "id": "test_switch_cost_00",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 0,
+      "cluster": "test_panels_00",
+      "data": {
+        "width": 5,
+        "masks": [
+          836,
+          309,
+          359,
+          429,
+          453,
+          882,
+          371,
+          146,
+          913,
+          44,
+          654,
+          632,
+          834,
+          231
+        ],
+        "prices": [
+          8,
+          5,
+          8,
+          14,
+          15,
+          6,
+          9,
+          13,
+          3,
+          6,
+          2,
+          3,
+          6,
+          5
+        ],
+        "target": 564
+      },
+      "gold": "24",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 8, mask 11010|00100\n2. fee 5, mask 01001|10101\n3. fee 8, mask 01011|00111\n4. fee 14, mask 01101|01101\n5. fee 15, mask 01110|00101\n6. fee 6, mask 11011|10010\n7. fee 9, mask 01011|10011\n8. fee 13, mask 00100|10010\n9. fee 3, mask 11100|10001\n10. fee 6, mask 00001|01100\n11. fee 2, mask 10100|01110\n12. fee 3, mask 10011|11000\n13. fee 6, mask 11010|00010\n14. fee 5, mask 00111|00111\nThe exact joint target 10001|10100 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91021500
+    },
+    {
+      "id": "test_packing_02",
+      "task": "packing",
+      "kind": "int",
+      "level": 2,
+      "slot": 2,
+      "cluster": "test_packing_02",
+      "data": {
+        "cap": [
+          12,
+          16,
+          12
+        ],
+        "offers": [
+          [
+            3,
+            3,
+            4,
+            14,
+            3
+          ],
+          [
+            4,
+            1,
+            2,
+            11,
+            1
+          ],
+          [
+            1,
+            3,
+            1,
+            7,
+            1
+          ],
+          [
+            4,
+            2,
+            2,
+            13,
+            1
+          ],
+          [
+            5,
+            3,
+            5,
+            13,
+            3
+          ]
+        ],
+        "certificate": [
+          2,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "gold": "48",
+      "question": "A workshop has one shared stock of 12 wood, 16 glass and 12 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (3, 3, 4, 14, 3)\nRecipe 2: (4, 1, 2, 11, 1)\nRecipe 3: (1, 3, 1, 7, 1)\nRecipe 4: (4, 2, 2, 13, 1)\nRecipe 5: (5, 3, 5, 13, 3)\nWhat is the maximum total number of points obtainable?",
+      "seed": 91034500
+    },
+    {
+      "id": "test_switch_cost_04",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 4,
+      "cluster": "test_panels_04",
+      "data": {
+        "width": 5,
+        "masks": [
+          1022,
+          602,
+          535,
+          266,
+          987,
+          421,
+          445,
+          411,
+          969,
+          524,
+          662,
+          333,
+          712,
+          350
+        ],
+        "prices": [
+          14,
+          10,
+          8,
+          7,
+          15,
+          18,
+          11,
+          17,
+          2,
+          17,
+          4,
+          18,
+          19,
+          16
+        ],
+        "target": 586
+      },
+      "gold": "46",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 14, mask 11111|11110\n2. fee 10, mask 10010|11010\n3. fee 8, mask 10000|10111\n4. fee 7, mask 01000|01010\n5. fee 15, mask 11110|11011\n6. fee 18, mask 01101|00101\n7. fee 11, mask 01101|11101\n8. fee 17, mask 01100|11011\n9. fee 2, mask 11110|01001\n10. fee 17, mask 10000|01100\n11. fee 4, mask 10100|10110\n12. fee 18, mask 01010|01101\n13. fee 19, mask 10110|01000\n14. fee 16, mask 01010|11110\nThe exact joint target 10010|01010 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91031500
+    },
+    {
+      "id": "test_cover_shift_00",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 1,
+      "slot": 0,
+      "cluster": "test_cover_00",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            13,
+            1
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            13,
+            26
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "13",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 13 credits: P\n2. 8 credits: P, Q, R, S\n3. 5 credits: P, R, S, T\n4. 12 credits: P, Q, R\n5. 15 credits: Q, R, S, T\n6. 11 credits: P, Q, T\n7. 13 credits: Q, S, T\nWhat is the minimum total cost in credits?",
+      "seed": 91025500
+    },
+    {
+      "id": "test_cover_shift_03",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 3,
+      "slot": 3,
+      "cluster": "test_cover_03",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            2,
+            41
+          ],
+          [
+            7,
+            56
+          ],
+          [
+            14,
+            50
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            14,
+            115
+          ],
+          [
+            9,
+            110
+          ],
+          [
+            9,
+            32
+          ],
+          [
+            3,
+            68
+          ],
+          [
+            2,
+            96
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "18",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T, U, V. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 2 credits: P, S, U\n2. 7 credits: S, T, U\n3. 14 credits: Q, T, U\n4. 9 credits: P, Q, S\n5. 14 credits: P, Q, T, U, V\n6. 9 credits: Q, R, S, U, V\n7. 9 credits: U\n8. 3 credits: R, V\n9. 2 credits: U, V\nWhat is the minimum total cost in credits?",
+      "seed": 91035600
+    },
+    {
+      "id": "test_colors_09",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 9,
+      "cluster": "test_colors_09",
+      "data": {
+        "start": [
+          2,
+          4,
+          8
+        ],
+        "goal": [
+          5,
+          9,
+          0
+        ],
+        "limit": 7
+      },
+      "gold": "no",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (2, 4, 8). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (5, 9, 0) after at most 7 moves?",
+      "seed": 91042510
+    },
+    {
+      "id": "test_switch_cost_01",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 1,
+      "cluster": "test_panels_01",
+      "data": {
+        "width": 5,
+        "masks": [
+          401,
+          957,
+          947,
+          439,
+          523,
+          210,
+          91,
+          984,
+          994,
+          964,
+          618,
+          711,
+          298,
+          598
+        ],
+        "prices": [
+          5,
+          12,
+          2,
+          3,
+          13,
+          7,
+          19,
+          3,
+          16,
+          19,
+          12,
+          14,
+          10,
+          9
+        ],
+        "target": 1009
+      },
+      "gold": "23",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 5, mask 01100|10001\n2. fee 12, mask 11101|11101\n3. fee 2, mask 11101|10011\n4. fee 3, mask 01101|10111\n5. fee 13, mask 10000|01011\n6. fee 7, mask 00110|10010\n7. fee 19, mask 00010|11011\n8. fee 3, mask 11110|11000\n9. fee 16, mask 11111|00010\n10. fee 19, mask 11110|00100\n11. fee 12, mask 10011|01010\n12. fee 14, mask 10110|00111\n13. fee 10, mask 01001|01010\n14. fee 9, mask 10010|10110\nThe exact joint target 11111|10001 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91021510
+    },
+    {
+      "id": "test_cover_single_05",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 3,
+      "slot": 5,
+      "cluster": "test_cover_05",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            3,
+            86
+          ],
+          [
+            12,
+            111
+          ],
+          [
+            11,
+            46
+          ],
+          [
+            14,
+            107
+          ],
+          [
+            13,
+            81
+          ],
+          [
+            2,
+            56
+          ],
+          [
+            15,
+            74
+          ],
+          [
+            4,
+            106
+          ],
+          [
+            11,
+            88
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "27",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 3 credits: B, C, E, G\n2. 12 credits: A, B, C, D, F, G\n3. 11 credits: B, C, D, F\n4. 14 credits: A, B, D, F, G\n5. 13 credits: A, E, G\n6. 2 credits: D, E, F\n7. 15 credits: B, D, G\n8. 4 credits: B, D, F, G\n9. 11 credits: D, E, G\nWhat is the minimum total cost in credits?",
+      "seed": 91045600
+    },
+    {
+      "id": "test_colors_06",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 6,
+      "cluster": "test_colors_06",
+      "data": {
+        "start": [
+          8,
+          6,
+          16
+        ],
+        "goal": [
+          5,
+          18,
+          7
+        ],
+        "limit": 10
+      },
+      "gold": "yes",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (8, 6, 16). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (5, 18, 7) after at most 10 moves?",
+      "seed": 91032600
+    },
+    {
+      "id": "test_switch_cost_07",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 7,
+      "cluster": "test_panels_07",
+      "data": {
+        "width": 6,
+        "masks": [
+          655,
+          903,
+          2177,
+          3445,
+          1838,
+          347,
+          2279,
+          728,
+          87,
+          187,
+          344,
+          335,
+          3980,
+          2771,
+          3526,
+          432,
+          2920
+        ],
+        "prices": [
+          19,
+          5,
+          19,
+          3,
+          5,
+          10,
+          9,
+          14,
+          5,
+          9,
+          4,
+          12,
+          7,
+          5,
+          16,
+          3,
+          8
+        ],
+        "target": 4077
+      },
+      "gold": "38",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 19, mask 001010|001111\n2. fee 5, mask 001110|000111\n3. fee 19, mask 100010|000001\n4. fee 3, mask 110101|110101\n5. fee 5, mask 011100|101110\n6. fee 10, mask 000101|011011\n7. fee 9, mask 100011|100111\n8. fee 14, mask 001011|011000\n9. fee 5, mask 000001|010111\n10. fee 9, mask 000010|111011\n11. fee 4, mask 000101|011000\n12. fee 12, mask 000101|001111\n13. fee 7, mask 111110|001100\n14. fee 5, mask 101011|010011\n15. fee 16, mask 110111|000110\n16. fee 3, mask 000110|110000\n17. fee 8, mask 101101|101000\nThe exact joint target 111111|101101 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91031610
+    },
+    {
+      "id": "test_packing_01",
+      "task": "packing",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "test_packing_01",
+      "data": {
+        "cap": [
+          11,
+          16,
+          13
+        ],
+        "offers": [
+          [
+            5,
+            5,
+            2,
+            10,
+            2
+          ],
+          [
+            5,
+            5,
+            5,
+            9,
+            3
+          ],
+          [
+            1,
+            1,
+            2,
+            7,
+            3
+          ],
+          [
+            5,
+            4,
+            1,
+            9,
+            2
+          ],
+          [
+            3,
+            5,
+            4,
+            15,
+            2
+          ],
+          [
+            2,
+            5,
+            4,
+            3,
+            2
+          ]
+        ],
+        "certificate": [
+          1,
+          0,
+          3,
+          0,
+          1,
+          0
+        ]
+      },
+      "gold": "46",
+      "question": "A workshop has one shared stock of 11 wood, 16 glass and 13 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (5, 5, 2, 10, 2)\nRecipe 2: (5, 5, 5, 9, 3)\nRecipe 3: (1, 1, 2, 7, 3)\nRecipe 4: (5, 4, 1, 9, 2)\nRecipe 5: (3, 5, 4, 15, 2)\nRecipe 6: (2, 5, 4, 3, 2)\nWhat is the maximum total number of points obtainable?",
+      "seed": 91024600
+    },
+    {
+      "id": "test_cover_single_04",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 1,
+      "slot": 4,
+      "cluster": "test_cover_04",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            3,
+            8
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "21",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 3 credits: D\n2. 13 credits: C\n3. 3 credits: A, D, E\n4. 2 credits: B, E\n5. 10 credits: A, B, D, E\n6. 14 credits: C, D, E\n7. 11 credits: A, B, C, D\nWhat is the minimum total cost in credits?",
+      "seed": 91045500
+    },
+    {
+      "id": "test_colors_02",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 2,
+      "cluster": "test_colors_02",
+      "data": {
+        "start": [
+          8,
+          3,
+          19
+        ],
+        "goal": [
+          0,
+          16,
+          14
+        ],
+        "limit": 9
+      },
+      "gold": "yes",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (8, 3, 19). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (0, 16, 14) after at most 9 moves?",
+      "seed": 91022600
+    },
+    {
+      "id": "test_colors_04",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 4,
+      "cluster": "test_colors_04",
+      "data": {
+        "start": [
+          7,
+          2,
+          5
+        ],
+        "goal": [
+          5,
+          9,
+          0
+        ],
+        "limit": 6
+      },
+      "gold": "yes",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (7, 2, 5). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (5, 9, 0) after at most 6 moves?",
+      "seed": 91032500
+    },
+    {
+      "id": "test_jugs_07",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 7,
+      "cluster": "test_jugs_07",
+      "data": {
+        "caps": [
+          15,
+          11,
+          19
+        ],
+        "goal": [
+          8,
+          2,
+          19
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill B",
+          "pour B->A",
+          "fill B",
+          "pour B->C",
+          "pour A->C",
+          "fill B",
+          "pour B->A",
+          "pour C->B",
+          "pour B->A",
+          "empty A",
+          "pour C->A",
+          "pour B->C",
+          "fill B",
+          "pour B->C"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 15, 11 and 19 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (8, 2, 19) litres in (A, B, C), simultaneously.",
+      "seed": 91033610
+    },
+    {
+      "id": "test_cover_shift_02",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 1,
+      "slot": 2,
+      "cluster": "test_cover_02",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            10,
+            24
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            8,
+            19
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "7",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 10 credits: S, T\n2. 14 credits: P, T\n3. 7 credits: P, Q, R\n4. 5 credits: Q, R, S, T\n5. 2 credits: P, S, T\n6. 4 credits: Q, S\n7. 8 credits: P, Q, T\nWhat is the minimum total cost in credits?",
+      "seed": 91035500
+    },
+    {
+      "id": "test_switch_cost_10",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 10,
+      "cluster": "test_panels_10",
+      "data": {
+        "width": 6,
+        "masks": [
+          481,
+          2046,
+          1437,
+          3001,
+          2871,
+          2958,
+          1244,
+          1780,
+          494,
+          372,
+          3935,
+          73,
+          3377,
+          1235,
+          3487,
+          3503,
+          2608
+        ],
+        "prices": [
+          14,
+          7,
+          6,
+          2,
+          11,
+          19,
+          11,
+          16,
+          12,
+          11,
+          16,
+          2,
+          13,
+          13,
+          12,
+          4,
+          3
+        ],
+        "target": 130
+      },
+      "gold": "47",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 14, mask 000111|100001\n2. fee 7, mask 011111|111110\n3. fee 6, mask 010110|011101\n4. fee 2, mask 101110|111001\n5. fee 11, mask 101100|110111\n6. fee 19, mask 101110|001110\n7. fee 11, mask 010011|011100\n8. fee 16, mask 011011|110100\n9. fee 12, mask 000111|101110\n10. fee 11, mask 000101|110100\n11. fee 16, mask 111101|011111\n12. fee 2, mask 000001|001001\n13. fee 13, mask 110100|110001\n14. fee 13, mask 010011|010011\n15. fee 12, mask 110110|011111\n16. fee 4, mask 110110|101111\n17. fee 3, mask 101000|110000\nThe exact joint target 000010|000010 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91041600
+    },
+    {
+      "id": "test_cover_shift_04",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 1,
+      "slot": 4,
+      "cluster": "test_cover_04",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            2,
+            24
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "13",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 3 credits: P\n2. 3 credits: P, R, T\n3. 10 credits: P, R, S, T\n4. 11 credits: P, Q, R, S\n5. 14 credits: P, Q, T\n6. 13 credits: Q\n7. 2 credits: S, T\nWhat is the minimum total cost in credits?",
+      "seed": 91045500
+    },
+    {
+      "id": "test_cover_shared_04",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 1,
+      "slot": 4,
+      "cluster": "test_cover_04",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            3,
+            8
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "13",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 3 credits: D\n2. 13 credits: C\n3. 3 credits: A, D, E\n4. 2 credits: B, E\n5. 10 credits: A, B, D, E\n6. 14 credits: C, D, E\n7. 11 credits: A, B, C, D\nWhat is the minimum total cost in credits?",
+      "seed": 91045500
+    },
+    {
+      "id": "test_jugs_06",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 6,
+      "cluster": "test_jugs_06",
+      "data": {
+        "caps": [
+          23,
+          8,
+          15
+        ],
+        "goal": [
+          6,
+          8,
+          2
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill A",
+          "pour A->B",
+          "pour B->C",
+          "pour A->B",
+          "pour B->C",
+          "pour C->A",
+          "pour B->C",
+          "pour A->B",
+          "pour B->C",
+          "pour A->B",
+          "pour B->C",
+          "empty C",
+          "pour B->C",
+          "fill B"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 23, 8 and 15 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (6, 8, 2) litres in (A, B, C), simultaneously.",
+      "seed": 91033600
+    },
+    {
+      "id": "test_cover_shared_01",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "test_cover_01",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            10,
+            55
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            3,
+            116
+          ],
+          [
+            14,
+            122
+          ],
+          [
+            8,
+            43
+          ],
+          [
+            3,
+            82
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            27
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "11",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 10 credits: A, B, C, E, F\n2. 3 credits: A, B\n3. 12 credits: D\n4. 3 credits: C, E, F, G\n5. 14 credits: B, D, E, F, G\n6. 8 credits: A, B, D, F\n7. 3 credits: B, E, G\n8. 13 credits: B, C, D\n9. 15 credits: A, B, D, E\nWhat is the minimum total cost in credits?",
+      "seed": 91025600
+    },
+    {
+      "id": "test_switch_cost_02",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 2,
+      "cluster": "test_panels_02",
+      "data": {
+        "width": 6,
+        "masks": [
+          3051,
+          811,
+          2615,
+          298,
+          1142,
+          2794,
+          2007,
+          935,
+          2353,
+          2188,
+          2346,
+          2525,
+          685,
+          3561,
+          1562,
+          4003,
+          3985
+        ],
+        "prices": [
+          4,
+          7,
+          4,
+          9,
+          3,
+          4,
+          7,
+          7,
+          10,
+          11,
+          9,
+          4,
+          5,
+          15,
+          6,
+          16,
+          13
+        ],
+        "target": 137
+      },
+      "gold": "42",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 4, mask 101111|101011\n2. fee 7, mask 001100|101011\n3. fee 4, mask 101000|110111\n4. fee 9, mask 000100|101010\n5. fee 3, mask 010001|110110\n6. fee 4, mask 101011|101010\n7. fee 7, mask 011111|010111\n8. fee 7, mask 001110|100111\n9. fee 10, mask 100100|110001\n10. fee 11, mask 100010|001100\n11. fee 9, mask 100100|101010\n12. fee 4, mask 100111|011101\n13. fee 5, mask 001010|101101\n14. fee 15, mask 110111|101001\n15. fee 6, mask 011000|011010\n16. fee 16, mask 111110|100011\n17. fee 13, mask 111110|010001\nThe exact joint target 000010|001001 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91021600
+    },
+    {
+      "id": "test_colors_03",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 3,
+      "cluster": "test_colors_03",
+      "data": {
+        "start": [
+          23,
+          1,
+          6
+        ],
+        "goal": [
+          11,
+          19,
+          0
+        ],
+        "limit": 11
+      },
+      "gold": "no",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (23, 1, 6). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (11, 19, 0) after at most 11 moves?",
+      "seed": 91022610
+    },
+    {
+      "id": "test_cover_single_02",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 1,
+      "slot": 2,
+      "cluster": "test_cover_02",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            2,
+            13
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            4,
+            20
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "15",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 2 credits: A, C, D\n2. 7 credits: B, D, E\n3. 5 credits: A, B, C, E\n4. 10 credits: A, C\n5. 14 credits: A, D\n6. 8 credits: A, D, E\n7. 4 credits: C, E\nWhat is the minimum total cost in credits?",
+      "seed": 91035500
+    },
+    {
+      "id": "test_switch_cost_11",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 11,
+      "cluster": "test_panels_11",
+      "data": {
+        "width": 6,
+        "masks": [
+          923,
+          3552,
+          3044,
+          2255,
+          174,
+          3892,
+          3710,
+          2339,
+          1931,
+          173,
+          1295,
+          3976,
+          2725,
+          1859,
+          1727,
+          1433,
+          3105
+        ],
+        "prices": [
+          8,
+          19,
+          11,
+          17,
+          12,
+          17,
+          11,
+          15,
+          14,
+          11,
+          12,
+          6,
+          17,
+          13,
+          13,
+          2,
+          7
+        ],
+        "target": 1288
+      },
+      "gold": "55",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 8, mask 001110|011011\n2. fee 19, mask 110111|100000\n3. fee 11, mask 101111|100100\n4. fee 17, mask 100011|001111\n5. fee 12, mask 000010|101110\n6. fee 17, mask 111100|110100\n7. fee 11, mask 111001|111110\n8. fee 15, mask 100100|100011\n9. fee 14, mask 011110|001011\n10. fee 11, mask 000010|101101\n11. fee 12, mask 010100|001111\n12. fee 6, mask 111110|001000\n13. fee 17, mask 101010|100101\n14. fee 13, mask 011101|000011\n15. fee 13, mask 011010|111111\n16. fee 2, mask 010110|011001\n17. fee 7, mask 110000|100001\nThe exact joint target 010100|001000 is reachable. What is the minimum total fee to reach it?",
+      "seed": 91041610
+    },
+    {
+      "id": "test_packing_04",
+      "task": "packing",
+      "kind": "int",
+      "level": 2,
+      "slot": 4,
+      "cluster": "test_packing_04",
+      "data": {
+        "cap": [
+          10,
+          13,
+          16
+        ],
+        "offers": [
+          [
+            4,
+            3,
+            5,
+            9,
+            3
+          ],
+          [
+            2,
+            5,
+            5,
+            11,
+            2
+          ],
+          [
+            4,
+            2,
+            3,
+            11,
+            3
+          ],
+          [
+            1,
+            3,
+            3,
+            12,
+            2
+          ],
+          [
+            5,
+            2,
+            5,
+            3,
+            2
+          ]
+        ],
+        "certificate": [
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      "gold": "46",
+      "question": "A workshop has one shared stock of 10 wood, 13 glass and 16 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (4, 3, 5, 9, 3)\nRecipe 2: (2, 5, 5, 11, 2)\nRecipe 3: (4, 2, 3, 11, 3)\nRecipe 4: (1, 3, 3, 12, 2)\nRecipe 5: (5, 2, 5, 3, 2)\nWhat is the maximum total number of points obtainable?",
+      "seed": 91044500
+    },
+    {
+      "id": "test_jugs_03",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 3,
+      "cluster": "test_jugs_03",
+      "data": {
+        "caps": [
+          9,
+          4,
+          13
+        ],
+        "goal": [
+          0,
+          2,
+          2
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill C",
+          "pour C->B",
+          "pour B->A",
+          "pour C->B",
+          "pour B->A",
+          "pour C->B",
+          "pour B->A",
+          "pour A->C",
+          "pour B->A",
+          "pour C->B",
+          "pour B->A",
+          "pour C->B",
+          "pour B->A",
+          "empty A"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 9, 4 and 13 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (0, 2, 2) litres in (A, B, C), simultaneously.",
+      "seed": 91023610
+    },
+    {
+      "id": "test_packing_05",
+      "task": "packing",
+      "kind": "int",
+      "level": 3,
+      "slot": 5,
+      "cluster": "test_packing_05",
+      "data": {
+        "cap": [
+          18,
+          12,
+          15
+        ],
+        "offers": [
+          [
+            5,
+            4,
+            4,
+            10,
+            3
+          ],
+          [
+            3,
+            1,
+            4,
+            6,
+            1
+          ],
+          [
+            5,
+            1,
+            5,
+            6,
+            1
+          ],
+          [
+            3,
+            3,
+            5,
+            10,
+            3
+          ],
+          [
+            1,
+            3,
+            5,
+            6,
+            1
+          ],
+          [
+            3,
+            4,
+            4,
+            9,
+            3
+          ]
+        ],
+        "certificate": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      "gold": "30",
+      "question": "A workshop has one shared stock of 18 wood, 12 glass and 15 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (5, 4, 4, 10, 3)\nRecipe 2: (3, 1, 4, 6, 1)\nRecipe 3: (5, 1, 5, 6, 1)\nRecipe 4: (3, 3, 5, 10, 3)\nRecipe 5: (1, 3, 5, 6, 1)\nRecipe 6: (3, 4, 4, 9, 3)\nWhat is the maximum total number of points obtainable?",
+      "seed": 91044600
+    }
+  ],
+  "plan": [
+    [
+      "test_colors_10",
+      "D"
+    ],
+    [
+      "test_colors_10",
+      "G"
+    ],
+    [
+      "test_colors_10",
+      "B"
+    ],
+    [
+      "test_colors_10",
+      "F"
+    ],
+    [
+      "test_colors_10",
+      "A"
+    ],
+    [
+      "test_colors_10",
+      "C"
+    ],
+    [
+      "test_colors_10",
+      "E"
+    ],
+    [
+      "test_jugs_01",
+      "G"
+    ],
+    [
+      "test_jugs_01",
+      "B"
+    ],
+    [
+      "test_jugs_01",
+      "F"
+    ],
+    [
+      "test_jugs_01",
+      "A"
+    ],
+    [
+      "test_jugs_01",
+      "C"
+    ],
+    [
+      "test_jugs_01",
+      "E"
+    ],
+    [
+      "test_jugs_01",
+      "D"
+    ],
+    [
+      "test_switch_cost_05",
+      "B"
+    ],
+    [
+      "test_switch_cost_05",
+      "F"
+    ],
+    [
+      "test_switch_cost_05",
+      "A"
+    ],
+    [
+      "test_switch_cost_05",
+      "C"
+    ],
+    [
+      "test_switch_cost_05",
+      "E"
+    ],
+    [
+      "test_switch_cost_05",
+      "D"
+    ],
+    [
+      "test_switch_cost_05",
+      "G"
+    ],
+    [
+      "test_cover_shared_00",
+      "F"
+    ],
+    [
+      "test_cover_shared_00",
+      "A"
+    ],
+    [
+      "test_cover_shared_00",
+      "C"
+    ],
+    [
+      "test_cover_shared_00",
+      "E"
+    ],
+    [
+      "test_cover_shared_00",
+      "D"
+    ],
+    [
+      "test_cover_shared_00",
+      "G"
+    ],
+    [
+      "test_cover_shared_00",
+      "B"
+    ],
+    [
+      "test_colors_01",
+      "A"
+    ],
+    [
+      "test_colors_01",
+      "C"
+    ],
+    [
+      "test_colors_01",
+      "E"
+    ],
+    [
+      "test_colors_01",
+      "D"
+    ],
+    [
+      "test_colors_01",
+      "G"
+    ],
+    [
+      "test_colors_01",
+      "B"
+    ],
+    [
+      "test_colors_01",
+      "F"
+    ],
+    [
+      "test_jugs_00",
+      "C"
+    ],
+    [
+      "test_jugs_00",
+      "E"
+    ],
+    [
+      "test_jugs_00",
+      "D"
+    ],
+    [
+      "test_jugs_00",
+      "G"
+    ],
+    [
+      "test_jugs_00",
+      "B"
+    ],
+    [
+      "test_jugs_00",
+      "F"
+    ],
+    [
+      "test_jugs_00",
+      "A"
+    ],
+    [
+      "test_switch_cost_03",
+      "E"
+    ],
+    [
+      "test_switch_cost_03",
+      "D"
+    ],
+    [
+      "test_switch_cost_03",
+      "G"
+    ],
+    [
+      "test_switch_cost_03",
+      "B"
+    ],
+    [
+      "test_switch_cost_03",
+      "F"
+    ],
+    [
+      "test_switch_cost_03",
+      "A"
+    ],
+    [
+      "test_switch_cost_03",
+      "C"
+    ],
+    [
+      "test_cover_shared_05",
+      "B"
+    ],
+    [
+      "test_cover_shared_05",
+      "C"
+    ],
+    [
+      "test_cover_shared_05",
+      "A"
+    ],
+    [
+      "test_cover_shared_05",
+      "F"
+    ],
+    [
+      "test_cover_shared_05",
+      "G"
+    ],
+    [
+      "test_cover_shared_05",
+      "E"
+    ],
+    [
+      "test_cover_shared_05",
+      "D"
+    ],
+    [
+      "test_colors_08",
+      "C"
+    ],
+    [
+      "test_colors_08",
+      "A"
+    ],
+    [
+      "test_colors_08",
+      "F"
+    ],
+    [
+      "test_colors_08",
+      "G"
+    ],
+    [
+      "test_colors_08",
+      "E"
+    ],
+    [
+      "test_colors_08",
+      "D"
+    ],
+    [
+      "test_colors_08",
+      "B"
+    ],
+    [
+      "test_colors_07",
+      "A"
+    ],
+    [
+      "test_colors_07",
+      "F"
+    ],
+    [
+      "test_colors_07",
+      "G"
+    ],
+    [
+      "test_colors_07",
+      "E"
+    ],
+    [
+      "test_colors_07",
+      "D"
+    ],
+    [
+      "test_colors_07",
+      "B"
+    ],
+    [
+      "test_colors_07",
+      "C"
+    ],
+    [
+      "test_cover_shared_03",
+      "F"
+    ],
+    [
+      "test_cover_shared_03",
+      "G"
+    ],
+    [
+      "test_cover_shared_03",
+      "E"
+    ],
+    [
+      "test_cover_shared_03",
+      "D"
+    ],
+    [
+      "test_cover_shared_03",
+      "B"
+    ],
+    [
+      "test_cover_shared_03",
+      "C"
+    ],
+    [
+      "test_cover_shared_03",
+      "A"
+    ],
+    [
+      "test_jugs_08",
+      "G"
+    ],
+    [
+      "test_jugs_08",
+      "E"
+    ],
+    [
+      "test_jugs_08",
+      "D"
+    ],
+    [
+      "test_jugs_08",
+      "B"
+    ],
+    [
+      "test_jugs_08",
+      "C"
+    ],
+    [
+      "test_jugs_08",
+      "A"
+    ],
+    [
+      "test_jugs_08",
+      "F"
+    ],
+    [
+      "test_jugs_02",
+      "E"
+    ],
+    [
+      "test_jugs_02",
+      "D"
+    ],
+    [
+      "test_jugs_02",
+      "B"
+    ],
+    [
+      "test_jugs_02",
+      "C"
+    ],
+    [
+      "test_jugs_02",
+      "A"
+    ],
+    [
+      "test_jugs_02",
+      "F"
+    ],
+    [
+      "test_jugs_02",
+      "G"
+    ],
+    [
+      "test_cover_single_01",
+      "D"
+    ],
+    [
+      "test_cover_single_01",
+      "B"
+    ],
+    [
+      "test_cover_single_01",
+      "C"
+    ],
+    [
+      "test_cover_single_01",
+      "A"
+    ],
+    [
+      "test_cover_single_01",
+      "F"
+    ],
+    [
+      "test_cover_single_01",
+      "G"
+    ],
+    [
+      "test_cover_single_01",
+      "E"
+    ],
+    [
+      "test_switch_cost_08",
+      "D"
+    ],
+    [
+      "test_switch_cost_08",
+      "E"
+    ],
+    [
+      "test_switch_cost_08",
+      "F"
+    ],
+    [
+      "test_switch_cost_08",
+      "B"
+    ],
+    [
+      "test_switch_cost_08",
+      "C"
+    ],
+    [
+      "test_switch_cost_08",
+      "G"
+    ],
+    [
+      "test_switch_cost_08",
+      "A"
+    ],
+    [
+      "test_packing_00",
+      "E"
+    ],
+    [
+      "test_packing_00",
+      "F"
+    ],
+    [
+      "test_packing_00",
+      "B"
+    ],
+    [
+      "test_packing_00",
+      "C"
+    ],
+    [
+      "test_packing_00",
+      "G"
+    ],
+    [
+      "test_packing_00",
+      "A"
+    ],
+    [
+      "test_packing_00",
+      "D"
+    ],
+    [
+      "test_switch_cost_06",
+      "F"
+    ],
+    [
+      "test_switch_cost_06",
+      "B"
+    ],
+    [
+      "test_switch_cost_06",
+      "C"
+    ],
+    [
+      "test_switch_cost_06",
+      "G"
+    ],
+    [
+      "test_switch_cost_06",
+      "A"
+    ],
+    [
+      "test_switch_cost_06",
+      "D"
+    ],
+    [
+      "test_switch_cost_06",
+      "E"
+    ],
+    [
+      "test_colors_00",
+      "B"
+    ],
+    [
+      "test_colors_00",
+      "C"
+    ],
+    [
+      "test_colors_00",
+      "G"
+    ],
+    [
+      "test_colors_00",
+      "A"
+    ],
+    [
+      "test_colors_00",
+      "D"
+    ],
+    [
+      "test_colors_00",
+      "E"
+    ],
+    [
+      "test_colors_00",
+      "F"
+    ],
+    [
+      "test_cover_shift_01",
+      "C"
+    ],
+    [
+      "test_cover_shift_01",
+      "G"
+    ],
+    [
+      "test_cover_shift_01",
+      "A"
+    ],
+    [
+      "test_cover_shift_01",
+      "D"
+    ],
+    [
+      "test_cover_shift_01",
+      "E"
+    ],
+    [
+      "test_cover_shift_01",
+      "F"
+    ],
+    [
+      "test_cover_shift_01",
+      "B"
+    ],
+    [
+      "test_jugs_05",
+      "G"
+    ],
+    [
+      "test_jugs_05",
+      "A"
+    ],
+    [
+      "test_jugs_05",
+      "D"
+    ],
+    [
+      "test_jugs_05",
+      "E"
+    ],
+    [
+      "test_jugs_05",
+      "F"
+    ],
+    [
+      "test_jugs_05",
+      "B"
+    ],
+    [
+      "test_jugs_05",
+      "C"
+    ],
+    [
+      "test_jugs_11",
+      "A"
+    ],
+    [
+      "test_jugs_11",
+      "D"
+    ],
+    [
+      "test_jugs_11",
+      "E"
+    ],
+    [
+      "test_jugs_11",
+      "F"
+    ],
+    [
+      "test_jugs_11",
+      "B"
+    ],
+    [
+      "test_jugs_11",
+      "C"
+    ],
+    [
+      "test_jugs_11",
+      "G"
+    ],
+    [
+      "test_switch_cost_09",
+      "G"
+    ],
+    [
+      "test_switch_cost_09",
+      "E"
+    ],
+    [
+      "test_switch_cost_09",
+      "B"
+    ],
+    [
+      "test_switch_cost_09",
+      "A"
+    ],
+    [
+      "test_switch_cost_09",
+      "D"
+    ],
+    [
+      "test_switch_cost_09",
+      "C"
+    ],
+    [
+      "test_switch_cost_09",
+      "F"
+    ],
+    [
+      "test_colors_05",
+      "E"
+    ],
+    [
+      "test_colors_05",
+      "B"
+    ],
+    [
+      "test_colors_05",
+      "A"
+    ],
+    [
+      "test_colors_05",
+      "D"
+    ],
+    [
+      "test_colors_05",
+      "C"
+    ],
+    [
+      "test_colors_05",
+      "F"
+    ],
+    [
+      "test_colors_05",
+      "G"
+    ],
+    [
+      "test_cover_shared_02",
+      "B"
+    ],
+    [
+      "test_cover_shared_02",
+      "A"
+    ],
+    [
+      "test_cover_shared_02",
+      "D"
+    ],
+    [
+      "test_cover_shared_02",
+      "C"
+    ],
+    [
+      "test_cover_shared_02",
+      "F"
+    ],
+    [
+      "test_cover_shared_02",
+      "G"
+    ],
+    [
+      "test_cover_shared_02",
+      "E"
+    ],
+    [
+      "test_colors_11",
+      "A"
+    ],
+    [
+      "test_colors_11",
+      "D"
+    ],
+    [
+      "test_colors_11",
+      "C"
+    ],
+    [
+      "test_colors_11",
+      "F"
+    ],
+    [
+      "test_colors_11",
+      "G"
+    ],
+    [
+      "test_colors_11",
+      "E"
+    ],
+    [
+      "test_colors_11",
+      "B"
+    ],
+    [
+      "test_cover_single_03",
+      "D"
+    ],
+    [
+      "test_cover_single_03",
+      "C"
+    ],
+    [
+      "test_cover_single_03",
+      "F"
+    ],
+    [
+      "test_cover_single_03",
+      "G"
+    ],
+    [
+      "test_cover_single_03",
+      "E"
+    ],
+    [
+      "test_cover_single_03",
+      "B"
+    ],
+    [
+      "test_cover_single_03",
+      "A"
+    ],
+    [
+      "test_packing_03",
+      "C"
+    ],
+    [
+      "test_packing_03",
+      "F"
+    ],
+    [
+      "test_packing_03",
+      "G"
+    ],
+    [
+      "test_packing_03",
+      "E"
+    ],
+    [
+      "test_packing_03",
+      "B"
+    ],
+    [
+      "test_packing_03",
+      "A"
+    ],
+    [
+      "test_packing_03",
+      "D"
+    ],
+    [
+      "test_cover_single_00",
+      "F"
+    ],
+    [
+      "test_cover_single_00",
+      "G"
+    ],
+    [
+      "test_cover_single_00",
+      "E"
+    ],
+    [
+      "test_cover_single_00",
+      "B"
+    ],
+    [
+      "test_cover_single_00",
+      "A"
+    ],
+    [
+      "test_cover_single_00",
+      "D"
+    ],
+    [
+      "test_cover_single_00",
+      "C"
+    ],
+    [
+      "test_cover_shift_05",
+      "B"
+    ],
+    [
+      "test_cover_shift_05",
+      "D"
+    ],
+    [
+      "test_cover_shift_05",
+      "G"
+    ],
+    [
+      "test_cover_shift_05",
+      "A"
+    ],
+    [
+      "test_cover_shift_05",
+      "E"
+    ],
+    [
+      "test_cover_shift_05",
+      "F"
+    ],
+    [
+      "test_cover_shift_05",
+      "C"
+    ],
+    [
+      "test_jugs_10",
+      "D"
+    ],
+    [
+      "test_jugs_10",
+      "G"
+    ],
+    [
+      "test_jugs_10",
+      "A"
+    ],
+    [
+      "test_jugs_10",
+      "E"
+    ],
+    [
+      "test_jugs_10",
+      "F"
+    ],
+    [
+      "test_jugs_10",
+      "C"
+    ],
+    [
+      "test_jugs_10",
+      "B"
+    ],
+    [
+      "test_jugs_09",
+      "G"
+    ],
+    [
+      "test_jugs_09",
+      "A"
+    ],
+    [
+      "test_jugs_09",
+      "E"
+    ],
+    [
+      "test_jugs_09",
+      "F"
+    ],
+    [
+      "test_jugs_09",
+      "C"
+    ],
+    [
+      "test_jugs_09",
+      "B"
+    ],
+    [
+      "test_jugs_09",
+      "D"
+    ],
+    [
+      "test_jugs_04",
+      "A"
+    ],
+    [
+      "test_jugs_04",
+      "E"
+    ],
+    [
+      "test_jugs_04",
+      "F"
+    ],
+    [
+      "test_jugs_04",
+      "C"
+    ],
+    [
+      "test_jugs_04",
+      "B"
+    ],
+    [
+      "test_jugs_04",
+      "D"
+    ],
+    [
+      "test_jugs_04",
+      "G"
+    ],
+    [
+      "test_switch_cost_00",
+      "E"
+    ],
+    [
+      "test_switch_cost_00",
+      "F"
+    ],
+    [
+      "test_switch_cost_00",
+      "C"
+    ],
+    [
+      "test_switch_cost_00",
+      "B"
+    ],
+    [
+      "test_switch_cost_00",
+      "D"
+    ],
+    [
+      "test_switch_cost_00",
+      "G"
+    ],
+    [
+      "test_switch_cost_00",
+      "A"
+    ],
+    [
+      "test_packing_02",
+      "F"
+    ],
+    [
+      "test_packing_02",
+      "C"
+    ],
+    [
+      "test_packing_02",
+      "B"
+    ],
+    [
+      "test_packing_02",
+      "D"
+    ],
+    [
+      "test_packing_02",
+      "G"
+    ],
+    [
+      "test_packing_02",
+      "A"
+    ],
+    [
+      "test_packing_02",
+      "E"
+    ],
+    [
+      "test_switch_cost_04",
+      "C"
+    ],
+    [
+      "test_switch_cost_04",
+      "B"
+    ],
+    [
+      "test_switch_cost_04",
+      "D"
+    ],
+    [
+      "test_switch_cost_04",
+      "G"
+    ],
+    [
+      "test_switch_cost_04",
+      "A"
+    ],
+    [
+      "test_switch_cost_04",
+      "E"
+    ],
+    [
+      "test_switch_cost_04",
+      "F"
+    ],
+    [
+      "test_cover_shift_00",
+      "G"
+    ],
+    [
+      "test_cover_shift_00",
+      "C"
+    ],
+    [
+      "test_cover_shift_00",
+      "B"
+    ],
+    [
+      "test_cover_shift_00",
+      "A"
+    ],
+    [
+      "test_cover_shift_00",
+      "F"
+    ],
+    [
+      "test_cover_shift_00",
+      "E"
+    ],
+    [
+      "test_cover_shift_00",
+      "D"
+    ],
+    [
+      "test_cover_shift_03",
+      "C"
+    ],
+    [
+      "test_cover_shift_03",
+      "B"
+    ],
+    [
+      "test_cover_shift_03",
+      "A"
+    ],
+    [
+      "test_cover_shift_03",
+      "F"
+    ],
+    [
+      "test_cover_shift_03",
+      "E"
+    ],
+    [
+      "test_cover_shift_03",
+      "D"
+    ],
+    [
+      "test_cover_shift_03",
+      "G"
+    ],
+    [
+      "test_colors_09",
+      "B"
+    ],
+    [
+      "test_colors_09",
+      "A"
+    ],
+    [
+      "test_colors_09",
+      "F"
+    ],
+    [
+      "test_colors_09",
+      "E"
+    ],
+    [
+      "test_colors_09",
+      "D"
+    ],
+    [
+      "test_colors_09",
+      "G"
+    ],
+    [
+      "test_colors_09",
+      "C"
+    ],
+    [
+      "test_switch_cost_01",
+      "A"
+    ],
+    [
+      "test_switch_cost_01",
+      "F"
+    ],
+    [
+      "test_switch_cost_01",
+      "E"
+    ],
+    [
+      "test_switch_cost_01",
+      "D"
+    ],
+    [
+      "test_switch_cost_01",
+      "G"
+    ],
+    [
+      "test_switch_cost_01",
+      "C"
+    ],
+    [
+      "test_switch_cost_01",
+      "B"
+    ],
+    [
+      "test_cover_single_05",
+      "F"
+    ],
+    [
+      "test_cover_single_05",
+      "E"
+    ],
+    [
+      "test_cover_single_05",
+      "D"
+    ],
+    [
+      "test_cover_single_05",
+      "G"
+    ],
+    [
+      "test_cover_single_05",
+      "C"
+    ],
+    [
+      "test_cover_single_05",
+      "B"
+    ],
+    [
+      "test_cover_single_05",
+      "A"
+    ],
+    [
+      "test_colors_06",
+      "E"
+    ],
+    [
+      "test_colors_06",
+      "D"
+    ],
+    [
+      "test_colors_06",
+      "G"
+    ],
+    [
+      "test_colors_06",
+      "C"
+    ],
+    [
+      "test_colors_06",
+      "B"
+    ],
+    [
+      "test_colors_06",
+      "A"
+    ],
+    [
+      "test_colors_06",
+      "F"
+    ],
+    [
+      "test_switch_cost_07",
+      "D"
+    ],
+    [
+      "test_switch_cost_07",
+      "G"
+    ],
+    [
+      "test_switch_cost_07",
+      "C"
+    ],
+    [
+      "test_switch_cost_07",
+      "B"
+    ],
+    [
+      "test_switch_cost_07",
+      "A"
+    ],
+    [
+      "test_switch_cost_07",
+      "F"
+    ],
+    [
+      "test_switch_cost_07",
+      "E"
+    ],
+    [
+      "test_packing_01",
+      "G"
+    ],
+    [
+      "test_packing_01",
+      "C"
+    ],
+    [
+      "test_packing_01",
+      "E"
+    ],
+    [
+      "test_packing_01",
+      "A"
+    ],
+    [
+      "test_packing_01",
+      "D"
+    ],
+    [
+      "test_packing_01",
+      "B"
+    ],
+    [
+      "test_packing_01",
+      "F"
+    ],
+    [
+      "test_cover_single_04",
+      "C"
+    ],
+    [
+      "test_cover_single_04",
+      "E"
+    ],
+    [
+      "test_cover_single_04",
+      "A"
+    ],
+    [
+      "test_cover_single_04",
+      "D"
+    ],
+    [
+      "test_cover_single_04",
+      "B"
+    ],
+    [
+      "test_cover_single_04",
+      "F"
+    ],
+    [
+      "test_cover_single_04",
+      "G"
+    ],
+    [
+      "test_colors_02",
+      "E"
+    ],
+    [
+      "test_colors_02",
+      "A"
+    ],
+    [
+      "test_colors_02",
+      "D"
+    ],
+    [
+      "test_colors_02",
+      "B"
+    ],
+    [
+      "test_colors_02",
+      "F"
+    ],
+    [
+      "test_colors_02",
+      "G"
+    ],
+    [
+      "test_colors_02",
+      "C"
+    ],
+    [
+      "test_colors_04",
+      "A"
+    ],
+    [
+      "test_colors_04",
+      "D"
+    ],
+    [
+      "test_colors_04",
+      "B"
+    ],
+    [
+      "test_colors_04",
+      "F"
+    ],
+    [
+      "test_colors_04",
+      "G"
+    ],
+    [
+      "test_colors_04",
+      "C"
+    ],
+    [
+      "test_colors_04",
+      "E"
+    ],
+    [
+      "test_jugs_07",
+      "D"
+    ],
+    [
+      "test_jugs_07",
+      "B"
+    ],
+    [
+      "test_jugs_07",
+      "F"
+    ],
+    [
+      "test_jugs_07",
+      "G"
+    ],
+    [
+      "test_jugs_07",
+      "C"
+    ],
+    [
+      "test_jugs_07",
+      "E"
+    ],
+    [
+      "test_jugs_07",
+      "A"
+    ],
+    [
+      "test_cover_shift_02",
+      "B"
+    ],
+    [
+      "test_cover_shift_02",
+      "F"
+    ],
+    [
+      "test_cover_shift_02",
+      "G"
+    ],
+    [
+      "test_cover_shift_02",
+      "C"
+    ],
+    [
+      "test_cover_shift_02",
+      "E"
+    ],
+    [
+      "test_cover_shift_02",
+      "A"
+    ],
+    [
+      "test_cover_shift_02",
+      "D"
+    ],
+    [
+      "test_switch_cost_10",
+      "F"
+    ],
+    [
+      "test_switch_cost_10",
+      "G"
+    ],
+    [
+      "test_switch_cost_10",
+      "C"
+    ],
+    [
+      "test_switch_cost_10",
+      "E"
+    ],
+    [
+      "test_switch_cost_10",
+      "A"
+    ],
+    [
+      "test_switch_cost_10",
+      "D"
+    ],
+    [
+      "test_switch_cost_10",
+      "B"
+    ],
+    [
+      "test_cover_shift_04",
+      "C"
+    ],
+    [
+      "test_cover_shift_04",
+      "B"
+    ],
+    [
+      "test_cover_shift_04",
+      "A"
+    ],
+    [
+      "test_cover_shift_04",
+      "D"
+    ],
+    [
+      "test_cover_shift_04",
+      "G"
+    ],
+    [
+      "test_cover_shift_04",
+      "F"
+    ],
+    [
+      "test_cover_shift_04",
+      "E"
+    ],
+    [
+      "test_cover_shared_04",
+      "B"
+    ],
+    [
+      "test_cover_shared_04",
+      "A"
+    ],
+    [
+      "test_cover_shared_04",
+      "D"
+    ],
+    [
+      "test_cover_shared_04",
+      "G"
+    ],
+    [
+      "test_cover_shared_04",
+      "F"
+    ],
+    [
+      "test_cover_shared_04",
+      "E"
+    ],
+    [
+      "test_cover_shared_04",
+      "C"
+    ],
+    [
+      "test_jugs_06",
+      "A"
+    ],
+    [
+      "test_jugs_06",
+      "D"
+    ],
+    [
+      "test_jugs_06",
+      "G"
+    ],
+    [
+      "test_jugs_06",
+      "F"
+    ],
+    [
+      "test_jugs_06",
+      "E"
+    ],
+    [
+      "test_jugs_06",
+      "C"
+    ],
+    [
+      "test_jugs_06",
+      "B"
+    ],
+    [
+      "test_cover_shared_01",
+      "D"
+    ],
+    [
+      "test_cover_shared_01",
+      "G"
+    ],
+    [
+      "test_cover_shared_01",
+      "F"
+    ],
+    [
+      "test_cover_shared_01",
+      "E"
+    ],
+    [
+      "test_cover_shared_01",
+      "C"
+    ],
+    [
+      "test_cover_shared_01",
+      "B"
+    ],
+    [
+      "test_cover_shared_01",
+      "A"
+    ],
+    [
+      "test_switch_cost_02",
+      "G"
+    ],
+    [
+      "test_switch_cost_02",
+      "F"
+    ],
+    [
+      "test_switch_cost_02",
+      "E"
+    ],
+    [
+      "test_switch_cost_02",
+      "C"
+    ],
+    [
+      "test_switch_cost_02",
+      "B"
+    ],
+    [
+      "test_switch_cost_02",
+      "A"
+    ],
+    [
+      "test_switch_cost_02",
+      "D"
+    ],
+    [
+      "test_colors_03",
+      "F"
+    ],
+    [
+      "test_colors_03",
+      "E"
+    ],
+    [
+      "test_colors_03",
+      "C"
+    ],
+    [
+      "test_colors_03",
+      "B"
+    ],
+    [
+      "test_colors_03",
+      "A"
+    ],
+    [
+      "test_colors_03",
+      "D"
+    ],
+    [
+      "test_colors_03",
+      "G"
+    ],
+    [
+      "test_cover_single_02",
+      "E"
+    ],
+    [
+      "test_cover_single_02",
+      "C"
+    ],
+    [
+      "test_cover_single_02",
+      "B"
+    ],
+    [
+      "test_cover_single_02",
+      "A"
+    ],
+    [
+      "test_cover_single_02",
+      "D"
+    ],
+    [
+      "test_cover_single_02",
+      "G"
+    ],
+    [
+      "test_cover_single_02",
+      "F"
+    ],
+    [
+      "test_switch_cost_11",
+      "C"
+    ],
+    [
+      "test_switch_cost_11",
+      "A"
+    ],
+    [
+      "test_switch_cost_11",
+      "B"
+    ],
+    [
+      "test_switch_cost_11",
+      "F"
+    ],
+    [
+      "test_switch_cost_11",
+      "E"
+    ],
+    [
+      "test_switch_cost_11",
+      "D"
+    ],
+    [
+      "test_switch_cost_11",
+      "G"
+    ],
+    [
+      "test_packing_04",
+      "A"
+    ],
+    [
+      "test_packing_04",
+      "B"
+    ],
+    [
+      "test_packing_04",
+      "F"
+    ],
+    [
+      "test_packing_04",
+      "E"
+    ],
+    [
+      "test_packing_04",
+      "D"
+    ],
+    [
+      "test_packing_04",
+      "G"
+    ],
+    [
+      "test_packing_04",
+      "C"
+    ],
+    [
+      "test_jugs_03",
+      "B"
+    ],
+    [
+      "test_jugs_03",
+      "F"
+    ],
+    [
+      "test_jugs_03",
+      "E"
+    ],
+    [
+      "test_jugs_03",
+      "D"
+    ],
+    [
+      "test_jugs_03",
+      "G"
+    ],
+    [
+      "test_jugs_03",
+      "C"
+    ],
+    [
+      "test_jugs_03",
+      "A"
+    ],
+    [
+      "test_packing_05",
+      "F"
+    ],
+    [
+      "test_packing_05",
+      "E"
+    ],
+    [
+      "test_packing_05",
+      "D"
+    ],
+    [
+      "test_packing_05",
+      "G"
+    ],
+    [
+      "test_packing_05",
+      "C"
+    ],
+    [
+      "test_packing_05",
+      "A"
+    ],
+    [
+      "test_packing_05",
+      "B"
+    ]
+  ],
+  "prompts_sha256": {
+    "test_colors_10": {
+      "A": "96de5fc846ed957ffd9ecd9f5143678040ab5016e31f0c375b3a8e0305d68e1a",
+      "B": "9931f712359a5775a795f247e47dd3171507e40bf0295d8c00c4303325048735",
+      "C": "b3c5a211769f88e464bf82be5b077d2ab09b3ae954958c08cd47202935eb4f05",
+      "D": "90ad2e93f466daa054d923bff4f85ab55ef6a78235a586e4eeb589418ff9c332",
+      "E": "bca8bdbef3b456529a797f88b8f63f28c7fb4661e713352887b401e0ae3e5aea",
+      "F": "383fbcf141c1f885fb7feb40109e3b9efaa48ea32648f10fdab7c7129df5b4d6",
+      "G": "5be5a0c6b42afaa858ec31fa824a4924cffd56a4b780504244bb3ed9f23e9971"
+    },
+    "test_jugs_01": {
+      "A": "82f0f39c6345d5010a909b03035c5ec4ad20910cc07a9b89396b2c0fff76b7ba",
+      "B": "30e3fecb122908a8de56f578d4a2fb14cd9d457b576177cb006ea8c04706a35a",
+      "C": "1a4b67a5e0ba3cbb87795861c044b69248e7473e5c3b0958be1a658770327337",
+      "D": "b5afe9392702d235cd43f9649181adde71236040dc36756af52c7c6b9a87a31b",
+      "E": "5455400fd5afa3839ed99375d0c5b9224f3ca65607408684901da099e91a178c",
+      "F": "8b475fceee582b06fb7233e495ebeecbe2a4528fc7a014d4ef67b40c1fb6d438",
+      "G": "cbae56921110c0e3749e00d577485bf57c927339d22f6e152f7a29d560c6ba5c"
+    },
+    "test_switch_cost_05": {
+      "A": "cedef1c95c3feb79cd9381ab14eccbc1593ffa0976baf7af40f25531ac7fc888",
+      "B": "2834c68e8c81eb23dc5e89797971a5b94029f8e2080f4496cc083a36e05a0207",
+      "C": "9159f0a348d59f7dba703c693f3fa9e9685cee0037ad291e7a64d78969edaa70",
+      "D": "6567647218575a10bf46f9d74ea060a22a00c3a737459be79f3740a5902b0b0f",
+      "E": "1b018335ff7324ebfa20fbbaec7f814cc57e41f13ff51548fec7994840c2729a",
+      "F": "153a62ac8cffa42b18ca59e9d44151e2977db87a494659a2d9e5efc06cc70ccb",
+      "G": "b26b1f2564339cfc08c5b78044b2f6bd7dc753dda426b27190808d75773eb2e0"
+    },
+    "test_cover_shared_00": {
+      "A": "d791d2ef33ad36aaf7c1da26135155ae266b1b7a1ba92c2146718342db2e5ccb",
+      "B": "9f73182caa24aff102d0d63d2cf392b9b9fad043faf0fc7b40cb4c35625b65e0",
+      "C": "f2525074e65d0a8618032f3583ccf6e0be0f52c0ee87f36ba41e5fa1985e79cd",
+      "D": "591779c905c4132eec3b1d6fadfeffec66fb8410b8b96ad30dfb6846b068a49a",
+      "E": "0f51ff0f12923b177da953e7434252d81bc8e994526e815ccbb68beb84570dad",
+      "F": "498e629854975701d42716603af565da957e8ae816ebd02e7fe5e97bc868757e",
+      "G": "4c8d7df0448485bbd31d89f1ff1fd807c1fdda9a27c715d8217004a71636dceb"
+    },
+    "test_colors_01": {
+      "A": "e55e03f96cec60161c76ee706e58ad55a6ed1d78f1c324c6f019f7ef028fafd2",
+      "B": "824b3c3b404ea048555c31f19ff8d679b9e1d7fe5a2af9c52660d9dee512fec5",
+      "C": "34b0b0c0d4744b0aa3b375165cc9cf9db95cb6f4fe7587d5fb48e2d59f775e68",
+      "D": "82029c0035e71239d579d0dca8e338e9800aac13310e62071cfad9752ad6b9ad",
+      "E": "a262f302149da11414ad9bc45868292f47e440fd328f2e916c1a48306a8c12b5",
+      "F": "8d21f2c8e3c17e9bdc0842af49da28eb203564431a0e26cf74de8beeea9e3002",
+      "G": "a84df0301ccae787152040092cdaaad75555d8201c91a48699e73525ef257d4a"
+    },
+    "test_jugs_00": {
+      "A": "1a633bb86c06270e49bd5980a7f2fd8010cf097c86b7cd8786e3ca6fd4fed9fb",
+      "B": "6142041197372de481dd1a65bcd3a2e9b60109ea5491ea8a32ba55404cb410d1",
+      "C": "ab2e1b427c00befd50d90a585e95e09026add3f03c0d092b88676a1da9343d3e",
+      "D": "1f5adde5998b7b5a4a66a3cf2d9b6beca7b6c3f48dfb4974697acf7c9763b8c0",
+      "E": "a768438f3cc7d7354c2964cd954afbc5528bea1e4788fd10a9c612785ef609fe",
+      "F": "8e19460e3e820d04947394fb8f02becfda415968e4ead02184347918ca7eaf9f",
+      "G": "3b811db9746c15986955f04c96c44e1ed096f596d5770d2f0d93657ea6ef4d58"
+    },
+    "test_switch_cost_03": {
+      "A": "81003389c9296e158203626613e717292aa7bfe3e8e9c5379eb124ab3612a74a",
+      "B": "15a31abbdfefb8ca0031515eb444e3998ea57bd9734bcdf9a3ce985be954ff0e",
+      "C": "15407d5ef2f6f8c717e7abaf65bdef202beba0d26f4d427135fcac5665a54588",
+      "D": "12caaf63b4a569421a1f8586d2cec83eebfa5a5e056d301a2a021c9a30e75312",
+      "E": "def7aa73fd14ed4b5208828bcd17c4e7902dbec0fcc0fca927bec264f3a768a7",
+      "F": "eb8d4c4a83d471ac7aece09232ef6865794ef6068ed4d98017648822463890b7",
+      "G": "bb8f0057e4e24662a8e965a08e19aa004d841567e24a50bff2fa4edbbb74270a"
+    },
+    "test_cover_shared_05": {
+      "A": "f86018226e39c293bead067350fc84cd3ed6aeb328eb5e67bf5a995d2f94c619",
+      "B": "40c781aeef6fec495151c23d5dd93795e2c1bd909ed88f94d0fce18fa13382fd",
+      "C": "2d945a40198011c787bd8c96daebdb8a19aad9036820f9d443f948c3da6d7f96",
+      "D": "e18f40e65fb08e97ad1890ebc2abf52d7065c9f1ee795c9f3f0d7e0ca9c5eee9",
+      "E": "908f4de163d56aa0b9844845f5536f9d4f38594a21242ac6185c090e5ec02082",
+      "F": "b05be0c792bdc39079ffcfb348610117ad8d20ae0ddfbd0adc3a0fef21c5ce9a",
+      "G": "6980d75f024694eccf0e50867488a0a762d386ed91e46f179cd933e1e9ccd2a3"
+    },
+    "test_colors_08": {
+      "A": "f0042a4b686d4f4683683a921dd80e6ad24cb4c7ecc087a57b2d687c70979920",
+      "B": "bf82d08872397bfd1f32ff36bf219d0dae2ee88f85e0b9b2cd4976f82cc2b5a1",
+      "C": "b51b3166cf78563beca1fecb4eba07510cf157f7436b8f55c3f06dc4554322ce",
+      "D": "7393e33ab8b17d5a5093bbb78d76ab6ac5f5ef910a22e1a3649e8bd2f45024e7",
+      "E": "81348f38030888f52d151101d6dfc92fde5f389652e82cfc71ce8bcf51a527bb",
+      "F": "f66cb169b85afe846ef9701ca68127efe8fc461ba42338b461c6ba62c6174527",
+      "G": "9f1fb7069dee89d7f5022bfdf873911ef20ece72d4987695131de842bb70fe5e"
+    },
+    "test_colors_07": {
+      "A": "e961afd02077d097d83663138e0347785dccd9603a6aa2bd6663886f096f620a",
+      "B": "9741ee963da54c166bfcb6889d0764e464cb5d3ef76feb4427b0d5cfc11b3126",
+      "C": "d73796c9122d5627b671d293d751d318d27724cb5e531f02dc8335e401779a0a",
+      "D": "52520b10e9c34f086d86083b958d896b5270830e9adf7291598430ae852cb604",
+      "E": "4d65a9ed3460e14590e0c733264290b241542a12618af6bbd904bbd8c1947e6a",
+      "F": "e17f45376c905d39b8ed6acfca8a3cc3ff0542fb17a49a55f38f455c6e4b368d",
+      "G": "00daf1db5482b91fd5512766e238524514672ec8eee8ae1dbdc2252533351bcb"
+    },
+    "test_cover_shared_03": {
+      "A": "e1c608a8aecd96487060cfa73a0ed6da27ef2fcaaaf15935704132a6fb54b28d",
+      "B": "ccae5ae7b039db892f785b4ca6f796c9de90ddfc3466ff91d15dab3598097a8c",
+      "C": "8f5a28aa9197f0bc5682d00cddf1aea21782252abfa4fdd58649a6ec4f5b919a",
+      "D": "df65760e0f1d07cdc12bff98720979be92457ee67632e81ff6dd1c326ef7f606",
+      "E": "00a770f66e60cc41f10fe0bc19d4b307460e57a20dde1a84d9048e8d8378d901",
+      "F": "f3cdf3d22772d714053971f66d6fc949390f2bd627da92b104e3ab7fbe30892c",
+      "G": "9eb3267cd16df699174950b0f0d67e523ffe9085ec0535c8a9757badb6a74ae0"
+    },
+    "test_jugs_08": {
+      "A": "e5ce48429955838cacf804fafd66187b94759f9514cde6eeadd6ee59653c84af",
+      "B": "254b67de91e1b78dae184b28701a3d045dd0754ff266c9f934888b815d7b6ba5",
+      "C": "885d191b4816eff6900a7972d9a8c96bab35fe6d25dae9857deb2348b0051f54",
+      "D": "625f0bad1582cccaadd1cc213e97704497434b00df81940de20053a3f6724cd9",
+      "E": "410294c688e4ba68f27757919a25811c010bc4964d7302fbc69580714b7d00fe",
+      "F": "24f85e4ee4e0ad5ce155b4478998697ccaadf55417030498d014953b91550f50",
+      "G": "2c1368a9daa6182a57158a2803c092852671fad515dd17f050c3657b50a0d1e1"
+    },
+    "test_jugs_02": {
+      "A": "065d60e59daa4e5b8bfcabcdcef9a0692da705007e7874a8305e49650379d03c",
+      "B": "54946f5a27e17e91f06408f5a70f1f9130749f0a9164b39cf440e7b4f22c94fe",
+      "C": "27df55d70c952c78b532b277234ae5560582bbff1694d36496796d99d669e8cc",
+      "D": "25bca8ab3fa84a4011e3569bf5d90d9d2a1f568ed82986f232036c5e297cfc60",
+      "E": "8f12a708b2ba7489ed86359dc3a92efeff8dc1d6c6da5fa4169bc3dbbc5def53",
+      "F": "a3b85942e115debde66d3271fc3055d2c36f5023a6c40b854eb45dcc864ab4f7",
+      "G": "b74e6af6ea737a2775263834d23d365fef31d4bf75ff78d78e50641fd924d500"
+    },
+    "test_cover_single_01": {
+      "A": "3db1b7b39749e94d07489b77402d498f5640a7f77c46a318d439dc2f07d1c28f",
+      "B": "cd0d45cb2d9534b475d267d5647ef12e2a03172cddba5b3a626890d6d49dd572",
+      "C": "9d98ebb9820fe6fd9f0cdba5822aca9bdbfe7c5bacc6eb4e17b05861bbcd93c2",
+      "D": "9b65ad35b91dad9aff73d5ed033274329081e5257e952c222851e29180333712",
+      "E": "8924cf9aad71e71f65380d7c96eb7bda87b45cc422f5d950922b442e0124f170",
+      "F": "8b2f00abafca9f861c7159af9381b610da239cd1e0c7938c6771c3767080460b",
+      "G": "de25c2560ce4badb2bff1fea72c949fba92257b39509ed62d04be0460dff5dd1"
+    },
+    "test_switch_cost_08": {
+      "A": "c70079f572d0d4106c8390df638edd3fdf176e903cc677b5b51b2821494d6db4",
+      "B": "ed3785d3dc22ecb1957d284f3c011b75b7dcfd66b52fb44ab101f08a2a98aa72",
+      "C": "dc6807e2166b9eaedb9027097a03cce281d432bf557946969225ef905aa56b3d",
+      "D": "1f0babb14995985c8e2cfd5b399b9a6506aba542ddb0a3bdf1c076348ef5e180",
+      "E": "6643126bfb105c2408625e961d93aa89259d737e2a13337e3117a443f64e5b7b",
+      "F": "35a8f2e27c2425e9d3634eb6b81737c093db3fb63b11ac3ce5a1573a153c6b3c",
+      "G": "b1bae700df19c844a5a20829aaac6105823028ba14c43b92e20c57b2c2319d9a"
+    },
+    "test_packing_00": {
+      "A": "dbd04ccb2622f803fe055e26495a4a8be968711c52c0c676eef1588b5e493835",
+      "B": "52aeda438bfb8588550e0d5f18c5b686c99c3c63d215e9b5a06be0c673cd4409",
+      "C": "c2bc9e2f8142020c78273dd7743b544fa8c3c73e3e6b641a50ab75b7dde8df87",
+      "D": "518c6ce71b5041230078410d0a6c619dfeadce36a094778626f35a484019a25c",
+      "E": "c0fd431bf7f3f15f7b07b2806d124df2edf681f199a41c38572c157222e07c4e",
+      "F": "a73582dda8cb13d87840e1d528d8d3e5c6e65dad4eb8c536f93313d0c4848576",
+      "G": "27382fffd0d3036c2e87c3459c0d907f4547ad1a4d836dee4a6cb1ce97aadb25"
+    },
+    "test_switch_cost_06": {
+      "A": "24e29f4ab5420b4e66858ead8c2f8589ac56fb55e70647295d65e2275ec9fc10",
+      "B": "6ac325f10e67a73c3f18a43d70811e1fa14be330ed1c47c911c228bb5b23652b",
+      "C": "0ddbef0273bcbe98e52d121b16790558b811718ba406c537f170c492ff074dd4",
+      "D": "8fbf04d92e18691da04fbbcec829efdae02492b6fde1e1830f80e7148738e5b2",
+      "E": "b7e863cd11e8e1c07c06bc9cd6acb89569d638c3d7b900befc1926d1fbd1c8a4",
+      "F": "b1f86fd33ed192459a4e7519f5a30a4f7de8ed8c5061bc9aa05eaa94d008e2f0",
+      "G": "de5845592152a7b829b8a5584562fad15de24b2d41d64189d771ec0ed2b8291a"
+    },
+    "test_colors_00": {
+      "A": "53b1e6dffce17bc30e1f0334b85fd41bde7c39e0394861474d12b648e67afc4b",
+      "B": "e236f3f96e1c6e9f065115199960b1a48a35a3fab3c3e78213d00dd4f58d3f69",
+      "C": "bf685b6a943cf1f0280dedf617610cfdb8349e193eee5c64503d425ae2dd0d6e",
+      "D": "2c951fd2483ea59f890b881d639378d3e9cea880d6115ffdf2dbddd3ae981347",
+      "E": "9bdbe81948ebb55a1559f75f9c6487a569d5fc81e73fa997c53a04ed984dc6d8",
+      "F": "343903c76c7eeb766ed724a43f71a39e544270ce71bea6f380fcdb3486aae490",
+      "G": "cacf6ef2895feed2763b7276fb93582defac46ec64f3f970443dce05f34e7cc1"
+    },
+    "test_cover_shift_01": {
+      "A": "171de2bc39c2e840eff897e847a3d094581b632972a5f3a9e0c51d6847a1b42f",
+      "B": "1c77801c095a6aeb213bd9d3ed95e68b0025996fc311da75f160f802e38b7c8a",
+      "C": "287914190920754f6827384575a684852acfd9d5f8abcc6cf5872744aba7d31a",
+      "D": "c4e25ce414b8a87af4bf51c5ddb11e3dc8067b52602198168f0f4078f4590da3",
+      "E": "275435fc12fdb30f475490e5e26293a74b7d00b977406506b9fcce192e28d8e5",
+      "F": "a520d074483495a9f5e206b59864fa669472b3cb137cd9da40e64c1e725a42c2",
+      "G": "9eb6264aa41e05afd84f03b4cdd604318f432eaef29385035f51cd0ad6d3fb08"
+    },
+    "test_jugs_05": {
+      "A": "123bdc118a784067e2b7ce1d018e14e6e282ded3bb015ae384f0807ebc7c24a2",
+      "B": "4f6b6b24bd9849f4c438c77ab1f5ebd1754b15eeeef1bccaab710006030edff9",
+      "C": "018ea608389e4a4d0fc623b5f9c730c8128db08480c3bce40b81bd06a7174003",
+      "D": "883fd8b9d922ac161aed7f0c93ba332e03e1b1b44b5a495cb072a63ab1803856",
+      "E": "54a66c606771702dce98ef01fea4cc4746e6f8742810495427e2fdbac4d8743a",
+      "F": "94c6a5dd71d433ad5e55712edf04167aa3cdb39ff68be8811376f23609a36060",
+      "G": "23a762e86f103dbbd6b8d8254a993ed03df411c977d2f8779f61302145827159"
+    },
+    "test_jugs_11": {
+      "A": "1c7e17a88942e2b2fe5dcdd74c540a05eeb1299a7fe947bad9943649c5ef43a9",
+      "B": "6460c67c9390f5e3d125a4c1a72f66eea3ff11e78a8f5cc7925ad1a08cad8181",
+      "C": "6fd8970b8da87451ea38988ebc0a95f1b62b3749e6c0e3eb6da485b713835b61",
+      "D": "bff51997891105eaf32803ddf562fda225fd380cf0db1efacfcfb5b4d2496b51",
+      "E": "be6b6506b2f9af4b9cec86f3a28e738f496e5f5a2d01d547b822fdcba9118c93",
+      "F": "c5680024e0c49cd9c57895033261a3b0cf0f7435955009a3cfab4212476851d0",
+      "G": "19a6e002fd2c1e14ecb1c0efe4240239e60c18778292d60515cd0b808fd22820"
+    },
+    "test_switch_cost_09": {
+      "A": "31a755efb744b7fc7fc73c40bd5e8e6ffb6bf1f177c492fb4d0872a6cc84252e",
+      "B": "f4398115939c8437c99badec8170b0a9041824d7564dea09391b6b6bf440b55a",
+      "C": "bc5ab66eead00bc44b01b258982812046d7dffb1d15faecd3f14725dd3484ba5",
+      "D": "b05111ba40e79f59579995af9d88643c4eeeb7eb27a12403cb73f34ff264e478",
+      "E": "6d502e1026c30edfdceb04293ee1549355bcb65c46c804572e3a3cd8d242d9ee",
+      "F": "ff3c7b30bd9682e670ce6a333328a6b3c762c408dad0f2f37ca7c980a67446c0",
+      "G": "eeddd106c700b39b248a2e17cd91ce5858168c4f1ccab297c6fc699c2abe46bf"
+    },
+    "test_colors_05": {
+      "A": "0bd2edb1f6b712cc8e4f975f43a7e3800ca4f301c992583a5c906764f330c239",
+      "B": "c8f090aed5d7604ec72c65315c27ab5cd0355f3bf877ebfb1d034cdfe8cfbdc4",
+      "C": "273a1412df5e7cff723f4f01dac00f05991069edd8b23a303c4e69fcf549ede3",
+      "D": "044c2cb4faceb92fbe844414aaa6f76b986e91d755d79b010c57bbaf39d70ec1",
+      "E": "b7e33a8fa4e2b5af5ab60780449656b9c97639cb73863f18d9654bcbd9f9547f",
+      "F": "c20573d4edd6f601701bdef61ca16dc87d53b6330bfd121b68221125da88b951",
+      "G": "4b375854ccd294a4de4bd691c6c89fcfd26eecd9f56667d69cd588e6305e0618"
+    },
+    "test_cover_shared_02": {
+      "A": "112a33d373371dc5a8a29e7bc9ebd3c0d9bc47bc424d7a3056679300a0f344d3",
+      "B": "8e9a8ab3bbf5eb930c111e18312a503de32939969f44112835d76f04f1594b38",
+      "C": "e03da7aa1826cc48872a2db5e467ee4e151a6acbe555701154aaeded595893e0",
+      "D": "e3fd4c3b526d141c1addf83e677e2a17273ee5a2af78bfa4b3a8f2f99074c1bd",
+      "E": "8b58763f382a9abec0947423a2e0672db5e0115894bd33c8f6cbaec7a096b6c8",
+      "F": "3d6250b181b27b1cad6be770bbcb3b8d3e9afde67573c5531471750ff985cd77",
+      "G": "3d3bf2f22d7481417e9792220ffc7a63b592dfc0da0917f145c62ea6c364be09"
+    },
+    "test_colors_11": {
+      "A": "99a8ac6ed1bfe450d721f60192c2f026e8f3d1e48904047b28743482ef73fe6e",
+      "B": "504c240b5f935a157af8acd0fc90bd3073c02adf933187e8960c7d1f6eb91db6",
+      "C": "2ed13374a29d4c43fd6941a355bfcb31a698db7a2c784abc138ac9aece1823bb",
+      "D": "8d4ab61344c4f481004897ddd3fe6e11547b5266bcc04e13431122a7387cc1ca",
+      "E": "f51ee03c091caa7be0a2f87c44c67639a59b17f9c401260f4d1df1bc69bbca52",
+      "F": "99fd32f3ca51bd89d1ec37d91fec6ca80cc16a49caabd100b09379ea6c5c4c0a",
+      "G": "10b94d8b8b732750d477445ab09549418566bc77b4e6f0517e4a286310c3abb1"
+    },
+    "test_cover_single_03": {
+      "A": "ad865b53cc9ff9f6472ded4bd4ecccafd7664caaeefb236aedf3b7ecea49a328",
+      "B": "e58fb46bcf502bced03b226cab1446d05d3dcfb344812a647fd17241e123d8bf",
+      "C": "e7c8eb91bd38109b873a8833a4f42a1a1e7dec594ed6ed34b78fb29d7cd2ef91",
+      "D": "b1162324784002cb3ed2c58217f56608b5b18db88ae768c0504167256382ee04",
+      "E": "a94ae9fbcb26db316fa9d37c4a66231f90b0938d0c0830c2b42d5b70dec08cb0",
+      "F": "8c876824e1a6ca788c24332acd493ac84117b76563f1305bf713af125cb8e913",
+      "G": "03512debbd7a9e0562d400a40fa7c7a36b88926dae800540d8b4f355209f7bd4"
+    },
+    "test_packing_03": {
+      "A": "00183007c4eeea65bc0bb90ac47cf2094482ef3f3382f706b37ea4059087b261",
+      "B": "7599a1a0c25bd365c1cd5ea15a2da7abb14e3a947797cbdc5818311a4ce0de9a",
+      "C": "3ea9d7759ea8e9532405dd52df9874414c68f63140b4e32d31f0877c4c01e611",
+      "D": "03f53a115d5b221103c19294bc1190ce1b7e15f1d052e9d03063c5b221c7115c",
+      "E": "20a8c931b77c1afa2cccc6d79b18361c381534bb3d344fa0b50169fd0d79ee36",
+      "F": "2847cd47159d3bf5909f5808e58af4bf94d422baf7d9b0d62f1ffacc36c7f185",
+      "G": "7db99afb73093a48e9f0d9e836c0a03e2e3a2709132e85db4f3428dca202ab25"
+    },
+    "test_cover_single_00": {
+      "A": "7d452198d675edb706e862c96dbfdf25e294b26654fa8a123bb42b406c5ca08a",
+      "B": "2c77b4d36bdd1c50d5e1508091205b10f7bd33d4093b5ad3de42d2d04749781a",
+      "C": "16ae65a5f386a6765e2b548aa1c68dea16175d351e9e86fc63d7e77d53ff2770",
+      "D": "4bc46f8b9244bf54d68720c98876adb058d44319e2b9f57f605fcccdb8529bd5",
+      "E": "17fb14771d9f9b6485519296a6a29338b277598efe49148553cb8369dd3389dc",
+      "F": "ad9469dbee63037c2437fb9a133601253b917c819a90c6735b63f3709938c002",
+      "G": "38a425359492366a0eca8cebd056abad49302243badf407b2010616de54a9fee"
+    },
+    "test_cover_shift_05": {
+      "A": "29203ed2bcf9f171c1319401d3f01798bc037b0bc553e521c25054a4581b71c7",
+      "B": "1f4a3ff8e13e62428a782a1d31d970529105358e75063cde1f3beace906cd1f9",
+      "C": "61fb78eba378f79cd99d6db0d330833be2464e4a90e6a50ed0513a190e24ffdd",
+      "D": "b3684c08a8e9bf1abe6983fc61854c22845a56669d3d693830b39d63d086758a",
+      "E": "3ac32b3e77467453a4e5c73806a4ca2051e3404185db1950067844dbe51a6a32",
+      "F": "c75f0fc919fe8faf11275fdb1075ea469de4acf7445c980d57bd05e93664f419",
+      "G": "b766839e3a12c2cc9228f62b64db0bb7b91dc20985819671d8ed97ff48bfe779"
+    },
+    "test_jugs_10": {
+      "A": "ae59edf867a0aad17cd730ad4efa1e30b5ef0f99dfdcfbdeb68f27b2f1f53016",
+      "B": "9a855d8f036f1df71ac33b589d599fa802b837a9bd6045e398eddfcf5882f2f8",
+      "C": "3031efda5b096309ea81c95be2bccd50ea57945739876230dc66ecfb02a1fd25",
+      "D": "ac580ccdc5a4221ae89268199227e15b2a3f44b7cb7e37ce6fbc7e5beda41ad7",
+      "E": "0a98da6e263b5055feccbbe5bcee970e94b310fd412a22eec0b37023de086579",
+      "F": "647d1ecabecae2e520c81d1f3b879c869809fbace53dd1791ee7ab878afb9ddd",
+      "G": "d7c55780f475520c8da8026668b6897fdb53e64996d38821c4501912b6076f36"
+    },
+    "test_jugs_09": {
+      "A": "acb856254b95c37ce97c6fccc6a604f65944b991fbd318c434a657b69bf998c1",
+      "B": "1905fb072c6d34f852b30512477ddd25b1cddf55f517c06f7787828ffb9b1d8d",
+      "C": "48cf10f285af00257e4f6a458fdda33416b3fe248c085747988cc703bad88fc7",
+      "D": "3a23291b08e6da36c98c926055d4fb16c262cd934d42301f9c35dd65009e9e81",
+      "E": "2e99126b3a9f723aa16c231ae7881e8ad76839897896b4f2c942b407b75fd420",
+      "F": "e2b07614c4fb985c68922a8f491df86ea47962a9b26fb4b6a09e246d86f924f8",
+      "G": "d14bb83d14abf0915611a2f287134206bfef7aabb1682c4674b4ef774bafe8db"
+    },
+    "test_jugs_04": {
+      "A": "22bdc53529aa25ac37812f57d62e5c18e8bb4b7ac7a4c9a788b0b46695c06bad",
+      "B": "a7e59cc136195955a3c52387f23623fb91f9f6ab46efd47eaa4444f6385cd172",
+      "C": "a6b7c8745b26c1b560ff24ad1316c9333c4c1669aae56f78345624df6c962b50",
+      "D": "c25442e5bd2a87bd08bb6b68897a4428a976bee459f68b01acc2079f35df8e6f",
+      "E": "20d0f0c4f3952b64d45ad4963c1d37bbcf96473fa7952e8546de3e4d6a2cc187",
+      "F": "5f3c525b7462b5c5518e11b1f03feb1b823329d4a36242791033ea20bfc83e51",
+      "G": "8e6d46a216a7e109f12cb3f8d653f29113ef25b0aa235de1087b1cba43633e22"
+    },
+    "test_switch_cost_00": {
+      "A": "415b2865373f4bbaa4308a547f26dfdcea3acaeebbb0fff04c178dd1a35ffe87",
+      "B": "d49afedd5e1cedbc025c0d7ab3655705f727840e4b810edeb4da7ca78fe87f29",
+      "C": "81a81ff8d4ce85f89d9d1b23dac867eec2662553194bc998409f6a5935e2e19d",
+      "D": "2ad30f994d55cfaaab7e915d6541f68e00758d888465476b685584e3196d35cf",
+      "E": "5996b77411fb0afa9875efc690dd80cb231f632f483555eec353667f3f134b8a",
+      "F": "c12dc78d3e55b7a601a3cf0566d8d75ce54ebe020522b65fe46f3ef789f7bdf2",
+      "G": "4990c2c8722f51e9d3a49af7d25334e3cb72e85f460100cb87bfa8a08f237e5e"
+    },
+    "test_packing_02": {
+      "A": "3c58d911f25359bdac6c9588b84773691b0a6f4c13b1f9129cf7602795383c21",
+      "B": "ce00996bf5445489aedeb6b8ec755e64c34989beca414e2ede9c239c95243815",
+      "C": "1570961313ba3eb7f2c35e7e2a829c32f620918d98ed0db684a275497c5c9980",
+      "D": "91c1ffd2c4c7e7e58aabf111ff71c1069f4bc2370fba4bdfcd95ef5de52e1d2d",
+      "E": "4493091b9d96b736e23ce0bf319dd1717297f748eb33920f4063779bd63aed6b",
+      "F": "fd26da108f5c59782312f64c31d74a66cf7b4b0d9862ad2b10c012314debb12f",
+      "G": "7c449fa7589119d39bce861cbdeeb1ea24e3f890194b540f15ea89ba927a8628"
+    },
+    "test_switch_cost_04": {
+      "A": "e7d18a2ddadcbd0939ee3386aab74a7b07d850df48477221cf096e3d59ee6a84",
+      "B": "2400aad27b8638d19345d27e78eb2d7534944d918355077edf15ddd87ed66622",
+      "C": "0fa8575509de3ca52becde087dd6ac54de482ca704b50f8e3e3881ff13e9baa9",
+      "D": "2e9be5bb8a0015a1417d15d07534f4fba6e2434f708654a2af1df232f137d486",
+      "E": "c01932cc065772611ed8525a3c3ea6c0b01de03defb7f8c0f36d50ad23d17f04",
+      "F": "9a4c309f034b1ec90dbd0add0fad72d226bfda9ad3e8743c712efe18444486f3",
+      "G": "759b71480ec3b8e04eb8efb8d5454a2092b19a3b8cce5621de6cab211fd9dcc8"
+    },
+    "test_cover_shift_00": {
+      "A": "894f5b0e3adf6dabd1aa9d5513492caf918990861537f027d6490a0d2a4a1eaf",
+      "B": "cc6d3f7b7a1baad5de946e929bfd5c13cd496d5f330839e090d47f1bf89d7cba",
+      "C": "3461101f505ad9fb0ee416d693ca07ec8ebbbc33c7de166ecdbdc045dbd92e4a",
+      "D": "b3a29f9078d1d93d876732ca87163e6b42ad3de18a8ce190672b7c76bc678b9e",
+      "E": "2686384e89a78f3eee9b508235b9781b17231c0f40f78ed28fab6f72eb42b146",
+      "F": "3d15e501af0ac7b412010fdb949e0a9254c545b6aeedeab4f1a37c17d217961c",
+      "G": "dbe19ac333c2a68991d1a5d7fae09e5f77a2abb09dee0e8a82bdfb5ac52dd4b8"
+    },
+    "test_cover_shift_03": {
+      "A": "9df0617a0ff36268a36cedaa9a2b6d71eb03b5d6f8cf9ea7b956447f978991e9",
+      "B": "15887f1b1be215b6ed68c7a1bc962e54bb85191d1ce52c44fbde62bfcf360530",
+      "C": "232c19dc0e9f4aa68d8dbc16e790b857b2eda2fed2974cb1ae5a53f5394882c4",
+      "D": "3d856b4779dfa29f061442696cc33634021ca616ae6dd5983741a85f8d791613",
+      "E": "df1842af5737f6dfd98658bc52fc6e16fa0fe7b9a5470802209ff8c3b3b9b0ec",
+      "F": "d95819dcabe1264a455f6c00dd50d18189dd4287fb57cb389880129d9df48cef",
+      "G": "671edfb21733fe3a547dce8e8d023c11162b2182c5b387cfc2ad2772d7c58a84"
+    },
+    "test_colors_09": {
+      "A": "7f091e1b817bbc88ba89b6111cea7a97d63d1e2ba6a4e935144e5f7a2b377916",
+      "B": "adb83929b40312178999742425c8d6dc8aa783637988f461510eb3a1128256ab",
+      "C": "303cd113e7d3e8a9c837653361246c141b325331f92b6e7fadbd4ea4f8a51a6e",
+      "D": "36b73aaeab365a81a8ab6de2f847a52bacb5602443008f353c8a249526772c8c",
+      "E": "ff3c6b50c9431bb0becb4871005473f02e81039db21c1abae5d8259b08b0f436",
+      "F": "a785705c8c360e9dcc2f5ce58f8f8137f859dcf7aff44ae5e91b9eac17a953cc",
+      "G": "157506464d742c41cc40d4f14ad2dea1a04bb9a4672c6d340536505f931685da"
+    },
+    "test_switch_cost_01": {
+      "A": "e59e425dd9eac66602ff3ef6838b45dca9fdba37a0ed88b5c773a1b03765ca20",
+      "B": "811e793923b8a2453dcf2d0d5f6e8e092cf456cdfee3c2485cdedb62b66b9449",
+      "C": "c637b28afe8c515058e5587957f75046c7ab0297fa8cc430d3cf61269c00f3d8",
+      "D": "c60a62445ecede69e77f329b87e108e30f03548374580ef754f60f7d98fceb91",
+      "E": "ba1d37fd94530e71f7178ab8a07054ad95beed02a777792f0673d8b41557f615",
+      "F": "aa3de3ee08567e89d4c1980c3922de865c6fcef1b26b315e388d03404fd93d27",
+      "G": "f7c03643773bab63fd505ffc4395eada92441637ed9fd70b18efb722692da1a1"
+    },
+    "test_cover_single_05": {
+      "A": "9f31efe131e11841cce0ce9edb555c3f6004690457d6ca59e0ee8baf9fd5bcdd",
+      "B": "a980e54484d61aa54c8848a022272799feedd8bed99cd75b71c05b5e7226e491",
+      "C": "d11c684fb7326ae6c1502d8d130643b19931ad1dac900b874d9ecb1fe8fd5777",
+      "D": "aee84fd7465e0293d9dfc8f6dabf9b67cefa8bf79ee9d38ad29f3e040e99650d",
+      "E": "e6d8d4a2503a0c8a678bab09e0b5a34d01fe4d3b8e2d2b57cbfff2bc513bcba4",
+      "F": "71baeff4fd28ee5117e84e3e55b2fa0e586270a90cbd1e267f826311aa06550b",
+      "G": "c34e04089a54ab4b6730bfe9a90642d2b78fc9a1d6401f481feeaae19932c1fa"
+    },
+    "test_colors_06": {
+      "A": "8043a0b95e74192bb55a8ad52884b3b5bca7abe34be7943547578387f98f9205",
+      "B": "de2147fb2a9e9a2af1c898fed3b77fa90096bdd3801d58d107f802cbeba8bf6b",
+      "C": "0e5b6116d69783e2da14699164f4e0f6c610e02889fd3168d4a40f6de21632c8",
+      "D": "55054783eb2f3b2505329f1a5c1a72002759d6f4ea87c91acdc0d1f345be91ec",
+      "E": "8780da9e937c92ac965cba79fcb96bde9dd1996324baa7916f28afdf63d2f5df",
+      "F": "09cf7a31ec6d97dffc068e5e51f1f4694b18014655b9f9ea0a307d8b732d36f0",
+      "G": "302ce45714dcad8dd315759848dce18d6a005be865c72388046780d3b280a815"
+    },
+    "test_switch_cost_07": {
+      "A": "5d5e2607636a63d310d1cc09ebaa33fa14cbd35b49d39c90357fa6f08581a6cc",
+      "B": "85089fbce874f794815775c3dbeb53be9f2edbd6babbddaef2b96c118d841511",
+      "C": "88487ecacf80c06f3d67acd1a83377944a74a6919e650257c4814343bf35d763",
+      "D": "9048a93ab3a03b7532ab02f11dca5935375228a6427c3ad9b69c806ce899563b",
+      "E": "2b14cf2c787ec5229dd81bb579fe71136ad17e32bbf0faf83d7869537a04d1ea",
+      "F": "eb2fdfc4ed711c3de2762c381703df5e6983f7ba8a2881edeb06e3cb63173397",
+      "G": "94dbb786efc991c889d33c75fc595d1d4f01ec96529767629f3023afabdfa2c7"
+    },
+    "test_packing_01": {
+      "A": "edaa583e9cabf1138306f558ff314abd8571444f6ea688afc48b7cf9b6aac282",
+      "B": "82b00a4c89be2367ed43b9b6eb80524765db08fb6d30fa113328e20cfb8185ed",
+      "C": "4dffdad69030affac12f0ff8233837f5e45da75b67abe09611bf45df8ccdd37e",
+      "D": "8ab3798ad1cc57fe48453d122a2a1264b7433e6a9d79c7927b498bd4c9d2e8a4",
+      "E": "396f522da6fea6780712ecae7dd9eeb97d4fda4343708ad884503c0f63613b70",
+      "F": "8b03c6c2808f54d2f0b9ab04cbd85af69bd53e483762b80e101b955a0d1caadb",
+      "G": "b83e86d8cd05c80a597e57b32de091cd3d22153b0bb67354f3c6283ca154f198"
+    },
+    "test_cover_single_04": {
+      "A": "0e5add5efb17d609afc37d21cf1efe19847dfbd8f1e5e76f1bdbbb7264c86f44",
+      "B": "5b08a1c2a6af27af1c8804905c8d8512f8f5cdd82e9ebd4e43ed2d3986cc5a0b",
+      "C": "a44ced40b41dbeb6961507047f29ba657c380342b04553324d41c47c20706b7e",
+      "D": "e3299c900c843fc34f68ebee31f5ed8c756c5c61c6692330f686c1e5edab8770",
+      "E": "3d34878752da4481d662c829562d118e2bae82289f3103bd9070a2a11886c420",
+      "F": "7189c3d906dce3480fa1d52a09bce463061824908ad18d1d5d3d2eee359726c8",
+      "G": "560a27a65a72556a9266a20ad36ee8a0d0735a7036e77b7459680f08f3a89a5e"
+    },
+    "test_colors_02": {
+      "A": "0025f96041b6cc63175a58178b2651aee9398ce2403878d4d9ccb7ca9d643348",
+      "B": "503a0ac8e4fa4818a5229978d916d2aa5798651403c44dded3c90c76bb99d2b7",
+      "C": "bf93aed2cabef4d6dec58f1b8ec534647bc1772ab29c0e50872b51002de8d828",
+      "D": "414d1052df515dbfa399eb6f947534642c43f638d45ce5ecce22226ae8462ea5",
+      "E": "b55e54c3e59bbdd8c85d093f85f1f1f61a991c2e955de40db0ca762088b37269",
+      "F": "b06c9a928a906fbac49a85ec4fb905bbc1685011acabaca425c9f3c536261cf6",
+      "G": "f436f95fcb62105fb23af673d59ae1c8840b2955fc705c389cb5479ea4040009"
+    },
+    "test_colors_04": {
+      "A": "f963fe5f44f2fdf3189daf8ad30ff5d2b633080320c6ca322ee1d132d63a84f1",
+      "B": "827fe79e499b695c1ebbcd84697823896fcfbdec9bb099fe1c2ad30638edf017",
+      "C": "7b334aa11c99143c8dbcd331c358f0f78835cd9a91c7d97b5bdab2eac158269f",
+      "D": "24359881d987fd89511613929997f1be44c95f5e75e5ebd48938a93541c35b54",
+      "E": "c72937da3052180e9bbd64ef1e6cccface82bcbbae05829dfb798ee0aeb35e33",
+      "F": "aa4134a7661226048538b1fcbdae4455d49277bb524b25ca0613cdacaebd5342",
+      "G": "bf989631937489f1989a1d2efaa5df358fd9681004306848244de750568ceca5"
+    },
+    "test_jugs_07": {
+      "A": "6ac664c324d5a8ec975431629824b8655634470ad687de2af647dda5827e7dcd",
+      "B": "6be064d63bae3b558bd64e7a06d86a14d03dcefeb08da93bdfbb4b9780d44173",
+      "C": "717d6b60992610a8b4d27f411e6658c193316fc1cb758c22d9dcbd652a46a648",
+      "D": "5d99df7835818a0f5af923856bcada7424fe13d230f50135fc60eb17d01a74e7",
+      "E": "d10f06b1d09e456ed636e3cc474f78eb848eac6b130155a3e42fa2cb0fc4469c",
+      "F": "2945805f2fbc4ee0197ee9b32caba360271b8c77572790419f3bccfd6213f96b",
+      "G": "1ead3fd966d8d408441336c3034a82ceb8c03640b321ae0c0b3541a30b562adb"
+    },
+    "test_cover_shift_02": {
+      "A": "3462cc121fb5dc03ae4a4c517223e750c8b93dc2b7670048a954f553d0ec7a4b",
+      "B": "a15e1cc3b64c9b75704ef5e2d58df2436b252caef3e15efb5785d516704c8546",
+      "C": "cdcd8647694b6193574651b8f1c02d1e072eaba7da19c03fe43a5526468ee7b8",
+      "D": "1a824bcf0ecf494e45dcbe917fa8183c7b5331483756f260c411338d5916fbf9",
+      "E": "34486e9e6bf669e41488ce821b059c5ba865ec7c6fdc1c4749f69d93ee638e52",
+      "F": "1eb68d0a3d40142bcc0814b3df12f0a275be8ba64298317c5176cf1da8d298e3",
+      "G": "91dca2ff9de93def250ee863c289d4273e72f7fa4afd29fac170b5af9e686a1d"
+    },
+    "test_switch_cost_10": {
+      "A": "6b4d2318ff3a572a4e8a4a43fbc8f0b7b6c4b2baf59c22a8124886d0050e0ac2",
+      "B": "a263f2c2ebda12ce9db7f9e874ee8d6426606291173ac9ff3e7eb8ccb2c46363",
+      "C": "c2aeed7b19b1b2a09f2310d285a9ba91dbd12a5fd2394aabb17918449b009799",
+      "D": "043d5257baefe5ec7dae037a64f758fb790fcfa9eb7ba5267e15c6eaa51774ad",
+      "E": "3aeac450c44eb7324103eb177aa449d678849a3b9356d08c4279cac7a737fd93",
+      "F": "49274a01b366cbd019ee49664d17b93118da0f1a7bc30c15939d5f1a1b048410",
+      "G": "7c50acf17b46a3d06ee4ea1a5bfb192e35b2bde016adde9f6c893b5e627b55c7"
+    },
+    "test_cover_shift_04": {
+      "A": "48a680016e847a70e8b8b01cfb75dbd34a09eaccbf8b322d4a211442815565d1",
+      "B": "7606d7e1d9b81d21294833923f84e5b7ba62586633ee2047433796ab330a2040",
+      "C": "7518198fdfa332e7cbaa0ddb62188cc7c2202700820ee2434df4fd5967ac2fbf",
+      "D": "27e265e7d980cc0b15d2daa1d73e376458b60a26570bd3f248057ef237ba3a8a",
+      "E": "47f24f4cc52b6bdd0f84e0af28b24842411cf3214eed292a7ed4f0056f66969d",
+      "F": "141ba6128c2d1b3fc9723c5f7f953fd7d015e93da2f845544d8a2d3c85017e72",
+      "G": "c019e176e8e941857de73b69715f5eeb15d27734d987f083514d9b566e55d01d"
+    },
+    "test_cover_shared_04": {
+      "A": "0b75f3a5c851ec11048217d9d1e3f01ecaafa9da4ee3e259be647b6c7a7395e1",
+      "B": "c9a0a0f9256a8feeb61f02701d38770028c8e01da2a55a1ab5012b645edc29e0",
+      "C": "265ab2dc322749b8572f1537f706a8085034144be13a06fdcb3ce6e482140cb2",
+      "D": "446a42a33ce31f55230130da514b1a7fe8a7862e442677effdcd9b5779dfc61e",
+      "E": "b3541967a01caba9dc6b7cddacca76c2afe619ba0fd15d596c29c0c1ee50df7c",
+      "F": "c4c0702737f2eaa7c1abd653b81e1801ee6b90eebd7cf49cb5e061678d0f8261",
+      "G": "7626182d1604af066f4ee719917772023c2f5115e0ac11c3375459adbb845eba"
+    },
+    "test_jugs_06": {
+      "A": "b116da30e03b3913b56615cb02416ebf426fc069127811428f94dd1d162aab3c",
+      "B": "531dfc287cd065cee590dbd38cca69e61af5114728fa0ff55017c5c8b0b82f8b",
+      "C": "5a3f95e6dfc457ca1a8c6d418745d3cdc38aaa07ed3855148b1ed80ca024a068",
+      "D": "9636e1d6d846ff76c2ec487559e4f89d56589ff8228076e9c248cacf85e1e6cc",
+      "E": "a80285e3043076e46183cf39390447aef29ac2feb57840466186eae689900742",
+      "F": "779ec865ccb5f6cfba01ca8a96d0cc300d9985bd4c556dff8df7966804c6bba1",
+      "G": "e54b2a63d398caab17636fffc0f081a0c89967d26bf983d87ce382710b31d7f3"
+    },
+    "test_cover_shared_01": {
+      "A": "37beefe941baf1e511be56e1e5eed3342b6972cb0dfbb63d2adb46ad55cf3a1c",
+      "B": "1c32d931df2bf1c3710fcac8ef8968f9fadbfee773811de316f88d75df459b62",
+      "C": "9d7a268829da4152b2e4cb4738dd58b7a2aaac680a88cb177b62d7b71a3679f5",
+      "D": "f6a07d2ac6ceebfe531288a06f389c5244b48010ff5c7cfd555303367a8f62a2",
+      "E": "dd3d6e347e4a526849cdc25d0dc88f2bfd715891a6d605ae76427305299f55c0",
+      "F": "652c9240ce5f9614fcb82a9220eb3940839b5a59477ec8c0a2cbcdc2dc51c605",
+      "G": "62cbb560f072693a9d4b29454ed066a56a7c246e3deb6e2f158ccffd47dfdc62"
+    },
+    "test_switch_cost_02": {
+      "A": "57ffffb39c6efb33f5241db20e4d7cbb12bd640ae0615b2764d803923660eb9d",
+      "B": "76d26d4efcc09c7839ee08bf610bdcf98bdc962b3852aa93732a83cc5db63f6a",
+      "C": "f8fa12cfab84f336de90b238fa8013d81947482ab2907c57df60525112f73af2",
+      "D": "9f2539beaf768e0b6dd4d16cc0cf502db20d1518300c592c31fc8afdc9ed62b3",
+      "E": "ca83509d5af113912cb391c7cea9954512f180ec65dad227c4df14ba123b7486",
+      "F": "79c4913aeb53af0f0cb3c04c7b7cf04d13e225ddf18aedab694e5faa39fd6f68",
+      "G": "05c291dedc5a4fffdc8dc86300bce064ef3db7d2fd8dfa523d87af51e757ac2d"
+    },
+    "test_colors_03": {
+      "A": "0bb0e884b8bcd060c894e5b7a74cc53e89eb178368dfa95cbe3e60d6441a7ec3",
+      "B": "34909165c04342b4da1f5adcc293e0160cbfee4ed06941f8a820a578bcf1c55d",
+      "C": "edaf2f26e1605d61c5c40ae54341b35ba05c40273094a79481c2d7cb9e85ac72",
+      "D": "6f282a887ef7e7fd0b46dda77a6600dca7e7562f6dd0cd16b9fdd9199904a1aa",
+      "E": "e1c30fe4bb87b9732a50fade86abb83b9fde86de6d92f990b490be198c6ac786",
+      "F": "d29bdf81bc56ed0fb6c4e2821c168349736059eb52c333413ef2a7b2a6f4218e",
+      "G": "41b7f64bbca36f5a02074bebbc0a90798d099e953277b5c71197364be33839b3"
+    },
+    "test_cover_single_02": {
+      "A": "0c161ea18be46c6d3e013316c4222e0ad2a1442404e5a190163af4db94123b31",
+      "B": "b54c9c46981959b4212f4e28bf9343c3152dc26452d54448ab7fcaf58dce1c9c",
+      "C": "09b1be4c2aee1b37f5a296349f40bc443be516c45d57d23160c6fb55e2aed6f1",
+      "D": "3769a556a805694aa1bf0033abb529886b17fa23548486b1668cc1dcea6cb7b3",
+      "E": "7e8d4349912a6e4698035baac5db37b075f1ee06e484274362bb84a46b1d2e17",
+      "F": "8835171f02e752ca6337e49d36e26374b1328abcae2b436d3ab8641f67653b31",
+      "G": "36efff604a9b10831637f3332284604a8ab0f6b3c9ee6cd61375f33b34a37542"
+    },
+    "test_switch_cost_11": {
+      "A": "d19ffe83648884653c78afb11708db153b44bfbf4759878bb4f5891adfedcbce",
+      "B": "76a8bd40b9326aade8fd0106a164a04a9172f5637f7910f9073f13a3646e72ee",
+      "C": "4491305ee3d5e67ff640afb2a3b18aab88fb9530df6e4a86b73d4c890b9c1408",
+      "D": "868845668f8d53f73c6054aa529d39f3bf6b9671d724528fcd785393dba22472",
+      "E": "0210a66adc4e088249ec1a1dd7c4b5df5aa33e92b7a3438c808d0b1351f626ea",
+      "F": "46404c13815562dabefdf7a0e1264c59de1df268b6ead1a20a19ca6ea3f13620",
+      "G": "9003246d91adfd30cb6fa9f302ecfe31f65728253af04c2e2db490d5f6baec33"
+    },
+    "test_packing_04": {
+      "A": "e7e05a8ca480ee5d24d3c3db54152209aa5190bef71eb8ddcde7756665bae3cc",
+      "B": "cf723bf0b4b327a79a62a10e3348611c0224adf45943723821f60568acc111b4",
+      "C": "9e72c70904b83b45906b4cc5da058727935f1aba5d26bab297abb728108904bf",
+      "D": "80d0b77dd8f1af40c7670c0a12d5f4112c3737871666de69f286bf2fe0173797",
+      "E": "05c716a2905e8a18bef9050b1d677d9d6f16e6d90ef5bc8629c07cb6bd50c94d",
+      "F": "61d9b9a55edb1b55c8445d48c67e13b012ae4a4c74b21fbb17e3d6246eeb5063",
+      "G": "7183676ad787117817fa7fa52260118605da1a171537ae60239fb79e3ed98efa"
+    },
+    "test_jugs_03": {
+      "A": "eef99bb7d4169616f8aa616961fe68ea56816d2bc1d401593334d60874165ca1",
+      "B": "3fd40c63327db54a059332a6f9c91195df0443cacf30fa0b066f37059dcacd4a",
+      "C": "b75c1ed651bdb1ee2db57e49a715dc3ecf3e0dee0cd6138c71f9d3263e0732fc",
+      "D": "51c24af21f3ec1ec4ed8c5a5830503738deef97b7cf39acc6ebd4abdd8acb7c6",
+      "E": "502cddf89142300eeeb1263842844db2071f95a17c7f0c40f9e04e1c78adb750",
+      "F": "0bdbbad1bd10ea41f1c86ec764d113672e868886c06882e92a7858d4a51c1891",
+      "G": "1aa1ce95fd5daabe9ea3f2f18c4eda2e459302099129ade633a566e1af5f1e63"
+    },
+    "test_packing_05": {
+      "A": "17481b94ba2817d5b7d4df1e7781254a84eeb4bcdb9bb4c513823fa12fe74253",
+      "B": "681582c0cd76cd249a3480582608d50fa6096fb804ebc6a3d0d3795cd319467c",
+      "C": "effaa2e73c1cbb11e3c1df49fd68d7bfa91fb8f8d4131a2ed745cf41b2e16a91",
+      "D": "20ab10bdea316539f5807c9ffe4dd86336b1a8c76915451762688683c65e6110",
+      "E": "9925c4770c4c61fb3cf40fca76dcfdb4072995637a1e517fa847ab4f6a240ce3",
+      "F": "12bb9996121464c9eb771550c765c7e37f369326f1064b87a734251083af9337",
+      "G": "f735ba241413f73995377a7df23df3c244cc8816504d0515c7ab39db430f0e2a"
+    }
+  },
+  "levels": [
+    [
+      6,
+      7
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "seed": 91021500,
+  "valid": "dev3",
+  "checks": {
+    "deepseek": 15,
+    "astra": 16
+  },
+  "gate": "Each model must independently score 10..16 on the same twenty validation questions before formal calls."
+}

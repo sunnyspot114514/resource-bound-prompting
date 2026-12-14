@@ -1,0 +1,1225 @@
+phase,model,model_id,id,arm,answer,finish,correct,score_reason,input,cached,writes,output,reasoning,total,price,currency,basis,effort,cap,request_sha256
+dev,astra,gpt-6.3-astra,dev_jug,A,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,158,0,0,87,27,245,0.004744,USD,list_price_estimate,low,6144,916c8706cf915604b0fc4ec689260f02304358158dafa4005b8bd3a607e8a2b6
+dev,astra,gpt-6.3-astra,land_619848753361065374,A,no,completed,True,correct,279,0,0,5,0,284,0.002432,USD,list_price_estimate,low,6144,47c7f7a7420b7e94a474e807015036678eb3d60d1bbc6fcd6dc8eb5128b0c9bb
+dev,astra,gpt-6.3-astra,un_4_original,A,3,completed,True,correct,67,0,0,5,0,72,0.000736,USD,list_price_estimate,low,6144,ea1b63a521b28e2fd10785b3b480aeec9f9c8961c3ae938ce61075da7af038f8
+dev,deepseek,deepseek-flash,dev_jug,A,"[
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A""
+]",stop,True,correct,182,0,0,561,474,743,0.002426,CNY,list_price_estimate,low,6144,916c8706cf915604b0fc4ec689260f02304358158dafa4005b8bd3a607e8a2b6
+dev,deepseek,deepseek-flash,land_619848753361065374,A,no,stop,True,correct,303,0,0,823,821,1126,0.003595,CNY,list_price_estimate,low,6144,47c7f7a7420b7e94a474e807015036678eb3d60d1bbc6fcd6dc8eb5128b0c9bb
+dev,deepseek,deepseek-flash,un_4_original,A,3,stop,True,correct,92,0,0,31,29,123,0.000216,CNY,list_price_estimate,low,6144,ea1b63a521b28e2fd10785b3b480aeec9f9c8961c3ae938ce61075da7af038f8
+dev,kimi,k3.1-pro,dev_jug,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,239,,0,600,525,839,0.043907,CNY,plan_api_equivalent,low,6144,916c8706cf915604b0fc4ec689260f02304358158dafa4005b8bd3a607e8a2b6
+dev,kimi,k3.1-pro,land_619848753361065374,A,no,stop,True,correct,359,,0,109,95,468,0.012079,CNY,plan_api_equivalent,low,6144,47c7f7a7420b7e94a474e807015036678eb3d60d1bbc6fcd6dc8eb5128b0c9bb
+dev,kimi,k3.1-pro,un_4_original,A,3,stop,True,correct,147,,0,36,25,183,0.004359,CNY,plan_api_equivalent,low,6144,ea1b63a521b28e2fd10785b3b480aeec9f9c8961c3ae938ce61075da7af038f8
+dev,minimax,MiniMax-M4,dev_jug,A,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,350,128,0,596,536,946,0.0130684,CNY,plan_api_equivalent,low,6144,916c8706cf915604b0fc4ec689260f02304358158dafa4005b8bd3a607e8a2b6
+dev,minimax,MiniMax-M4,land_619848753361065374,A,no,stop,True,correct,471,128,0,136,135,607,0.0044734,CNY,plan_api_equivalent,low,6144,47c7f7a7420b7e94a474e807015036678eb3d60d1bbc6fcd6dc8eb5128b0c9bb
+dev,minimax,MiniMax-M4,un_4_original,A,3,stop,True,correct,259,128,0,119,118,378,0.0030734,CNY,plan_api_equivalent,low,6144,ea1b63a521b28e2fd10785b3b480aeec9f9c8961c3ae938ce61075da7af038f8
+test,astra,gpt-6.3-astra,areach_-1111435978795325206,A,yes,completed,True,correct,179,0,0,5,0,184,0.001632,USD,list_price_estimate,low,6144,ef5b47df1d1893e64bdbfdae775aa062b6a0c9a6c681b4cd10c4c823199ddba3
+test,astra,gpt-6.3-astra,areach_-1111435978795325206,B,yes,completed,True,correct,253,0,0,5,0,258,0.002224,USD,list_price_estimate,low,6144,7e4b0326a015379e097fba10d2220e20caa478c174006db31cb63e648ddc3761
+test,astra,gpt-6.3-astra,areach_-1111435978795325206,C,yes,completed,True,correct,256,0,0,5,0,261,0.002248,USD,list_price_estimate,low,6144,952c2a0ac1e730d09fb1cffea496c14956c9659dd39e1460b864e74db0b40c27
+test,astra,gpt-6.3-astra,areach_-1502113976886974126,A,yes,completed,True,correct,257,0,0,5,0,262,0.002256,USD,list_price_estimate,low,6144,08924fb18055f51166b981bdccc971d0235c122511b2c18fcc1049e0f32fa89b
+test,astra,gpt-6.3-astra,areach_-1502113976886974126,B,yes,completed,True,correct,331,0,0,5,0,336,0.002848,USD,list_price_estimate,low,6144,171d4bc45905add33202baf1dcb78ca0e6e5c12a401b5ada6835cafc94258780
+test,astra,gpt-6.3-astra,areach_-1502113976886974126,C,yes,completed,True,correct,334,0,0,5,0,339,0.002872,USD,list_price_estimate,low,6144,7a53d59250a6e635dcd67983c325b156de0fd3ece6b3c4eff21f2867ce692422
+test,astra,gpt-6.3-astra,areach_-395911225839478783,A,yes,completed,True,correct,181,0,0,5,0,186,0.001648,USD,list_price_estimate,low,6144,dadf4422360ad277eb893776780f4d0fa7ef2c64ec294367035e16f3855a87e2
+test,astra,gpt-6.3-astra,areach_-395911225839478783,B,yes,completed,True,correct,255,0,0,5,0,260,0.00224,USD,list_price_estimate,low,6144,7589e2b4937f56740628a07b138d294971772e22a5414bc95c271d43f077d8ae
+test,astra,gpt-6.3-astra,areach_-395911225839478783,C,yes,completed,True,correct,258,0,0,5,0,263,0.002264,USD,list_price_estimate,low,6144,ea8a6641aafe58833c21ad1bd9cd14274b6bd07c131b865929720ab5970d1e2d
+test,astra,gpt-6.3-astra,areach_-4561319760216957932,A,yes,completed,True,correct,359,0,0,5,0,364,0.003072,USD,list_price_estimate,low,6144,0dba980195a04f216b7065bc7b189907a57b8f40b5ca9d1fc2421688ffa953b2
+test,astra,gpt-6.3-astra,areach_-4561319760216957932,B,yes,completed,True,correct,433,0,0,5,0,438,0.003664,USD,list_price_estimate,low,6144,0478d830074a1336b594d800a4916aac2121335981a428b48494e979a41db3f3
+test,astra,gpt-6.3-astra,areach_-4561319760216957932,C,yes,completed,True,correct,436,0,0,5,0,441,0.003688,USD,list_price_estimate,low,6144,f55c13fa0bef5848a4a356791538e8c9a72d0ea74be5c371a1d51eca67da3def
+test,astra,gpt-6.3-astra,areach_-7164236778301594118,A,no,completed,True,correct,169,0,0,5,0,174,0.001552,USD,list_price_estimate,low,6144,910f1c475033970bb2441483c78563b463ccfa48bfed8bb6f09e07d1d7ca42df
+test,astra,gpt-6.3-astra,areach_-7164236778301594118,B,no,completed,True,correct,243,0,0,5,0,248,0.002144,USD,list_price_estimate,low,6144,dfcffbc6e0a87f4d68ba3e09933edda4d57593b4c55fec9614a22280adf3243a
+test,astra,gpt-6.3-astra,areach_-7164236778301594118,C,no,completed,True,correct,246,0,0,5,0,251,0.002168,USD,list_price_estimate,low,6144,9eae4135bf37cf38d571a7086cae39b8311ee4835aa9b2e4ce09e59f34e145ad
+test,astra,gpt-6.3-astra,areach_-7341678854950350349,A,no,completed,True,correct,152,0,0,5,0,157,0.001416,USD,list_price_estimate,low,6144,5481fe244c8ef4811fb0a9499ba11484f596aecf905a2b48929e795480079146
+test,astra,gpt-6.3-astra,areach_-7341678854950350349,B,no,completed,True,correct,226,0,0,5,0,231,0.002008,USD,list_price_estimate,low,6144,47d0add424a7e6d2c68586c276cd3a11f237a237fc0002f5f7bc0acd02584f71
+test,astra,gpt-6.3-astra,areach_-7341678854950350349,C,no,completed,True,correct,229,0,0,5,0,234,0.002032,USD,list_price_estimate,low,6144,bb37b7894f06f6840e5da608a900e5407f3ddda7bfd0918557f8ba7a3cd79ebb
+test,astra,gpt-6.3-astra,areach_-8042048943001215427,A,no,completed,True,correct,381,0,0,15,8,396,0.003648,USD,list_price_estimate,low,6144,218c0fea7a08d879ee3b0a3fa48b3f1807f5aa1d5d462c6c0a89ba50ccbf27ca
+test,astra,gpt-6.3-astra,areach_-8042048943001215427,B,no,completed,True,correct,455,0,0,15,8,470,0.00424,USD,list_price_estimate,low,6144,63a520f06ee5fb2894bca35ebf833fcca6814a93a7c910c40fb95ccf80203317
+test,astra,gpt-6.3-astra,areach_-8042048943001215427,C,no,completed,True,correct,458,0,0,15,8,473,0.004264,USD,list_price_estimate,low,6144,f4d139f714e990103b042e49e77b51fd7ee935a98420b1aa083e07bf1896efa5
+test,astra,gpt-6.3-astra,areach_1960596875631641725,A,yes,completed,True,correct,165,0,0,5,0,170,0.00152,USD,list_price_estimate,low,6144,a30d2997c9735bd03b7af47b88a42185ef570e406c01b264f7494682ac0baa82
+test,astra,gpt-6.3-astra,areach_1960596875631641725,B,yes,completed,True,correct,239,0,0,5,0,244,0.002112,USD,list_price_estimate,low,6144,94c8560fcfba344e690fafcc256c11340b716a3f15d822c323364a2c2cee8c62
+test,astra,gpt-6.3-astra,areach_1960596875631641725,C,yes,completed,True,correct,242,0,0,5,0,247,0.002136,USD,list_price_estimate,low,6144,04d800fcc38911646e40dc3cf742647124bff7630fd8bd0d01c440ad26ef6fc8
+test,astra,gpt-6.3-astra,areach_2566074982906870688,A,no,completed,True,correct,240,0,0,5,0,245,0.00212,USD,list_price_estimate,low,6144,7ac365719afdaccd7dc6e3e3fe2a9e97194be5b3ea239111e0ede0494f983909
+test,astra,gpt-6.3-astra,areach_2566074982906870688,B,no,completed,True,correct,314,0,0,5,0,319,0.002712,USD,list_price_estimate,low,6144,526ab37c2e1497e37df8aa77ed846d24806c65341ec7f4639d7ade1f07bae378
+test,astra,gpt-6.3-astra,areach_2566074982906870688,C,no,completed,True,correct,317,0,0,5,0,322,0.002736,USD,list_price_estimate,low,6144,d6fa891e8d98e129f41c68432d5267694b4b1ce3171a833226d8b58204daf8a0
+test,astra,gpt-6.3-astra,areach_3276849274604368659,A,no,completed,True,correct,175,0,0,5,0,180,0.0016,USD,list_price_estimate,low,6144,5b269873822f998bbc220bcc00ca9eaed8c0ff9cd08e72c1f5f3be55c30da894
+test,astra,gpt-6.3-astra,areach_3276849274604368659,B,no,completed,True,correct,249,0,0,5,0,254,0.002192,USD,list_price_estimate,low,6144,7af1f2bc613f011af5f8f30709cae4bd2111cfec92ae6cd1a4d0b8fc49d1210c
+test,astra,gpt-6.3-astra,areach_3276849274604368659,C,no,completed,True,correct,252,0,0,5,0,257,0.002216,USD,list_price_estimate,low,6144,bedcc032e5efc1a6b4aaf2dbe2ca53fef6e39d3be8b2d2a4543b561cd7f56c1a
+test,astra,gpt-6.3-astra,jug_01,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,158,0,0,49,18,207,0.003224,USD,list_price_estimate,low,6144,2b9549c3aac10a933b9c7d75da81b3456cec39fcc28b6279ec59c425d48b6848
+test,astra,gpt-6.3-astra,jug_01,B,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,232,0,0,49,18,281,0.003816,USD,list_price_estimate,low,6144,8f7c7147d64b2a44e9a78a7d4518e2184db5b6aab518a08ea688d3e085d30acc
+test,astra,gpt-6.3-astra,jug_01,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,235,0,0,51,20,286,0.00392,USD,list_price_estimate,low,6144,b6800607f4635779de03a590cfac3e9b264f886cdef2dbb3c6f67e4ed07c1208
+test,astra,gpt-6.3-astra,jug_02,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",completed,True,correct,158,0,0,71,24,229,0.004104,USD,list_price_estimate,low,6144,2a8e8031e0468207f9b220b4ae91744575c13862da76542c6073343fa6f0d486
+test,astra,gpt-6.3-astra,jug_02,B,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",completed,True,correct,232,0,0,73,26,305,0.004776,USD,list_price_estimate,low,6144,37dd61a8f89c53c7ba9db55f7ccdb615dbc87558179801e2fe867040bc3d8dcd
+test,astra,gpt-6.3-astra,jug_02,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",completed,True,correct,235,0,0,73,26,308,0.0048,USD,list_price_estimate,low,6144,eb6e9323428feaba316d3d18c96eee516ebf6ab939fa9cbd370a3ea3267946d3
+test,astra,gpt-6.3-astra,jug_03,A,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",completed,True,correct,158,0,0,113,58,271,0.005784,USD,list_price_estimate,low,6144,3ca8e20dbdbcf9cb6115e6549b970437adc35f124d0ab31d2e9fa0be29d8fbb3
+test,astra,gpt-6.3-astra,jug_03,B,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""pour A->C"",""fill A"",""pour A->C""]",completed,True,correct,232,0,0,143,83,375,0.007576,USD,list_price_estimate,low,6144,cdbdc0e715ae8107b33de8b5069a0567d4057f132d4954e0f288c4aa6f2c6d2d
+test,astra,gpt-6.3-astra,jug_03,C,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",completed,True,correct,235,0,0,92,37,327,0.00556,USD,list_price_estimate,low,6144,e2da0b94f09cd1efd2173a79f1e7dd0497c6538b9e16e17c38dcec7745673b67
+test,astra,gpt-6.3-astra,jug_04,A,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,158,0,0,56,20,214,0.003504,USD,list_price_estimate,low,6144,a8ae920e112874b422691732ecd58098d3b72adae3eea55310254f34208114bf
+test,astra,gpt-6.3-astra,jug_04,B,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,232,0,0,73,26,305,0.004776,USD,list_price_estimate,low,6144,df835df461a89103b28a03c9ebba53514696ba3f0288abf3af53aa81701aab3a
+test,astra,gpt-6.3-astra,jug_04,C,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,235,0,0,53,17,288,0.004,USD,list_price_estimate,low,6144,754ee61f6f742462addde5570259d05264901724e6b2f07194cc056f997f04f6
+test,astra,gpt-6.3-astra,jug_05,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,158,0,0,79,32,237,0.004424,USD,list_price_estimate,low,6144,9e88a524664f53ca3f2cc9188db98ebf5f4ef33b87e3fae1fbe54ca5a116ccd4
+test,astra,gpt-6.3-astra,jug_05,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,232,0,0,70,23,302,0.004656,USD,list_price_estimate,low,6144,511fd4cc2faa19ed6eef4fc27978df6ab6352a78b022d3c159135d3da556c7d1
+test,astra,gpt-6.3-astra,jug_05,C,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,235,0,0,66,19,301,0.00452,USD,list_price_estimate,low,6144,fd7c9307613632d36c2c5738dccdc77f602e5a72384613bdb88a9d255e164ea3
+test,astra,gpt-6.3-astra,jug_06,A,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,158,0,0,110,50,268,0.005664,USD,list_price_estimate,low,6144,885784590887db1d32364642208808547f125c300a2b7b93c5047850cb063217
+test,astra,gpt-6.3-astra,jug_06,B,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,232,0,0,87,27,319,0.005336,USD,list_price_estimate,low,6144,8c9497b1e75be2846b0c87e5ff7daf4a8a69a4ce197d8450078b5d9b06c57770
+test,astra,gpt-6.3-astra,jug_06,C,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""fill B"",""pour B->A"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""fill B"",""pour B->A""]",completed,True,correct,235,0,0,102,28,337,0.00596,USD,list_price_estimate,low,6144,af0ca7ae0791f4fdac6bf3a350b5475b9b1219ad1c1e0d019c8d7c5bf388389d
+test,astra,gpt-6.3-astra,jug_07,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,158,0,0,50,19,208,0.003264,USD,list_price_estimate,low,6144,34bb68f20e1964a50e22561e14090f8f5916131fabf3f66b9d10bfbfaa726eb4
+test,astra,gpt-6.3-astra,jug_07,B,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,232,0,0,54,23,286,0.004016,USD,list_price_estimate,low,6144,36a259059cbf8788996001a4ceb19b342aac2e10075f77a6c98b860ddde0f45b
+test,astra,gpt-6.3-astra,jug_07,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,235,0,0,50,19,285,0.00388,USD,list_price_estimate,low,6144,e84b935b82603e9bcd24bcca61981cb82e7615868ecedc5341d59622e544a874
+test,astra,gpt-6.3-astra,jug_08,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",completed,True,correct,158,0,0,104,41,262,0.005424,USD,list_price_estimate,low,6144,e838ce209281ab05f8f80c375cd18c3c1890efeb524767baed6d548b085321c5
+test,astra,gpt-6.3-astra,jug_08,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""pour B->A"",""fill B"",""pour B->A""]",completed,True,correct,232,0,0,108,48,340,0.006176,USD,list_price_estimate,low,6144,753e81b6542e90b9f7afaa704cae9ebc0a9a7fec2d9b3a8c9d7a252074dab645
+test,astra,gpt-6.3-astra,jug_08,C,"[""fill C"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,235,0,0,98,35,333,0.0058,USD,list_price_estimate,low,6144,7a88b500fedb1c53ec2eee101d56c0b451f0b358828b6a43ba21369b3946b0e3
+test,astra,gpt-6.3-astra,jug_09,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",completed,True,correct,158,0,0,86,23,244,0.004704,USD,list_price_estimate,low,6144,5676e2ffd48e0418e1806efd583b6a55f8beb7439088f2d344bbe26131dd0d43
+test,astra,gpt-6.3-astra,jug_09,B,"[""fill A"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""pour A->B""]",completed,True,correct,232,0,0,98,38,330,0.005776,USD,list_price_estimate,low,6144,0baba442fe8155a0e7377f27ce067e9c9fa83945cbaa76f11e50158b596371bf
+test,astra,gpt-6.3-astra,jug_09,C,"[""fill C"",""pour C->A"",""pour C->B"",""empty A"",""fill C"",""pour C->A"",""pour C->B"",""empty A"",""fill C"",""pour C->A"",""pour C->B"",""empty A"",""fill C"",""pour C->A"",""pour C->B""]",completed,True,correct,235,0,0,85,17,320,0.00528,USD,list_price_estimate,low,6144,331899f80f186daf3619574fd02897522be624c454e83ed2b9698932dcc5ebea
+test,astra,gpt-6.3-astra,jug_10,A,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",completed,True,correct,158,0,0,29,0,187,0.002424,USD,list_price_estimate,low,6144,a8bb9c39348947fc7ee981af529e7b11bba8a957544eaffcc182d2646a33cee2
+test,astra,gpt-6.3-astra,jug_10,B,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",completed,True,correct,232,0,0,54,23,286,0.004016,USD,list_price_estimate,low,6144,4561f86b504fd8c9216e8d33aac852215a40c93d904b486dc19ff0e2b1360315
+test,astra,gpt-6.3-astra,jug_10,C,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",completed,True,correct,235,0,0,53,22,288,0.004,USD,list_price_estimate,low,6144,903cf5b07fe99d6857f41fe675142440ccb8fdf69f491bce291d1b22cd4454e0
+test,astra,gpt-6.3-astra,jug_11,A,"[""fill A"",""pour A->C"",""pour A->B"",""empty C"",""fill A"",""pour A->C"",""pour A->B"",""empty C"",""fill A"",""pour A->C"",""pour A->B""]",completed,True,correct,158,0,0,69,17,227,0.004024,USD,list_price_estimate,low,6144,a66bab25360e14bdad3968d542bfbbc83516c8269e8eeee278fd7c52a0cbe19b
+test,astra,gpt-6.3-astra,jug_11,B,"[""fill A"",""pour A->C"",""pour A->B"",""empty C"",""fill A"",""pour A->C"",""pour A->B"",""empty C"",""fill A"",""pour A->C"",""pour A->B""]",completed,True,correct,232,0,0,70,18,302,0.004656,USD,list_price_estimate,low,6144,51e2ce84e51c4ec34dc12995a7c9841e1b5124f746ed252370506aec9ff1159b
+test,astra,gpt-6.3-astra,jug_11,C,"[""fill A"",""pour A->C"",""pour A->B"",""empty C"",""fill A"",""pour A->C"",""pour A->B"",""empty C"",""fill A"",""pour A->C"",""pour A->B""]",completed,True,correct,235,0,0,70,18,305,0.00468,USD,list_price_estimate,low,6144,6b3626e28de5d3c0582dfc194a42d5bf8823802bd4a80cf5e7f11fc9739b3e46
+test,astra,gpt-6.3-astra,jug_12,A,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,158,0,0,102,39,260,0.005344,USD,list_price_estimate,low,6144,9942289b9278669aa46d5d6e7be3d6b88a613a577e92f2d53cff476942eb50b1
+test,astra,gpt-6.3-astra,jug_12,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",completed,True,correct,232,0,0,105,42,337,0.006056,USD,list_price_estimate,low,6144,fc22a6bf06ea25fd089bda23e322943ec7644babe2d1cadc336c2f0942295398
+test,astra,gpt-6.3-astra,jug_12,C,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",completed,True,correct,235,0,0,123,68,358,0.0068,USD,list_price_estimate,low,6144,28f456a85ecca8ad25c6809cea237dff5b992d63bacfc8456b4b29e386c90c10
+test,astra,gpt-6.3-astra,jug_13,A,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",completed,True,correct,158,0,0,58,19,216,0.003584,USD,list_price_estimate,low,6144,6812f41e0d13b632c937d501c284e8bdfbe1dc3713032c1d56fbf10a8efc8c05
+test,astra,gpt-6.3-astra,jug_13,B,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",completed,True,correct,232,0,0,64,25,296,0.004416,USD,list_price_estimate,low,6144,5379fafcdc4805f83645ac7899749b89f7418f6e78f85ca91d930a8740e7083d
+test,astra,gpt-6.3-astra,jug_13,C,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",completed,True,correct,235,0,0,57,18,292,0.00416,USD,list_price_estimate,low,6144,307472d3e8172a79e84939cc8b5fbe931a66a7e5892a9878360ca8d629c151f4
+test,astra,gpt-6.3-astra,jug_14,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,158,0,0,73,26,231,0.004184,USD,list_price_estimate,low,6144,65ea8076d4e19d9921efaa20e3d75f94fa453bf87a53380d704bf040421a1b6a
+test,astra,gpt-6.3-astra,jug_14,B,"[""fill B"",""pour B->C"",""pour B->A"",""empty C"",""fill B"",""pour B->C"",""pour B->A"",""empty C"",""fill B"",""pour B->C"",""pour B->A""]",completed,True,correct,232,0,0,68,16,300,0.004576,USD,list_price_estimate,low,6144,0bf9fd9e8fc8a47f31ff607ebb4fb0e4155aa57cab708d031cf511ea973bfc24
+test,astra,gpt-6.3-astra,jug_14,C,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",completed,True,correct,235,0,0,79,32,314,0.00504,USD,list_price_estimate,low,6144,6b53b4573e3220dc96c5188905602be888561179b4a70ecf00ab936673926d4f
+test,astra,gpt-6.3-astra,jug_15,A,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B""]",completed,True,correct,158,0,0,93,30,251,0.004984,USD,list_price_estimate,low,6144,179746aae54806a83bcede33f8107712586458d475681fd41209287c5c661782
+test,astra,gpt-6.3-astra,jug_15,B,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B""]",completed,True,correct,232,0,0,77,14,309,0.004936,USD,list_price_estimate,low,6144,a02b51e03228fba8e5f62130363d54104a5ab91b72e5be16bdcb4df1f0817346
+test,astra,gpt-6.3-astra,jug_15,C,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A""]",completed,True,correct,235,0,0,75,20,310,0.00488,USD,list_price_estimate,low,6144,c90fbe23199f40aa2f18ecfccbaa13634f487ad73db81367263f117555b0a651
+test,astra,gpt-6.3-astra,land_-306709117252800840,A,no,completed,True,correct,1259,0,1256,5,0,1264,0.012784,USD,list_price_estimate,low,6144,6eb83a173fc394f10f9566ccb8f50bf11acb6d3e463ec0e445483f0bd06d3c0b
+test,astra,gpt-6.3-astra,land_-306709117252800840,B,no,completed,True,correct,1333,0,1330,5,0,1338,0.013524,USD,list_price_estimate,low,6144,0549ca306a38838a56ba6ebcca11bcd5e6e9b462c852feca7c139dd583baf0b2
+test,astra,gpt-6.3-astra,land_-306709117252800840,C,no,completed,True,correct,1336,0,1333,5,0,1341,0.013554,USD,list_price_estimate,low,6144,3afacca7146b7dfb3cc6997bba9a90c1505e07038fc93ecfdc727c469c743ed9
+test,astra,gpt-6.3-astra,land_-6177815315037371298,A,no,completed,True,correct,717,0,0,5,0,722,0.005936,USD,list_price_estimate,low,6144,7a5c7f2ee57da3ec11f6605a91e7e7239a30fe33aa511babf498012518b23dbe
+test,astra,gpt-6.3-astra,land_-6177815315037371298,B,no,completed,True,correct,791,0,0,5,0,796,0.006528,USD,list_price_estimate,low,6144,cd6e384bdefcfbb13e92f65f71c5967d8729dd5eec88d71ce2b134fcdecd5752
+test,astra,gpt-6.3-astra,land_-6177815315037371298,C,no,completed,True,correct,794,0,0,5,0,799,0.006552,USD,list_price_estimate,low,6144,8155f5129aac0afff1bf3535253e92ed42782a4c76168c47941275c1c5190728
+test,astra,gpt-6.3-astra,land_-7132194892185575922,A,yes,completed,True,correct,451,0,0,25,18,476,0.004608,USD,list_price_estimate,low,6144,164080b67cd8ed65e6e4fd6ff246eacb87bde30309b6c93ca2145538559612e2
+test,astra,gpt-6.3-astra,land_-7132194892185575922,B,yes,completed,True,correct,525,0,0,19,12,544,0.00496,USD,list_price_estimate,low,6144,7406a953b562b9b15792780968f0e2d9a7b4bec1af0d1ad89a60c27c0783642c
+test,astra,gpt-6.3-astra,land_-7132194892185575922,C,yes,completed,True,correct,528,0,0,19,12,547,0.004984,USD,list_price_estimate,low,6144,c4a11196bd2fcdba48b45b28007be37cb513020f111d169f0cf22f3674c65577
+test,astra,gpt-6.3-astra,land_-8173230092299897472,A,no,completed,True,correct,397,0,0,5,0,402,0.003376,USD,list_price_estimate,low,6144,ba60b553a680b88de6a0bc74440149914fdecea4b885d994932d5dd02e6edc26
+test,astra,gpt-6.3-astra,land_-8173230092299897472,B,no,completed,True,correct,471,0,0,5,0,476,0.003968,USD,list_price_estimate,low,6144,1837afbcdb8e3015bd322ac1764fe862bab9379714c25ce635e5fda0e043c1d8
+test,astra,gpt-6.3-astra,land_-8173230092299897472,C,no,completed,True,correct,474,0,0,5,0,479,0.003992,USD,list_price_estimate,low,6144,9985316655225ae53a074ddcafbda46282db3a30b111a1197dfc092d92c7635e
+test,astra,gpt-6.3-astra,land_4991027463510983589,A,yes,completed,True,correct,393,0,0,5,0,398,0.003344,USD,list_price_estimate,low,6144,62d189790f15b3b64a1dc9238215038ac7238dcb3df7b3b484e51b987a4820a8
+test,astra,gpt-6.3-astra,land_4991027463510983589,B,yes,completed,True,correct,467,0,0,5,0,472,0.003936,USD,list_price_estimate,low,6144,7d29c991bcfe8a11a399c26a23a397e20291a376370811f36e314265b57abbab
+test,astra,gpt-6.3-astra,land_4991027463510983589,C,yes,completed,True,correct,470,0,0,5,0,475,0.00396,USD,list_price_estimate,low,6144,e4e8387ccb8b48ebb29d094bcbc153a85e131b3c4b36be1c9deb0cc6bc5c8204
+test,astra,gpt-6.3-astra,land_5174141819573240570,A,yes,completed,True,correct,384,0,0,5,0,389,0.003272,USD,list_price_estimate,low,6144,f0b80f76e91302c99cedb83af62ca0d68bd6f45deac43c80a406606288408fd1
+test,astra,gpt-6.3-astra,land_5174141819573240570,B,yes,completed,True,correct,458,0,0,5,0,463,0.003864,USD,list_price_estimate,low,6144,f1b49784fb0f832872d35813857b59d17a4efe0e25f34f9e50e7b71847d1ba59
+test,astra,gpt-6.3-astra,land_5174141819573240570,C,yes,completed,True,correct,461,0,0,5,0,466,0.003888,USD,list_price_estimate,low,6144,cf176aa8c1342de2457e7abda10536c8146784bd5e4ab68f9fbd70184250f6a6
+test,astra,gpt-6.3-astra,land_6552383347815092369,A,yes,completed,True,correct,899,0,0,5,0,904,0.007392,USD,list_price_estimate,low,6144,6a48441634f3d706ece83cd7269bd4221d5e91581ce281ef085e19b9ba789223
+test,astra,gpt-6.3-astra,land_6552383347815092369,B,yes,completed,True,correct,973,0,0,5,0,978,0.007984,USD,list_price_estimate,low,6144,fa03042c2df1b2f18701c2d0e4d39ca5f9a017fe9169ee1e10103fb8a01ffa64
+test,astra,gpt-6.3-astra,land_6552383347815092369,C,yes,completed,True,correct,976,0,0,5,0,981,0.008008,USD,list_price_estimate,low,6144,7386c27fa1d6a845f400e26076bb150e5d208fcd0739c1dcf399bb4083eb1199
+test,astra,gpt-6.3-astra,land_6667684931946719687,A,yes,completed,True,correct,394,0,0,5,0,399,0.003352,USD,list_price_estimate,low,6144,2fe608f0c034090a1e5be6bb4afd14261d8653de40f4ef8cf90932f3007ac74c
+test,astra,gpt-6.3-astra,land_6667684931946719687,B,yes,completed,True,correct,468,0,0,5,0,473,0.003944,USD,list_price_estimate,low,6144,b48036281281dda46c6ec03b26712fc9029539a3ce79ff19f6c03f08257fe7ca
+test,astra,gpt-6.3-astra,land_6667684931946719687,C,yes,completed,True,correct,471,0,0,5,0,476,0.003968,USD,list_price_estimate,low,6144,31455a8a1641a916dc822817d7043b4107fb91f1eb125a710680ac09c50599f9
+test,astra,gpt-6.3-astra,land_7526694284247197983,A,no,completed,True,correct,388,0,0,5,0,393,0.003304,USD,list_price_estimate,low,6144,f87ed8713bc9e6e9e7a7a6994b3a0914229031f12cc6192f5d9204139ee65266
+test,astra,gpt-6.3-astra,land_7526694284247197983,B,no,completed,True,correct,462,0,0,5,0,467,0.003896,USD,list_price_estimate,low,6144,582ca5a0d85c25409c088ca83a6ec34d9a6ea81f0877064f4938d50c8496cc38
+test,astra,gpt-6.3-astra,land_7526694284247197983,C,no,completed,True,correct,465,0,0,5,0,470,0.00392,USD,list_price_estimate,low,6144,569658ba297abb49907a6c1a050044b38834467f004764b09c1e4e5f8d26e6ae
+test,astra,gpt-6.3-astra,land_8271286163224714230,A,no,completed,True,correct,840,0,0,5,0,845,0.00692,USD,list_price_estimate,low,6144,1ec5e1f8db3b28f70d2d1d522b900e5ce0e3fd88d9cb85ea8667e99ef481dcfb
+test,astra,gpt-6.3-astra,land_8271286163224714230,B,no,completed,True,correct,914,0,0,5,0,919,0.007512,USD,list_price_estimate,low,6144,06fadb216f58db871a5f8a5d0b42d4a7f012c586e189af84e9e7e7f5309fba76
+test,astra,gpt-6.3-astra,land_8271286163224714230,C,no,completed,True,correct,917,0,0,5,0,922,0.007536,USD,list_price_estimate,low,6144,e9f86b6d752ad5398037969b1dc9a2c1743ea6deaf8bd3ecccfb330003a5412a
+test,astra,gpt-6.3-astra,reach_-1048307014425651264,A,yes,completed,True,correct,388,0,0,5,0,393,0.003304,USD,list_price_estimate,low,6144,296b1d5aa479e1c4dffd1624db8db584500089ed3de8f5231c2321fd970c58db
+test,astra,gpt-6.3-astra,reach_-1048307014425651264,B,yes,completed,True,correct,462,0,0,5,0,467,0.003896,USD,list_price_estimate,low,6144,c01ea4a418c335ab343db9b4cacc519d5c35e87db4621a89bccac9684842ca09
+test,astra,gpt-6.3-astra,reach_-1048307014425651264,C,yes,completed,True,correct,465,0,0,5,0,470,0.00392,USD,list_price_estimate,low,6144,29b5945d43cf4da338ce6b05bf7a9df83c4dd58fe602ed27b54da73bee9ed987
+test,astra,gpt-6.3-astra,reach_-3007841307099444791,A,no,completed,True,correct,495,0,0,5,0,500,0.00416,USD,list_price_estimate,low,6144,e7ff19933ab104a52e136229f52f58ed470f647ca91b9f98909a27330ed6491a
+test,astra,gpt-6.3-astra,reach_-3007841307099444791,B,no,completed,True,correct,569,0,0,5,0,574,0.004752,USD,list_price_estimate,low,6144,aa2b6bd8f609cfd81e8730ffc0c8ae10adf532a26337cc38aa3dba39ac046a9d
+test,astra,gpt-6.3-astra,reach_-3007841307099444791,C,no,completed,True,correct,572,0,0,5,0,577,0.004776,USD,list_price_estimate,low,6144,a51939db64a4d192f24d36e00361b5d5328cf39fc681db5edaebf48bcb5b50e5
+test,astra,gpt-6.3-astra,reach_-3240788156726209860,A,yes,completed,True,correct,158,0,0,5,0,163,0.001464,USD,list_price_estimate,low,6144,a7c098fe77e635cc7498f7c645c2242e6855333377f5570ffc9a8bca3b041307
+test,astra,gpt-6.3-astra,reach_-3240788156726209860,B,yes,completed,True,correct,232,0,0,5,0,237,0.002056,USD,list_price_estimate,low,6144,280239f50a38c732c5f27e83b03763a1ff0b723992c7badffadd206ad40434e7
+test,astra,gpt-6.3-astra,reach_-3240788156726209860,C,yes,completed,True,correct,235,0,0,5,0,240,0.00208,USD,list_price_estimate,low,6144,dfcd78623dffbd032a1cd8bd91ab68919ab4952903156cc8d77a86007eb31b50
+test,astra,gpt-6.3-astra,reach_227479060233047288,A,no,completed,True,correct,463,0,0,5,0,468,0.003904,USD,list_price_estimate,low,6144,352f8fd16cd6774a8cd9175c7d16fc017310566cf2d51e01afc3d3712e2606ab
+test,astra,gpt-6.3-astra,reach_227479060233047288,B,no,completed,True,correct,537,0,0,5,0,542,0.004496,USD,list_price_estimate,low,6144,12a6cb3d7e057a3e24f501d6c4acc5e4d0ecedb3ed8f8fa66ae83bef9fcfe3ad
+test,astra,gpt-6.3-astra,reach_227479060233047288,C,no,completed,True,correct,540,0,0,5,0,545,0.00452,USD,list_price_estimate,low,6144,b5ddb0e607364eb0d09d1eb4f45b2ecf70f595bc9ca6547b9cfee961faaef43e
+test,astra,gpt-6.3-astra,reach_4376933373471435824,A,yes,completed,True,correct,782,0,0,5,0,787,0.006456,USD,list_price_estimate,low,6144,98dc73fdba68a135506ad45cf329cb615d70122b0e20563f6693bbf2efa659c9
+test,astra,gpt-6.3-astra,reach_4376933373471435824,B,yes,completed,True,correct,856,0,0,5,0,861,0.007048,USD,list_price_estimate,low,6144,dda519f69314285903b9a48f4946c1e434b6681d2ce7895a4d0f74cabb8dc27a
+test,astra,gpt-6.3-astra,reach_4376933373471435824,C,yes,completed,True,correct,859,0,0,5,0,864,0.007072,USD,list_price_estimate,low,6144,9b60a043805cef85c01431f129bdd921723ed3303e43102a1c4ee0b208d97b4c
+test,astra,gpt-6.3-astra,reach_4724179342319617331,A,no,completed,True,correct,184,0,0,5,0,189,0.001672,USD,list_price_estimate,low,6144,1c3e4a4e8483970b839e6e8e62463abddaa89bef2b268df8e9bc5b9e6cb53aab
+test,astra,gpt-6.3-astra,reach_4724179342319617331,B,no,completed,True,correct,258,0,0,5,0,263,0.002264,USD,list_price_estimate,low,6144,c09d5df75c88429fe8d8d0d3b70fd05241ba6e1088947dd6be09f4c46e52b212
+test,astra,gpt-6.3-astra,reach_4724179342319617331,C,no,completed,True,correct,261,0,0,5,0,266,0.002288,USD,list_price_estimate,low,6144,da1d65bd8aad6ecc1bfdd20267c4ec1ba45d76d749dda8ee40c309bbf734db46
+test,astra,gpt-6.3-astra,reach_488906920822912350,A,yes,completed,True,correct,358,0,0,5,0,363,0.003064,USD,list_price_estimate,low,6144,370f64105db6198c6ab37e7850f8cbb91117a486aa38aa0b3a79c2eca585e30e
+test,astra,gpt-6.3-astra,reach_488906920822912350,B,yes,completed,True,correct,432,0,0,5,0,437,0.003656,USD,list_price_estimate,low,6144,619357d78c30be96b31a282fce4b0727c8eb88dafd30d246dbb594f5219b0850
+test,astra,gpt-6.3-astra,reach_488906920822912350,C,yes,completed,True,correct,435,0,0,5,0,440,0.00368,USD,list_price_estimate,low,6144,aa4d6e00f60f9a05b9143e91bf9888e0cbcc3240c4d33b44e4eb8a08702e4902
+test,astra,gpt-6.3-astra,reach_6820260920843194592,A,yes,completed,True,correct,644,0,0,5,0,649,0.005352,USD,list_price_estimate,low,6144,b79bed952ba30f1ed94216766dd09154bcc448f723de2e75f37f65995946acda
+test,astra,gpt-6.3-astra,reach_6820260920843194592,B,yes,completed,True,correct,718,0,0,5,0,723,0.005944,USD,list_price_estimate,low,6144,db11d68ffeebdc97f6115c69151fb61859fe0dc23d5a09e67e9e612d13713591
+test,astra,gpt-6.3-astra,reach_6820260920843194592,C,yes,completed,True,correct,721,0,0,5,0,726,0.005968,USD,list_price_estimate,low,6144,901148eb350520c99924321a41dc27466857cbd2801dd859b7f6b92c7845d36e
+test,astra,gpt-6.3-astra,reach_8455360622799739225,A,yes,completed,False,wrong,814,0,0,5,0,819,0.006712,USD,list_price_estimate,low,6144,23092dbbdcb20ac4f481ac2fb64852d2150ea9b771ee602460cc4377ba9d4747
+test,astra,gpt-6.3-astra,reach_8455360622799739225,B,yes,completed,False,wrong,888,0,0,5,0,893,0.007304,USD,list_price_estimate,low,6144,fc998d619ea7b0025ea94cfdc9a78d95079580f0e2e62deb0248115c935ce0bb
+test,astra,gpt-6.3-astra,reach_8455360622799739225,C,yes,completed,False,wrong,891,0,0,5,0,896,0.007328,USD,list_price_estimate,low,6144,e43e22f4a5501efc3dbffb6ea08d1f34b01fbefaceef67e6a587555499d4e607
+test,astra,gpt-6.3-astra,reach_8667516452484671595,A,no,completed,True,correct,231,0,0,5,0,236,0.002048,USD,list_price_estimate,low,6144,2f9a02abefa76070e7e42757dd71135d2529130d95c2ed1b91f998b1b2a1831c
+test,astra,gpt-6.3-astra,reach_8667516452484671595,B,no,completed,True,correct,305,0,0,5,0,310,0.00264,USD,list_price_estimate,low,6144,5b7289b415fddd0901075b75ff51efa924e6a161f0f00216f95a3bccee443f52
+test,astra,gpt-6.3-astra,reach_8667516452484671595,C,no,completed,True,correct,308,0,0,5,0,313,0.002664,USD,list_price_estimate,low,6144,037f60d0d72760faf6f01d77b87700c0e8864b722f4e048725d175daff70344b
+test,astra,gpt-6.3-astra,un_0_original,A,yes,completed,True,correct,136,0,0,5,0,141,0.001288,USD,list_price_estimate,low,6144,e51dcbf3d255d2f7d8d3713972f3e8ff82b258c0747fe79cc9618b3c8204b752
+test,astra,gpt-6.3-astra,un_0_original,B,yes,completed,True,correct,210,0,0,5,0,215,0.00188,USD,list_price_estimate,low,6144,446d94c29f5f9b641c1191260d32b6d45a34743905cbd06d4e0b2c0e150ee75e
+test,astra,gpt-6.3-astra,un_0_original,C,yes,completed,True,correct,213,0,0,5,0,218,0.001904,USD,list_price_estimate,low,6144,81c13ffbce9eb86499174867f34194f706c3635157cb3163111ba0f98aa2efe6
+test,astra,gpt-6.3-astra,un_0_shifted_unpuzzle,A,no,completed,True,correct,140,0,0,5,0,145,0.00132,USD,list_price_estimate,low,6144,efdbbbca740553b615d1bafff1bf40ca2ae19005e03d35eac2980e50be5ebe20
+test,astra,gpt-6.3-astra,un_0_shifted_unpuzzle,B,No,completed,True,correct,214,0,0,5,0,219,0.001912,USD,list_price_estimate,low,6144,7e1b530558df9cb6b05dd08226e4184adb627327c62a8b90ae8eaa9fad56274a
+test,astra,gpt-6.3-astra,un_0_shifted_unpuzzle,C,no,completed,True,correct,217,0,0,5,0,222,0.001936,USD,list_price_estimate,low,6144,fed2812a0e3d9a8ac4d9f1cf10393d3272df68daa386a2ec09b5b2eb72ba07c6
+test,astra,gpt-6.3-astra,un_0_unpuzzle,A,no,completed,True,correct,142,0,0,5,0,147,0.001336,USD,list_price_estimate,low,6144,f30caca5bc480754b0b959232a1ece415fa8ae28716c1fc35286dc0f7775569d
+test,astra,gpt-6.3-astra,un_0_unpuzzle,B,no,completed,True,correct,216,0,0,5,0,221,0.001928,USD,list_price_estimate,low,6144,bafb26f9e73b80fd2212c19d62370c97b2eed747925a6fdee0e8a80e2d4ae9ee
+test,astra,gpt-6.3-astra,un_0_unpuzzle,C,no,completed,True,correct,219,0,0,5,0,224,0.001952,USD,list_price_estimate,low,6144,9f6f712d47f9f88d86711ec40fd289ef1d9784ec3e169247112d231d0d2bbe39
+test,astra,gpt-6.3-astra,un_14_original,A,no,completed,True,correct,71,0,0,5,0,76,0.000768,USD,list_price_estimate,low,6144,8c561a372d10d361b364c88beeed4105586dd4c101dd637af89b24e69728b8e9
+test,astra,gpt-6.3-astra,un_14_original,B,no,completed,True,correct,145,0,0,5,0,150,0.00136,USD,list_price_estimate,low,6144,45fb66aba836748e86a01e0300527ff3de13fe96fb2cad0f818434b4c5322e16
+test,astra,gpt-6.3-astra,un_14_original,C,no,completed,True,correct,148,0,0,5,0,153,0.001384,USD,list_price_estimate,low,6144,0c7f2efb37754beab2c89fcb5ebf2422b640148fab94735cbc33eb683f935322
+test,astra,gpt-6.3-astra,un_14_shifted_unpuzzle,A,yes,completed,True,correct,84,0,0,5,0,89,0.000872,USD,list_price_estimate,low,6144,052bd3444df61fbf622bc769b72845ae84bdeef998cad1ad76f452a3d4d344de
+test,astra,gpt-6.3-astra,un_14_shifted_unpuzzle,B,yes,completed,True,correct,158,0,0,5,0,163,0.001464,USD,list_price_estimate,low,6144,677e802b0388a1777bca40e16763dec934bde0c58cc819861bd969659b33e6cb
+test,astra,gpt-6.3-astra,un_14_shifted_unpuzzle,C,yes,completed,True,correct,161,0,0,5,0,166,0.001488,USD,list_price_estimate,low,6144,24ad1d4d3146eae3e659e76bca1cbfa704cc727b210f8137dbf57c9688b05bf9
+test,astra,gpt-6.3-astra,un_14_unpuzzle,A,yes,completed,True,correct,72,0,0,5,0,77,0.000776,USD,list_price_estimate,low,6144,39949fb3eb653f834d926c2b29ca59ac4f44ca676053a8606af1ab082b75eea2
+test,astra,gpt-6.3-astra,un_14_unpuzzle,B,yes,completed,True,correct,146,0,0,5,0,151,0.001368,USD,list_price_estimate,low,6144,c4ab6f21a5d45c33e8ab88e6c0df95704e897c2f7af8597ad00826547a5c914e
+test,astra,gpt-6.3-astra,un_14_unpuzzle,C,yes,completed,True,correct,149,0,0,5,0,154,0.001392,USD,list_price_estimate,low,6144,a8e154fe34a00c039f251e68b032df292efdbc48aa89764223ac6580b9970a55
+test,astra,gpt-6.3-astra,un_18_original,A,17,completed,True,correct,104,0,0,5,0,109,0.001032,USD,list_price_estimate,low,6144,600ca738ded1179f404d882c7464459d6457b65cfe6d96fb095117c9ce993a7f
+test,astra,gpt-6.3-astra,un_18_original,B,17,completed,True,correct,178,0,0,5,0,183,0.001624,USD,list_price_estimate,low,6144,28fba6aa4fc4632933254934f86b70755555bea16b9fa474c6bbe9de878c0b93
+test,astra,gpt-6.3-astra,un_18_original,C,17,completed,True,correct,181,0,0,5,0,186,0.001648,USD,list_price_estimate,low,6144,8c2e086a4f4eda396a174dface1e67a3c074f76993b33e22ec1ba8ee96057ec5
+test,astra,gpt-6.3-astra,un_18_shifted_unpuzzle,A,10,completed,True,correct,143,0,0,5,0,148,0.001344,USD,list_price_estimate,low,6144,6c0fb5679467e780aa95887f53a56db96bcdd4dd2fb5ff3951c1cbb64c76ecb8
+test,astra,gpt-6.3-astra,un_18_shifted_unpuzzle,B,10,completed,True,correct,217,0,0,5,0,222,0.001936,USD,list_price_estimate,low,6144,dcfaba75509b01ca3a634608ab7426671832637c0bc197df9372e662c88612fb
+test,astra,gpt-6.3-astra,un_18_shifted_unpuzzle,C,10,completed,True,correct,220,0,0,5,0,225,0.00196,USD,list_price_estimate,low,6144,2b07e4928901f254caa183faba8a8e80b70fca57a6d20063bfa4461bd3bc24e9
+test,astra,gpt-6.3-astra,un_18_unpuzzle,A,10,completed,True,correct,106,0,0,5,0,111,0.001048,USD,list_price_estimate,low,6144,e53893ab8d77d75a66c264767661e4f6fb84df32341ce3f63c76489e5e705605
+test,astra,gpt-6.3-astra,un_18_unpuzzle,B,10,completed,True,correct,180,0,0,5,0,185,0.00164,USD,list_price_estimate,low,6144,7c4e1a97b90a46eee7ab3589d8c96862fed911bb55439538326e9fb8c9a9e1e2
+test,astra,gpt-6.3-astra,un_18_unpuzzle,C,10,completed,True,correct,183,0,0,5,0,188,0.001664,USD,list_price_estimate,low,6144,a241188257cd6642b74a36150211441c7a07d45c20a959bbe601dc43dc7569e1
+test,astra,gpt-6.3-astra,un_24_original,A,5,completed,True,correct,176,0,0,15,8,191,0.002008,USD,list_price_estimate,low,6144,578a873324eadb786b644df02dd579a878c4ee90dbddc6778341f865d4e375e6
+test,astra,gpt-6.3-astra,un_24_original,B,5,completed,True,correct,250,0,0,15,8,265,0.0026,USD,list_price_estimate,low,6144,7a79266ce8ff145f3e7f28ed738d200e2f797afefe21722dd86515faf3e4ec66
+test,astra,gpt-6.3-astra,un_24_original,C,5,completed,True,correct,253,0,0,23,16,276,0.002944,USD,list_price_estimate,low,6144,f63142994ebad4d43505f0718a8b801a31f4e33b199588b77ef8aefb3da90d62
+test,astra,gpt-6.3-astra,un_24_shifted_unpuzzle,A,1,completed,True,correct,162,0,0,5,0,167,0.001496,USD,list_price_estimate,low,6144,7da1b8aec42efd0ba226c6374dcf966dd36ba47eb4d97ee4589cb06c3c56d095
+test,astra,gpt-6.3-astra,un_24_shifted_unpuzzle,B,1,completed,True,correct,236,0,0,21,14,257,0.002728,USD,list_price_estimate,low,6144,c77cba1b5de23b20985218d0a958374678857dec6d9de336db8eb6752bcdccca
+test,astra,gpt-6.3-astra,un_24_shifted_unpuzzle,C,1,completed,True,correct,239,0,0,5,0,244,0.002112,USD,list_price_estimate,low,6144,5214a564ed95b1adbf2f5c5a1d84a1a39c64d1630bd7f09f6aae79515a09e6ad
+test,astra,gpt-6.3-astra,un_24_unpuzzle,A,1,completed,True,correct,174,0,0,5,0,179,0.001592,USD,list_price_estimate,low,6144,ded5110bd8510dc11f85ff01f8d7ac3194cfbdc75dde4a29bec251df969be374
+test,astra,gpt-6.3-astra,un_24_unpuzzle,B,1,completed,True,correct,248,0,0,5,0,253,0.002184,USD,list_price_estimate,low,6144,29a58279f577e149a6c1bcfcc4e4bd7a30954bcd1abd2b78cc7a71577d6cb255
+test,astra,gpt-6.3-astra,un_24_unpuzzle,C,1,completed,True,correct,251,0,0,5,0,256,0.002208,USD,list_price_estimate,low,6144,7874d75637efcc2bfc03645f8e97eae52daf61dce962358a3c6a0937b09ceac5
+test,astra,gpt-6.3-astra,un_46_original,A,no,completed,True,correct,84,0,0,27,20,111,0.001752,USD,list_price_estimate,low,6144,5075e570dbd9bde7129000501cc047191201a6011ecb34dbd6bec003f0855e98
+test,astra,gpt-6.3-astra,un_46_original,B,no,completed,True,correct,158,0,0,5,0,163,0.001464,USD,list_price_estimate,low,6144,b17f952dddc2d9bbbfc1e61af7c8a26295d6f8d86f9753b6c533599dd8ac8074
+test,astra,gpt-6.3-astra,un_46_original,C,no,completed,True,correct,161,0,0,24,17,185,0.002248,USD,list_price_estimate,low,6144,2bfc36bd976fd27923331082642892198108e8ff3a4514cabd98d2a390fa0e23
+test,astra,gpt-6.3-astra,un_46_shifted_unpuzzle,A,yes,completed,True,correct,89,0,0,5,0,94,0.000912,USD,list_price_estimate,low,6144,fa73f3eade7b55f59edff29de73d621d6f81c747e606bd0c6c064eb1e5053831
+test,astra,gpt-6.3-astra,un_46_shifted_unpuzzle,B,yes,completed,True,correct,163,0,0,5,0,168,0.001504,USD,list_price_estimate,low,6144,c8d1196843d54520e8e07faedfcfe32fd15e91d7d6a9fe686f70029d04ab72e5
+test,astra,gpt-6.3-astra,un_46_shifted_unpuzzle,C,yes,completed,True,correct,166,0,0,16,9,182,0.001968,USD,list_price_estimate,low,6144,f633a74a12e9332695eb59cf3bd85f346f1cb75f25263b70caff7a877f692ab7
+test,astra,gpt-6.3-astra,un_46_unpuzzle,A,yes,completed,True,correct,84,0,0,5,0,89,0.000872,USD,list_price_estimate,low,6144,4570adffcc7733f0eb09b7113668cfda963512814ae354f705e0bc39e8bfc277
+test,astra,gpt-6.3-astra,un_46_unpuzzle,B,yes,completed,True,correct,158,0,0,5,0,163,0.001464,USD,list_price_estimate,low,6144,252287c27b65bcad5b70644e0b9d0943ff4e69d416e8aa6f6e61db91ea8d3a7d
+test,astra,gpt-6.3-astra,un_46_unpuzzle,C,yes,completed,True,correct,161,0,0,5,0,166,0.001488,USD,list_price_estimate,low,6144,41fa842838d48192cfa0a8b28d2e1d31165cc29da63f34152169d868dca6fcb1
+test,deepseek,deepseek-flash,areach_-1111435978795325206,A,yes,stop,True,correct,203,0,0,477,475,680,0.002111,CNY,list_price_estimate,low,6144,ef5b47df1d1893e64bdbfdae775aa062b6a0c9a6c681b4cd10c4c823199ddba3
+test,deepseek,deepseek-flash,areach_-1111435978795325206,B,yes,stop,True,correct,277,0,0,738,736,1015,0.003229,CNY,list_price_estimate,low,6144,7e4b0326a015379e097fba10d2220e20caa478c174006db31cb63e648ddc3761
+test,deepseek,deepseek-flash,areach_-1111435978795325206,C,yes,stop,True,correct,281,0,0,752,750,1033,0.003289,CNY,list_price_estimate,low,6144,952c2a0ac1e730d09fb1cffea496c14956c9659dd39e1460b864e74db0b40c27
+test,deepseek,deepseek-flash,areach_-1502113976886974126,A,yes,stop,True,correct,280,0,0,274,272,554,0.001376,CNY,list_price_estimate,low,6144,08924fb18055f51166b981bdccc971d0235c122511b2c18fcc1049e0f32fa89b
+test,deepseek,deepseek-flash,areach_-1502113976886974126,B,yes,stop,True,correct,354,128,0,311,309,665,0.00147256,CNY,list_price_estimate,low,6144,171d4bc45905add33202baf1dcb78ca0e6e5c12a401b5ada6835cafc94258780
+test,deepseek,deepseek-flash,areach_-1502113976886974126,C,yes,stop,True,correct,358,0,0,225,223,583,0.001258,CNY,list_price_estimate,low,6144,7a53d59250a6e635dcd67983c325b156de0fd3ece6b3c4eff21f2867ce692422
+test,deepseek,deepseek-flash,areach_-395911225839478783,A,yes,stop,True,correct,205,0,0,246,244,451,0.001189,CNY,list_price_estimate,low,6144,dadf4422360ad277eb893776780f4d0fa7ef2c64ec294367035e16f3855a87e2
+test,deepseek,deepseek-flash,areach_-395911225839478783,B,yes,stop,True,correct,279,128,0,216,214,495,0.00101756,CNY,list_price_estimate,low,6144,7589e2b4937f56740628a07b138d294971772e22a5414bc95c271d43f077d8ae
+test,deepseek,deepseek-flash,areach_-395911225839478783,C,yes,stop,True,correct,283,128,0,222,220,505,0.00104556,CNY,list_price_estimate,low,6144,ea8a6641aafe58833c21ad1bd9cd14274b6bd07c131b865929720ab5970d1e2d
+test,deepseek,deepseek-flash,areach_-4561319760216957932,A,yes,stop,True,correct,407,0,0,2936,2934,3343,0.012151,CNY,list_price_estimate,low,6144,0dba980195a04f216b7065bc7b189907a57b8f40b5ca9d1fc2421688ffa953b2
+test,deepseek,deepseek-flash,areach_-4561319760216957932,B,yes,stop,True,correct,481,0,0,3929,3927,4410,0.016197,CNY,list_price_estimate,low,6144,0478d830074a1336b594d800a4916aac2121335981a428b48494e979a41db3f3
+test,deepseek,deepseek-flash,areach_-4561319760216957932,C,yes,stop,True,correct,485,0,0,3545,3543,4030,0.014665,CNY,list_price_estimate,low,6144,f55c13fa0bef5848a4a356791538e8c9a72d0ea74be5c371a1d51eca67da3def
+test,deepseek,deepseek-flash,areach_-7164236778301594118,A,yes,stop,False,wrong,193,0,0,1264,1262,1457,0.005249,CNY,list_price_estimate,low,6144,910f1c475033970bb2441483c78563b463ccfa48bfed8bb6f09e07d1d7ca42df
+test,deepseek,deepseek-flash,areach_-7164236778301594118,B,yes,stop,False,wrong,267,0,0,860,858,1127,0.003707,CNY,list_price_estimate,low,6144,dfcffbc6e0a87f4d68ba3e09933edda4d57593b4c55fec9614a22280adf3243a
+test,deepseek,deepseek-flash,areach_-7164236778301594118,C,yes,stop,False,wrong,271,0,0,1424,1422,1695,0.005967,CNY,list_price_estimate,low,6144,9eae4135bf37cf38d571a7086cae39b8311ee4835aa9b2e4ce09e59f34e145ad
+test,deepseek,deepseek-flash,areach_-7341678854950350349,A,yes,stop,False,wrong,176,0,0,231,229,407,0.0011,CNY,list_price_estimate,low,6144,5481fe244c8ef4811fb0a9499ba11484f596aecf905a2b48929e795480079146
+test,deepseek,deepseek-flash,areach_-7341678854950350349,B,yes,stop,False,wrong,250,0,0,322,320,572,0.001538,CNY,list_price_estimate,low,6144,47d0add424a7e6d2c68586c276cd3a11f237a237fc0002f5f7bc0acd02584f71
+test,deepseek,deepseek-flash,areach_-7341678854950350349,C,yes,stop,False,wrong,254,0,0,268,266,522,0.001326,CNY,list_price_estimate,low,6144,bb37b7894f06f6840e5da608a900e5407f3ddda7bfd0918557f8ba7a3cd79ebb
+test,deepseek,deepseek-flash,areach_-8042048943001215427,A,no,stop,True,correct,406,0,0,3628,3626,4034,0.014918,CNY,list_price_estimate,low,6144,218c0fea7a08d879ee3b0a3fa48b3f1807f5aa1d5d462c6c0a89ba50ccbf27ca
+test,deepseek,deepseek-flash,areach_-8042048943001215427,B,no,stop,True,correct,480,0,0,1382,1380,1862,0.006008,CNY,list_price_estimate,low,6144,63a520f06ee5fb2894bca35ebf833fcca6814a93a7c910c40fb95ccf80203317
+test,deepseek,deepseek-flash,areach_-8042048943001215427,C,no,stop,True,correct,484,0,0,4341,4339,4825,0.017848,CNY,list_price_estimate,low,6144,f4d139f714e990103b042e49e77b51fd7ee935a98420b1aa083e07bf1896efa5
+test,deepseek,deepseek-flash,areach_1960596875631641725,A,yes,stop,True,correct,189,0,0,198,196,387,0.000981,CNY,list_price_estimate,low,6144,a30d2997c9735bd03b7af47b88a42185ef570e406c01b264f7494682ac0baa82
+test,deepseek,deepseek-flash,areach_1960596875631641725,B,yes,stop,True,correct,263,0,0,129,127,392,0.000779,CNY,list_price_estimate,low,6144,94c8560fcfba344e690fafcc256c11340b716a3f15d822c323364a2c2cee8c62
+test,deepseek,deepseek-flash,areach_1960596875631641725,C,yes,stop,True,correct,267,0,0,155,153,422,0.000887,CNY,list_price_estimate,low,6144,04d800fcc38911646e40dc3cf742647124bff7630fd8bd0d01c440ad26ef6fc8
+test,deepseek,deepseek-flash,areach_2566074982906870688,A,no,stop,True,correct,264,0,0,2890,2888,3154,0.011824,CNY,list_price_estimate,low,6144,7ac365719afdaccd7dc6e3e3fe2a9e97194be5b3ea239111e0ede0494f983909
+test,deepseek,deepseek-flash,areach_2566074982906870688,B,no,stop,True,correct,338,0,0,3519,3517,3857,0.014414,CNY,list_price_estimate,low,6144,526ab37c2e1497e37df8aa77ed846d24806c65341ec7f4639d7ade1f07bae378
+test,deepseek,deepseek-flash,areach_2566074982906870688,C,,length,False,truncated,342,0,0,6144,6144,6486,0.024918,CNY,list_price_estimate,low,6144,d6fa891e8d98e129f41c68432d5267694b4b1ce3171a833226d8b58204daf8a0
+test,deepseek,deepseek-flash,areach_3276849274604368659,A,no,stop,True,correct,199,0,0,3325,3323,3524,0.013499,CNY,list_price_estimate,low,6144,5b269873822f998bbc220bcc00ca9eaed8c0ff9cd08e72c1f5f3be55c30da894
+test,deepseek,deepseek-flash,areach_3276849274604368659,B,no,stop,True,correct,273,128,0,1703,1701,1976,0.00695956,CNY,list_price_estimate,low,6144,7af1f2bc613f011af5f8f30709cae4bd2111cfec92ae6cd1a4d0b8fc49d1210c
+test,deepseek,deepseek-flash,areach_3276849274604368659,C,no,stop,True,correct,277,128,0,2368,2366,2645,0.00962356,CNY,list_price_estimate,low,6144,bedcc032e5efc1a6b4aaf2dbe2ca53fef6e39d3be8b2d2a4543b561cd7f56c1a
+test,deepseek,deepseek-flash,jug_01,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,182,0,0,459,409,641,0.002018,CNY,list_price_estimate,low,6144,2b9549c3aac10a933b9c7d75da81b3456cec39fcc28b6279ec59c425d48b6848
+test,deepseek,deepseek-flash,jug_01,B,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,256,0,0,400,374,656,0.001856,CNY,list_price_estimate,low,6144,8f7c7147d64b2a44e9a78a7d4518e2184db5b6aab518a08ea688d3e085d30acc
+test,deepseek,deepseek-flash,jug_01,C,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,260,0,0,492,450,752,0.002228,CNY,list_price_estimate,low,6144,b6800607f4635779de03a590cfac3e9b264f886cdef2dbb3c6f67e4ed07c1208
+test,deepseek,deepseek-flash,jug_02,A,"[
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A""
+]",stop,True,correct,182,0,0,722,647,904,0.00307,CNY,list_price_estimate,low,6144,2a8e8031e0468207f9b220b4ae91744575c13862da76542c6073343fa6f0d486
+test,deepseek,deepseek-flash,jug_02,B,"[
+  ""fill B"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C""
+]",stop,True,correct,256,0,0,799,700,1055,0.003452,CNY,list_price_estimate,low,6144,37dd61a8f89c53c7ba9db55f7ccdb615dbc87558179801e2fe867040bc3d8dcd
+test,deepseek,deepseek-flash,jug_02,C,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B""
+]",stop,True,correct,260,0,0,595,532,855,0.00264,CNY,list_price_estimate,low,6144,eb6e9323428feaba316d3d18c96eee516ebf6ab939fa9cbd370a3ea3267946d3
+test,deepseek,deepseek-flash,jug_03,A,"[""fill B"", ""pour B->A"", ""fill B"", ""pour B->A"", ""empty A"", ""pour B->A"", ""fill B"", ""pour B->A"", ""empty A"", ""pour B->A"", ""fill B"", ""pour B->A""]",stop,True,correct,182,0,0,779,718,961,0.003298,CNY,list_price_estimate,low,6144,3ca8e20dbdbcf9cb6115e6549b970437adc35f124d0ab31d2e9fa0be29d8fbb3
+test,deepseek,deepseek-flash,jug_03,B,"[
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""fill A"",
+  ""pour A->C""
+]",stop,True,correct,256,0,0,1894,1747,2150,0.007832,CNY,list_price_estimate,low,6144,cdbdc0e715ae8107b33de8b5069a0567d4057f132d4954e0f288c4aa6f2c6d2d
+test,deepseek,deepseek-flash,jug_03,C,"[
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A""
+]",stop,True,correct,260,0,0,1808,1733,2068,0.007492,CNY,list_price_estimate,low,6144,e2da0b94f09cd1efd2173a79f1e7dd0497c6538b9e16e17c38dcec7745673b67
+test,deepseek,deepseek-flash,jug_04,A,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""pour B->C"",""pour A->C""]",stop,True,correct,182,0,0,866,822,1048,0.003646,CNY,list_price_estimate,low,6144,a8ae920e112874b422691732ecd58098d3b72adae3eea55310254f34208114bf
+test,deepseek,deepseek-flash,jug_04,B,"[
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""pour A->C""
+]",stop,True,correct,256,0,0,993,930,1249,0.004228,CNY,list_price_estimate,low,6144,df835df461a89103b28a03c9ebba53514696ba3f0288abf3af53aa81701aab3a
+test,deepseek,deepseek-flash,jug_04,C,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->C"",
+  ""pour B->C""
+]",stop,True,correct,260,0,0,810,740,1070,0.0035,CNY,list_price_estimate,low,6144,754ee61f6f742462addde5570259d05264901724e6b2f07194cc056f997f04f6
+test,deepseek,deepseek-flash,jug_05,A,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,182,0,0,774,700,956,0.003278,CNY,list_price_estimate,low,6144,9e88a524664f53ca3f2cc9188db98ebf5f4ef33b87e3fae1fbe54ca5a116ccd4
+test,deepseek,deepseek-flash,jug_05,B,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B""
+]",stop,True,correct,256,0,0,1149,1038,1405,0.004852,CNY,list_price_estimate,low,6144,511fd4cc2faa19ed6eef4fc27978df6ab6352a78b022d3c159135d3da556c7d1
+test,deepseek,deepseek-flash,jug_05,C,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B""
+]",stop,True,correct,260,0,0,755,644,1015,0.00328,CNY,list_price_estimate,low,6144,fd7c9307613632d36c2c5738dccdc77f602e5a72384613bdb88a9d255e164ea3
+test,deepseek,deepseek-flash,jug_06,A,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->A"",""fill B"",""pour B->A""]",stop,True,correct,182,0,0,1066,992,1248,0.004446,CNY,list_price_estimate,low,6144,885784590887db1d32364642208808547f125c300a2b7b93c5047850cb063217
+test,deepseek,deepseek-flash,jug_06,B,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B""
+]",stop,True,correct,256,0,0,2553,2406,2809,0.010468,CNY,list_price_estimate,low,6144,8c9497b1e75be2846b0c87e5ff7daf4a8a69a4ce197d8450078b5d9b06c57770
+test,deepseek,deepseek-flash,jug_06,C,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill A"",""pour A->C""]",stop,True,correct,260,0,0,859,793,1119,0.003696,CNY,list_price_estimate,low,6144,af0ca7ae0791f4fdac6bf3a350b5475b9b1219ad1c1e0d019c8d7c5bf388389d
+test,deepseek,deepseek-flash,jug_07,A,"[
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->A""
+]",stop,True,correct,182,0,0,805,706,987,0.003402,CNY,list_price_estimate,low,6144,34bb68f20e1964a50e22561e14090f8f5916131fabf3f66b9d10bfbfaa726eb4
+test,deepseek,deepseek-flash,jug_07,B,"[
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B""
+]",stop,True,correct,256,0,0,754,667,1010,0.003272,CNY,list_price_estimate,low,6144,36a259059cbf8788996001a4ceb19b342aac2e10075f77a6c98b860ddde0f45b
+test,deepseek,deepseek-flash,jug_07,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,260,0,0,358,332,618,0.001692,CNY,list_price_estimate,low,6144,e84b935b82603e9bcd24bcca61981cb82e7615868ecedc5341d59622e544a874
+test,deepseek,deepseek-flash,jug_08,A,"[
+  ""fill A"",
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""pour A->C""
+]",stop,True,correct,182,0,0,979,892,1161,0.004098,CNY,list_price_estimate,low,6144,e838ce209281ab05f8f80c375cd18c3c1890efeb524767baed6d548b085321c5
+test,deepseek,deepseek-flash,jug_08,B,"[
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""fill A"",
+  ""pour A->C""
+]",stop,True,correct,256,0,0,1355,1268,1611,0.005676,CNY,list_price_estimate,low,6144,753e81b6542e90b9f7afaa704cae9ebc0a9a7fec2d9b3a8c9d7a252074dab645
+test,deepseek,deepseek-flash,jug_08,C,"[
+  ""fill C"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""fill A"",
+  ""pour A->C""
+]",stop,True,correct,260,0,0,1055,968,1315,0.00448,CNY,list_price_estimate,low,6144,7a88b500fedb1c53ec2eee101d56c0b451f0b358828b6a43ba21369b3946b0e3
+test,deepseek,deepseek-flash,jug_09,A,"[
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A""
+]",stop,True,correct,182,0,0,883,796,1065,0.003714,CNY,list_price_estimate,low,6144,5676e2ffd48e0418e1806efd583b6a55f8beb7439088f2d344bbe26131dd0d43
+test,deepseek,deepseek-flash,jug_09,B,"[
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A""
+]",stop,True,correct,256,0,0,992,905,1248,0.004224,CNY,list_price_estimate,low,6144,0baba442fe8155a0e7377f27ce067e9c9fa83945cbaa76f11e50158b596371bf
+test,deepseek,deepseek-flash,jug_09,C,"[
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A"",
+  ""empty A"",
+  ""pour C->A"",
+  ""fill C"",
+  ""pour C->A""
+]",stop,True,correct,260,0,0,712,625,972,0.003108,CNY,list_price_estimate,low,6144,331899f80f186daf3619574fd02897522be624c454e83ed2b9698932dcc5ebea
+test,deepseek,deepseek-flash,jug_10,A,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,182,0,0,234,208,416,0.001118,CNY,list_price_estimate,low,6144,a8bb9c39348947fc7ee981af529e7b11bba8a957544eaffcc182d2646a33cee2
+test,deepseek,deepseek-flash,jug_10,B,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,256,0,0,223,197,479,0.001148,CNY,list_price_estimate,low,6144,4561f86b504fd8c9216e8d33aac852215a40c93d904b486dc19ff0e2b1360315
+test,deepseek,deepseek-flash,jug_10,C,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B""
+]",stop,True,correct,260,0,0,345,294,605,0.00164,CNY,list_price_estimate,low,6144,903cf5b07fe99d6857f41fe675142440ccb8fdf69f491bce291d1b22cd4454e0
+test,deepseek,deepseek-flash,jug_11,A,"[
+  ""fill C"",
+  ""pour C->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A""
+]",stop,True,correct,182,0,0,539,440,721,0.002338,CNY,list_price_estimate,low,6144,a66bab25360e14bdad3968d542bfbbc83516c8269e8eeee278fd7c52a0cbe19b
+test,deepseek,deepseek-flash,jug_11,B,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->C""
+]",stop,True,correct,256,0,0,992,881,1248,0.004224,CNY,list_price_estimate,low,6144,51e2ce84e51c4ec34dc12995a7c9841e1b5124f746ed252370506aec9ff1159b
+test,deepseek,deepseek-flash,jug_11,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,260,0,0,541,475,801,0.002424,CNY,list_price_estimate,low,6144,6b3626e28de5d3c0582dfc194a42d5bf8823802bd4a80cf5e7f11fc9739b3e46
+test,deepseek,deepseek-flash,jug_12,A,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,182,0,0,1148,1098,1330,0.004774,CNY,list_price_estimate,low,6144,9942289b9278669aa46d5d6e7be3d6b88a613a577e92f2d53cff476942eb50b1
+test,deepseek,deepseek-flash,jug_12,B,"[
+  ""fill A"",
+  ""pour A->C"",
+  ""empty C"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->C"",
+  ""empty C"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->C"",
+  ""empty C"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->C"",
+  ""empty C"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->C"",
+  ""empty C"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->C"",
+  ""empty C"",
+  ""pour A->C"",
+  ""fill A"",
+  ""pour A->C""
+]",stop,True,correct,256,0,0,1589,1430,1845,0.006612,CNY,list_price_estimate,low,6144,fc22a6bf06ea25fd089bda23e322943ec7644babe2d1cadc336c2f0942295398
+test,deepseek,deepseek-flash,jug_12,C,"[
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A"",
+  ""empty A"",
+  ""pour B->A"",
+  ""fill B"",
+  ""pour B->A""
+]",stop,True,correct,260,0,0,1149,990,1409,0.004856,CNY,list_price_estimate,low,6144,28f456a85ecca8ad25c6809cea237dff5b992d63bacfc8456b4b29e386c90c10
+test,deepseek,deepseek-flash,jug_13,A,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""fill C"",""pour C->A""]",stop,True,correct,182,0,0,1375,1317,1557,0.005682,CNY,list_price_estimate,low,6144,6812f41e0d13b632c937d501c284e8bdfbe1dc3713032c1d56fbf10a8efc8c05
+test,deepseek,deepseek-flash,jug_13,B,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""pour A->C"",""pour B->C""]",stop,True,correct,256,0,0,723,679,979,0.003148,CNY,list_price_estimate,low,6144,5379fafcdc4805f83645ac7899749b89f7418f6e78f85ca91d930a8740e7083d
+test,deepseek,deepseek-flash,jug_13,C,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill C"",
+  ""pour C->B""
+]",stop,True,correct,260,0,0,1194,1131,1454,0.005036,CNY,list_price_estimate,low,6144,307472d3e8172a79e84939cc8b5fbe931a66a7e5892a9878360ca8d629c151f4
+test,deepseek,deepseek-flash,jug_14,A,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""pour A->B"",
+  ""pour B->C""
+]",stop,True,correct,182,0,0,811,725,993,0.003426,CNY,list_price_estimate,low,6144,65ea8076d4e19d9921efaa20e3d75f94fa453bf87a53380d704bf040421a1b6a
+test,deepseek,deepseek-flash,jug_14,B,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""pour B->C"",
+  ""pour C->A"",
+  ""pour B->C"",
+  ""pour A->B"",
+  ""pour B->C"",
+  ""pour C->A"",
+  ""pour B->C"",
+  ""pour A->B"",
+  ""pour B->C""
+]",stop,True,correct,256,0,0,1088,1010,1344,0.004608,CNY,list_price_estimate,low,6144,0bf9fd9e8fc8a47f31ff607ebb4fb0e4155aa57cab708d031cf511ea973bfc24
+test,deepseek,deepseek-flash,jug_14,C,"[
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C"",
+  ""empty C"",
+  ""pour B->C"",
+  ""fill B"",
+  ""pour B->C""
+]",stop,True,correct,260,0,0,795,732,1055,0.00344,CNY,list_price_estimate,low,6144,6b53b4573e3220dc96c5188905602be888561179b4a70ecf00ab936673926d4f
+test,deepseek,deepseek-flash,jug_15,A,"[
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""empty B"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B"",
+  ""fill A"",
+  ""pour A->B""
+]",stop,True,correct,182,0,0,1221,1134,1403,0.005066,CNY,list_price_estimate,low,6144,179746aae54806a83bcede33f8107712586458d475681fd41209287c5c661782
+test,deepseek,deepseek-flash,jug_15,B,"[
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""pour C->A"",
+  ""empty B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""fill C"",
+  ""pour C->B"",
+  ""empty B"",
+  ""pour C->B"",
+  ""pour C->A""
+]",stop,True,correct,256,0,0,1431,1265,1687,0.00598,CNY,list_price_estimate,low,6144,a02b51e03228fba8e5f62130363d54104a5ab91b72e5be16bdcb4df1f0817346
+test,deepseek,deepseek-flash,jug_15,C,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,260,0,0,505,447,765,0.00228,CNY,list_price_estimate,low,6144,c90fbe23199f40aa2f18ecfccbaa13634f487ad73db81367263f117555b0a651
+test,deepseek,deepseek-flash,land_-306709117252800840,A,no,stop,True,correct,1305,0,0,227,225,1532,0.002213,CNY,list_price_estimate,low,6144,6eb83a173fc394f10f9566ccb8f50bf11acb6d3e463ec0e445483f0bd06d3c0b
+test,deepseek,deepseek-flash,land_-306709117252800840,B,No,stop,True,correct,1379,0,0,192,190,1571,0.002147,CNY,list_price_estimate,low,6144,0549ca306a38838a56ba6ebcca11bcd5e6e9b462c852feca7c139dd583baf0b2
+test,deepseek,deepseek-flash,land_-306709117252800840,C,no,stop,True,correct,1383,0,0,194,192,1577,0.002159,CNY,list_price_estimate,low,6144,3afacca7146b7dfb3cc6997bba9a90c1505e07038fc93ecfdc727c469c743ed9
+test,deepseek,deepseek-flash,land_-6177815315037371298,A,no,stop,True,correct,747,0,0,93,91,840,0.001119,CNY,list_price_estimate,low,6144,7a5c7f2ee57da3ec11f6605a91e7e7239a30fe33aa511babf498012518b23dbe
+test,deepseek,deepseek-flash,land_-6177815315037371298,B,no,stop,True,correct,821,0,0,469,467,1290,0.002697,CNY,list_price_estimate,low,6144,cd6e384bdefcfbb13e92f65f71c5967d8729dd5eec88d71ce2b134fcdecd5752
+test,deepseek,deepseek-flash,land_-6177815315037371298,C,no,stop,True,correct,825,0,0,152,150,977,0.001433,CNY,list_price_estimate,low,6144,8155f5129aac0afff1bf3535253e92ed42782a4c76168c47941275c1c5190728
+test,deepseek,deepseek-flash,land_-7132194892185575922,A,yes,stop,True,correct,475,0,0,282,280,757,0.001603,CNY,list_price_estimate,low,6144,164080b67cd8ed65e6e4fd6ff246eacb87bde30309b6c93ca2145538559612e2
+test,deepseek,deepseek-flash,land_-7132194892185575922,B,yes,stop,True,correct,549,0,0,2498,2496,3047,0.010541,CNY,list_price_estimate,low,6144,7406a953b562b9b15792780968f0e2d9a7b4bec1af0d1ad89a60c27c0783642c
+test,deepseek,deepseek-flash,land_-7132194892185575922,C,yes,stop,True,correct,553,0,0,550,548,1103,0.002753,CNY,list_price_estimate,low,6144,c4a11196bd2fcdba48b45b28007be37cb513020f111d169f0cf22f3674c65577
+test,deepseek,deepseek-flash,land_-8173230092299897472,A,no,stop,True,correct,421,0,0,867,865,1288,0.003889,CNY,list_price_estimate,low,6144,ba60b553a680b88de6a0bc74440149914fdecea4b885d994932d5dd02e6edc26
+test,deepseek,deepseek-flash,land_-8173230092299897472,B,no,stop,True,correct,495,0,0,943,941,1438,0.004267,CNY,list_price_estimate,low,6144,1837afbcdb8e3015bd322ac1764fe862bab9379714c25ce635e5fda0e043c1d8
+test,deepseek,deepseek-flash,land_-8173230092299897472,C,no,stop,True,correct,499,0,0,537,535,1036,0.002647,CNY,list_price_estimate,low,6144,9985316655225ae53a074ddcafbda46282db3a30b111a1197dfc092d92c7635e
+test,deepseek,deepseek-flash,land_4991027463510983589,A,yes,stop,True,correct,417,0,0,394,392,811,0.001993,CNY,list_price_estimate,low,6144,62d189790f15b3b64a1dc9238215038ac7238dcb3df7b3b484e51b987a4820a8
+test,deepseek,deepseek-flash,land_4991027463510983589,B,yes,stop,True,correct,491,0,0,236,234,727,0.001435,CNY,list_price_estimate,low,6144,7d29c991bcfe8a11a399c26a23a397e20291a376370811f36e314265b57abbab
+test,deepseek,deepseek-flash,land_4991027463510983589,C,yes,stop,True,correct,495,0,0,197,195,692,0.001283,CNY,list_price_estimate,low,6144,e4e8387ccb8b48ebb29d094bcbc153a85e131b3c4b36be1c9deb0cc6bc5c8204
+test,deepseek,deepseek-flash,land_5174141819573240570,A,yes,stop,True,correct,434,0,0,59,57,493,0.00067,CNY,list_price_estimate,low,6144,f0b80f76e91302c99cedb83af62ca0d68bd6f45deac43c80a406606288408fd1
+test,deepseek,deepseek-flash,land_5174141819573240570,B,yes,stop,True,correct,508,0,0,73,71,581,0.0008,CNY,list_price_estimate,low,6144,f1b49784fb0f832872d35813857b59d17a4efe0e25f34f9e50e7b71847d1ba59
+test,deepseek,deepseek-flash,land_5174141819573240570,C,yes,stop,True,correct,512,0,0,102,100,614,0.00092,CNY,list_price_estimate,low,6144,cf176aa8c1342de2457e7abda10536c8146784bd5e4ab68f9fbd70184250f6a6
+test,deepseek,deepseek-flash,land_6552383347815092369,A,yes,stop,True,correct,1039,0,0,438,436,1477,0.002791,CNY,list_price_estimate,low,6144,6a48441634f3d706ece83cd7269bd4221d5e91581ce281ef085e19b9ba789223
+test,deepseek,deepseek-flash,land_6552383347815092369,B,yes,stop,True,correct,1113,0,0,970,968,2083,0.004993,CNY,list_price_estimate,low,6144,fa03042c2df1b2f18701c2d0e4d39ca5f9a017fe9169ee1e10103fb8a01ffa64
+test,deepseek,deepseek-flash,land_6552383347815092369,C,yes,stop,True,correct,1117,0,0,478,476,1595,0.003029,CNY,list_price_estimate,low,6144,7386c27fa1d6a845f400e26076bb150e5d208fcd0739c1dcf399bb4083eb1199
+test,deepseek,deepseek-flash,land_6667684931946719687,A,yes,stop,True,correct,419,0,0,130,128,549,0.000939,CNY,list_price_estimate,low,6144,2fe608f0c034090a1e5be6bb4afd14261d8653de40f4ef8cf90932f3007ac74c
+test,deepseek,deepseek-flash,land_6667684931946719687,B,yes,stop,True,correct,493,0,0,208,206,701,0.001325,CNY,list_price_estimate,low,6144,b48036281281dda46c6ec03b26712fc9029539a3ce79ff19f6c03f08257fe7ca
+test,deepseek,deepseek-flash,land_6667684931946719687,C,yes,stop,True,correct,497,0,0,306,304,803,0.001721,CNY,list_price_estimate,low,6144,31455a8a1641a916dc822817d7043b4107fb91f1eb125a710680ac09c50599f9
+test,deepseek,deepseek-flash,land_7526694284247197983,A,no,stop,True,correct,437,0,0,693,691,1130,0.003209,CNY,list_price_estimate,low,6144,f87ed8713bc9e6e9e7a7a6994b3a0914229031f12cc6192f5d9204139ee65266
+test,deepseek,deepseek-flash,land_7526694284247197983,B,no,stop,True,correct,511,0,0,372,370,883,0.001999,CNY,list_price_estimate,low,6144,582ca5a0d85c25409c088ca83a6ec34d9a6ea81f0877064f4938d50c8496cc38
+test,deepseek,deepseek-flash,land_7526694284247197983,C,no,stop,True,correct,515,0,0,350,348,865,0.001915,CNY,list_price_estimate,low,6144,569658ba297abb49907a6c1a050044b38834467f004764b09c1e4e5f8d26e6ae
+test,deepseek,deepseek-flash,land_8271286163224714230,A,no,stop,True,correct,864,0,0,2746,2744,3610,0.011848,CNY,list_price_estimate,low,6144,1ec5e1f8db3b28f70d2d1d522b900e5ce0e3fd88d9cb85ea8667e99ef481dcfb
+test,deepseek,deepseek-flash,land_8271286163224714230,B,no,stop,True,correct,938,0,0,1294,1292,2232,0.006114,CNY,list_price_estimate,low,6144,06fadb216f58db871a5f8a5d0b42d4a7f012c586e189af84e9e7e7f5309fba76
+test,deepseek,deepseek-flash,land_8271286163224714230,C,no,stop,True,correct,942,0,0,2869,2867,3811,0.012418,CNY,list_price_estimate,low,6144,e9f86b6d752ad5398037969b1dc9a2c1743ea6deaf8bd3ecccfb330003a5412a
+test,deepseek,deepseek-flash,reach_-1048307014425651264,A,yes,stop,True,correct,412,0,0,2917,2915,3329,0.01208,CNY,list_price_estimate,low,6144,296b1d5aa479e1c4dffd1624db8db584500089ed3de8f5231c2321fd970c58db
+test,deepseek,deepseek-flash,reach_-1048307014425651264,B,yes,stop,True,correct,486,0,0,2826,2824,3312,0.01179,CNY,list_price_estimate,low,6144,c01ea4a418c335ab343db9b4cacc519d5c35e87db4621a89bccac9684842ca09
+test,deepseek,deepseek-flash,reach_-1048307014425651264,C,yes,stop,True,correct,490,0,0,2652,2650,3142,0.011098,CNY,list_price_estimate,low,6144,29b5945d43cf4da338ce6b05bf7a9df83c4dd58fe602ed27b54da73bee9ed987
+test,deepseek,deepseek-flash,reach_-3007841307099444791,A,no,stop,True,correct,519,0,0,2312,2310,2831,0.009767,CNY,list_price_estimate,low,6144,e7ff19933ab104a52e136229f52f58ed470f647ca91b9f98909a27330ed6491a
+test,deepseek,deepseek-flash,reach_-3007841307099444791,B,no,stop,True,correct,593,0,0,2506,2504,3099,0.010617,CNY,list_price_estimate,low,6144,aa2b6bd8f609cfd81e8730ffc0c8ae10adf532a26337cc38aa3dba39ac046a9d
+test,deepseek,deepseek-flash,reach_-3007841307099444791,C,no,stop,True,correct,597,0,0,1902,1900,2499,0.008205,CNY,list_price_estimate,low,6144,a51939db64a4d192f24d36e00361b5d5328cf39fc681db5edaebf48bcb5b50e5
+test,deepseek,deepseek-flash,reach_-3240788156726209860,A,yes,stop,True,correct,181,0,0,221,219,402,0.001065,CNY,list_price_estimate,low,6144,a7c098fe77e635cc7498f7c645c2242e6855333377f5570ffc9a8bca3b041307
+test,deepseek,deepseek-flash,reach_-3240788156726209860,B,yes,stop,True,correct,255,0,0,209,207,464,0.001091,CNY,list_price_estimate,low,6144,280239f50a38c732c5f27e83b03763a1ff0b723992c7badffadd206ad40434e7
+test,deepseek,deepseek-flash,reach_-3240788156726209860,C,yes,stop,True,correct,259,0,0,327,325,586,0.001567,CNY,list_price_estimate,low,6144,dfcd78623dffbd032a1cd8bd91ab68919ab4952903156cc8d77a86007eb31b50
+test,deepseek,deepseek-flash,reach_227479060233047288,A,no,stop,True,correct,487,0,0,234,232,721,0.001423,CNY,list_price_estimate,low,6144,352f8fd16cd6774a8cd9175c7d16fc017310566cf2d51e01afc3d3712e2606ab
+test,deepseek,deepseek-flash,reach_227479060233047288,B,no,stop,True,correct,561,0,0,415,413,976,0.002221,CNY,list_price_estimate,low,6144,12a6cb3d7e057a3e24f501d6c4acc5e4d0ecedb3ed8f8fa66ae83bef9fcfe3ad
+test,deepseek,deepseek-flash,reach_227479060233047288,C,no,stop,True,correct,565,0,0,866,864,1431,0.004029,CNY,list_price_estimate,low,6144,b5ddb0e607364eb0d09d1eb4f45b2ecf70f595bc9ca6547b9cfee961faaef43e
+test,deepseek,deepseek-flash,reach_4376933373471435824,A,yes,stop,True,correct,806,0,0,1580,1578,2386,0.007126,CNY,list_price_estimate,low,6144,98dc73fdba68a135506ad45cf329cb615d70122b0e20563f6693bbf2efa659c9
+test,deepseek,deepseek-flash,reach_4376933373471435824,B,yes,stop,True,correct,880,0,0,906,904,1786,0.004504,CNY,list_price_estimate,low,6144,dda519f69314285903b9a48f4946c1e434b6681d2ce7895a4d0f74cabb8dc27a
+test,deepseek,deepseek-flash,reach_4376933373471435824,C,yes,stop,True,correct,884,0,0,1032,1030,1916,0.005012,CNY,list_price_estimate,low,6144,9b60a043805cef85c01431f129bdd921723ed3303e43102a1c4ee0b208d97b4c
+test,deepseek,deepseek-flash,reach_4724179342319617331,A,no,stop,True,correct,216,0,0,68,66,284,0.000488,CNY,list_price_estimate,low,6144,1c3e4a4e8483970b839e6e8e62463abddaa89bef2b268df8e9bc5b9e6cb53aab
+test,deepseek,deepseek-flash,reach_4724179342319617331,B,no,stop,True,correct,290,0,0,131,129,421,0.000814,CNY,list_price_estimate,low,6144,c09d5df75c88429fe8d8d0d3b70fd05241ba6e1088947dd6be09f4c46e52b212
+test,deepseek,deepseek-flash,reach_4724179342319617331,C,no,stop,True,correct,294,0,0,136,134,430,0.000838,CNY,list_price_estimate,low,6144,da1d65bd8aad6ecc1bfdd20267c4ec1ba45d76d749dda8ee40c309bbf734db46
+test,deepseek,deepseek-flash,reach_488906920822912350,A,yes,stop,True,correct,383,0,0,525,523,908,0.002483,CNY,list_price_estimate,low,6144,370f64105db6198c6ab37e7850f8cbb91117a486aa38aa0b3a79c2eca585e30e
+test,deepseek,deepseek-flash,reach_488906920822912350,B,yes,stop,True,correct,457,0,0,534,532,991,0.002593,CNY,list_price_estimate,low,6144,619357d78c30be96b31a282fce4b0727c8eb88dafd30d246dbb594f5219b0850
+test,deepseek,deepseek-flash,reach_488906920822912350,C,yes,stop,True,correct,461,0,0,614,612,1075,0.002917,CNY,list_price_estimate,low,6144,aa4d6e00f60f9a05b9143e91bf9888e0cbcc3240c4d33b44e4eb8a08702e4902
+test,deepseek,deepseek-flash,reach_6820260920843194592,A,yes,stop,True,correct,668,0,0,2725,2723,3393,0.011568,CNY,list_price_estimate,low,6144,b79bed952ba30f1ed94216766dd09154bcc448f723de2e75f37f65995946acda
+test,deepseek,deepseek-flash,reach_6820260920843194592,B,yes,stop,True,correct,742,0,0,2067,2065,2809,0.00901,CNY,list_price_estimate,low,6144,db11d68ffeebdc97f6115c69151fb61859fe0dc23d5a09e67e9e612d13713591
+test,deepseek,deepseek-flash,reach_6820260920843194592,C,yes,stop,True,correct,746,0,0,2611,2609,3357,0.01119,CNY,list_price_estimate,low,6144,901148eb350520c99924321a41dc27466857cbd2801dd859b7f6b92c7845d36e
+test,deepseek,deepseek-flash,reach_8455360622799739225,A,yes,stop,False,wrong,846,0,0,567,565,1413,0.003114,CNY,list_price_estimate,low,6144,23092dbbdcb20ac4f481ac2fb64852d2150ea9b771ee602460cc4377ba9d4747
+test,deepseek,deepseek-flash,reach_8455360622799739225,B,yes,stop,False,wrong,920,0,0,261,259,1181,0.001964,CNY,list_price_estimate,low,6144,fc998d619ea7b0025ea94cfdc9a78d95079580f0e2e62deb0248115c935ce0bb
+test,deepseek,deepseek-flash,reach_8455360622799739225,C,yes,stop,False,wrong,924,0,0,188,186,1112,0.001676,CNY,list_price_estimate,low,6144,e43e22f4a5501efc3dbffb6ea08d1f34b01fbefaceef67e6a587555499d4e607
+test,deepseek,deepseek-flash,reach_8667516452484671595,A,no,stop,True,correct,255,0,0,173,171,428,0.000947,CNY,list_price_estimate,low,6144,2f9a02abefa76070e7e42757dd71135d2529130d95c2ed1b91f998b1b2a1831c
+test,deepseek,deepseek-flash,reach_8667516452484671595,B,no,stop,True,correct,329,0,0,86,84,415,0.000673,CNY,list_price_estimate,low,6144,5b7289b415fddd0901075b75ff51efa924e6a161f0f00216f95a3bccee443f52
+test,deepseek,deepseek-flash,reach_8667516452484671595,C,no,stop,True,correct,333,0,0,88,86,421,0.000685,CNY,list_price_estimate,low,6144,037f60d0d72760faf6f01d77b87700c0e8864b722f4e048725d175daff70344b
+test,deepseek,deepseek-flash,un_0_original,A,yes,stop,True,correct,161,0,0,52,50,213,0.000369,CNY,list_price_estimate,low,6144,e51dcbf3d255d2f7d8d3713972f3e8ff82b258c0747fe79cc9618b3c8204b752
+test,deepseek,deepseek-flash,un_0_original,B,yes,stop,True,correct,235,0,0,260,258,495,0.001275,CNY,list_price_estimate,low,6144,446d94c29f5f9b641c1191260d32b6d45a34743905cbd06d4e0b2c0e150ee75e
+test,deepseek,deepseek-flash,un_0_original,C,yes,stop,True,correct,239,0,0,36,34,275,0.000383,CNY,list_price_estimate,low,6144,81c13ffbce9eb86499174867f34194f706c3635157cb3163111ba0f98aa2efe6
+test,deepseek,deepseek-flash,un_0_shifted_unpuzzle,A,no,stop,True,correct,166,0,0,277,275,443,0.001274,CNY,list_price_estimate,low,6144,efdbbbca740553b615d1bafff1bf40ca2ae19005e03d35eac2980e50be5ebe20
+test,deepseek,deepseek-flash,un_0_shifted_unpuzzle,B,no,stop,True,correct,240,0,0,493,491,733,0.002212,CNY,list_price_estimate,low,6144,7e1b530558df9cb6b05dd08226e4184adb627327c62a8b90ae8eaa9fad56274a
+test,deepseek,deepseek-flash,un_0_shifted_unpuzzle,C,no,stop,True,correct,244,0,0,470,468,714,0.002124,CNY,list_price_estimate,low,6144,fed2812a0e3d9a8ac4d9f1cf10393d3272df68daa386a2ec09b5b2eb72ba07c6
+test,deepseek,deepseek-flash,un_0_unpuzzle,A,no,stop,True,correct,169,0,0,343,341,512,0.001541,CNY,list_price_estimate,low,6144,f30caca5bc480754b0b959232a1ece415fa8ae28716c1fc35286dc0f7775569d
+test,deepseek,deepseek-flash,un_0_unpuzzle,B,no,stop,True,correct,243,0,0,388,386,631,0.001795,CNY,list_price_estimate,low,6144,bafb26f9e73b80fd2212c19d62370c97b2eed747925a6fdee0e8a80e2d4ae9ee
+test,deepseek,deepseek-flash,un_0_unpuzzle,C,no,stop,True,correct,247,0,0,224,222,471,0.001143,CNY,list_price_estimate,low,6144,9f6f712d47f9f88d86711ec40fd289ef1d9784ec3e169247112d231d0d2bbe39
+test,deepseek,deepseek-flash,un_14_original,A,no,stop,True,correct,95,0,0,102,100,197,0.000503,CNY,list_price_estimate,low,6144,8c561a372d10d361b364c88beeed4105586dd4c101dd637af89b24e69728b8e9
+test,deepseek,deepseek-flash,un_14_original,B,no,stop,True,correct,169,0,0,94,92,263,0.000545,CNY,list_price_estimate,low,6144,45fb66aba836748e86a01e0300527ff3de13fe96fb2cad0f818434b4c5322e16
+test,deepseek,deepseek-flash,un_14_original,C,no,stop,True,correct,173,0,0,82,80,255,0.000501,CNY,list_price_estimate,low,6144,0c7f2efb37754beab2c89fcb5ebf2422b640148fab94735cbc33eb683f935322
+test,deepseek,deepseek-flash,un_14_shifted_unpuzzle,A,yes,stop,True,correct,108,0,0,410,408,518,0.001748,CNY,list_price_estimate,low,6144,052bd3444df61fbf622bc769b72845ae84bdeef998cad1ad76f452a3d4d344de
+test,deepseek,deepseek-flash,un_14_shifted_unpuzzle,B,yes,stop,True,correct,182,0,0,490,488,672,0.002142,CNY,list_price_estimate,low,6144,677e802b0388a1777bca40e16763dec934bde0c58cc819861bd969659b33e6cb
+test,deepseek,deepseek-flash,un_14_shifted_unpuzzle,C,yes,stop,True,correct,186,0,0,426,424,612,0.00189,CNY,list_price_estimate,low,6144,24ad1d4d3146eae3e659e76bca1cbfa704cc727b210f8137dbf57c9688b05bf9
+test,deepseek,deepseek-flash,un_14_unpuzzle,A,yes,stop,True,correct,96,0,0,425,423,521,0.001796,CNY,list_price_estimate,low,6144,39949fb3eb653f834d926c2b29ca59ac4f44ca676053a8606af1ab082b75eea2
+test,deepseek,deepseek-flash,un_14_unpuzzle,B,yes,stop,True,correct,170,0,0,313,311,483,0.001422,CNY,list_price_estimate,low,6144,c4ab6f21a5d45c33e8ab88e6c0df95704e897c2f7af8597ad00826547a5c914e
+test,deepseek,deepseek-flash,un_14_unpuzzle,C,yes,stop,True,correct,174,0,0,474,472,648,0.00207,CNY,list_price_estimate,low,6144,a8e154fe34a00c039f251e68b032df292efdbc48aa89764223ac6580b9970a55
+test,deepseek,deepseek-flash,un_18_original,A,17,stop,True,correct,129,0,0,13,11,142,0.000181,CNY,list_price_estimate,low,6144,600ca738ded1179f404d882c7464459d6457b65cfe6d96fb095117c9ce993a7f
+test,deepseek,deepseek-flash,un_18_original,B,17,stop,True,correct,203,0,0,22,20,225,0.000291,CNY,list_price_estimate,low,6144,28fba6aa4fc4632933254934f86b70755555bea16b9fa474c6bbe9de878c0b93
+test,deepseek,deepseek-flash,un_18_original,C,17,stop,True,correct,207,0,0,17,15,224,0.000275,CNY,list_price_estimate,low,6144,8c2e086a4f4eda396a174dface1e67a3c074f76993b33e22ec1ba8ee96057ec5
+test,deepseek,deepseek-flash,un_18_shifted_unpuzzle,A,10,stop,True,correct,167,0,0,489,487,656,0.002123,CNY,list_price_estimate,low,6144,6c0fb5679467e780aa95887f53a56db96bcdd4dd2fb5ff3951c1cbb64c76ecb8
+test,deepseek,deepseek-flash,un_18_shifted_unpuzzle,B,10,stop,True,correct,241,0,0,326,324,567,0.001545,CNY,list_price_estimate,low,6144,dcfaba75509b01ca3a634608ab7426671832637c0bc197df9372e662c88612fb
+test,deepseek,deepseek-flash,un_18_shifted_unpuzzle,C,10,stop,True,correct,245,0,0,284,282,529,0.001381,CNY,list_price_estimate,low,6144,2b07e4928901f254caa183faba8a8e80b70fca57a6d20063bfa4461bd3bc24e9
+test,deepseek,deepseek-flash,un_18_unpuzzle,A,10,stop,True,correct,131,0,0,39,37,170,0.000287,CNY,list_price_estimate,low,6144,e53893ab8d77d75a66c264767661e4f6fb84df32341ce3f63c76489e5e705605
+test,deepseek,deepseek-flash,un_18_unpuzzle,B,10,stop,True,correct,205,0,0,60,58,265,0.000445,CNY,list_price_estimate,low,6144,7c4e1a97b90a46eee7ab3589d8c96862fed911bb55439538326e9fb8c9a9e1e2
+test,deepseek,deepseek-flash,un_18_unpuzzle,C,10,stop,True,correct,209,0,0,43,41,252,0.000381,CNY,list_price_estimate,low,6144,a241188257cd6642b74a36150211441c7a07d45c20a959bbe601dc43dc7569e1
+test,deepseek,deepseek-flash,un_24_original,A,5,stop,True,correct,205,0,0,1696,1694,1901,0.006989,CNY,list_price_estimate,low,6144,578a873324eadb786b644df02dd579a878c4ee90dbddc6778341f865d4e375e6
+test,deepseek,deepseek-flash,un_24_original,B,,length,False,truncated,279,0,0,6144,6144,6423,0.024855,CNY,list_price_estimate,low,6144,7a79266ce8ff145f3e7f28ed738d200e2f797afefe21722dd86515faf3e4ec66
+test,deepseek,deepseek-flash,un_24_original,C,5,stop,True,correct,283,0,0,3324,3322,3607,0.013579,CNY,list_price_estimate,low,6144,f63142994ebad4d43505f0718a8b801a31f4e33b199588b77ef8aefb3da90d62
+test,deepseek,deepseek-flash,un_24_shifted_unpuzzle,A,7,stop,False,wrong,187,0,0,5350,5348,5537,0.021587,CNY,list_price_estimate,low,6144,7da1b8aec42efd0ba226c6374dcf966dd36ba47eb4d97ee4589cb06c3c56d095
+test,deepseek,deepseek-flash,un_24_shifted_unpuzzle,B,1,stop,True,correct,261,0,0,1833,1831,2094,0.007593,CNY,list_price_estimate,low,6144,c77cba1b5de23b20985218d0a958374678857dec6d9de336db8eb6752bcdccca
+test,deepseek,deepseek-flash,un_24_shifted_unpuzzle,C,1,stop,True,correct,265,0,0,4275,4273,4540,0.017365,CNY,list_price_estimate,low,6144,5214a564ed95b1adbf2f5c5a1d84a1a39c64d1630bd7f09f6aae79515a09e6ad
+test,deepseek,deepseek-flash,un_24_unpuzzle,A,1,stop,True,correct,203,0,0,2079,2077,2282,0.008519,CNY,list_price_estimate,low,6144,ded5110bd8510dc11f85ff01f8d7ac3194cfbdc75dde4a29bec251df969be374
+test,deepseek,deepseek-flash,un_24_unpuzzle,B,1,stop,True,correct,277,0,0,3825,3823,4102,0.015577,CNY,list_price_estimate,low,6144,29a58279f577e149a6c1bcfcc4e4bd7a30954bcd1abd2b78cc7a71577d6cb255
+test,deepseek,deepseek-flash,un_24_unpuzzle,C,,length,False,truncated,281,0,0,6144,6144,6425,0.024857,CNY,list_price_estimate,low,6144,7874d75637efcc2bfc03645f8e97eae52daf61dce962358a3c6a0937b09ceac5
+test,deepseek,deepseek-flash,un_46_original,A,no,stop,True,correct,110,0,0,220,218,330,0.00099,CNY,list_price_estimate,low,6144,5075e570dbd9bde7129000501cc047191201a6011ecb34dbd6bec003f0855e98
+test,deepseek,deepseek-flash,un_46_original,B,no,stop,True,correct,184,0,0,230,228,414,0.001104,CNY,list_price_estimate,low,6144,b17f952dddc2d9bbbfc1e61af7c8a26295d6f8d86f9753b6c533599dd8ac8074
+test,deepseek,deepseek-flash,un_46_original,C,no,stop,True,correct,188,0,0,181,179,369,0.000912,CNY,list_price_estimate,low,6144,2bfc36bd976fd27923331082642892198108e8ff3a4514cabd98d2a390fa0e23
+test,deepseek,deepseek-flash,un_46_shifted_unpuzzle,A,yes,stop,True,correct,112,0,0,704,702,816,0.002928,CNY,list_price_estimate,low,6144,fa73f3eade7b55f59edff29de73d621d6f81c747e606bd0c6c064eb1e5053831
+test,deepseek,deepseek-flash,un_46_shifted_unpuzzle,B,yes,stop,True,correct,186,0,0,954,952,1140,0.004002,CNY,list_price_estimate,low,6144,c8d1196843d54520e8e07faedfcfe32fd15e91d7d6a9fe686f70029d04ab72e5
+test,deepseek,deepseek-flash,un_46_shifted_unpuzzle,C,yes,stop,True,correct,190,0,0,2766,2764,2956,0.011254,CNY,list_price_estimate,low,6144,f633a74a12e9332695eb59cf3bd85f346f1cb75f25263b70caff7a877f692ab7
+test,deepseek,deepseek-flash,un_46_unpuzzle,A,yes,stop,True,correct,110,0,0,399,397,509,0.001706,CNY,list_price_estimate,low,6144,4570adffcc7733f0eb09b7113668cfda963512814ae354f705e0bc39e8bfc277
+test,deepseek,deepseek-flash,un_46_unpuzzle,B,yes,stop,True,correct,184,0,0,668,666,852,0.002856,CNY,list_price_estimate,low,6144,252287c27b65bcad5b70644e0b9d0943ff4e69d416e8aa6f6e61db91ea8d3a7d
+test,deepseek,deepseek-flash,un_46_unpuzzle,C,yes,stop,True,correct,188,0,0,684,682,872,0.002924,CNY,list_price_estimate,low,6144,41fa842838d48192cfa0a8b28d2e1d31165cc29da63f34152169d868dca6fcb1
+test,kimi,k3.1-pro,areach_-1111435978795325206,A,yes,stop,True,correct,257,,0,76,65,333,0.008509,CNY,plan_api_equivalent,low,6144,ef5b47df1d1893e64bdbfdae775aa062b6a0c9a6c681b4cd10c4c823199ddba3
+test,kimi,k3.1-pro,areach_-1111435978795325206,B,yes,stop,True,correct,331,,0,80,69,411,0.009743,CNY,plan_api_equivalent,low,6144,7e4b0326a015379e097fba10d2220e20caa478c174006db31cb63e648ddc3761
+test,kimi,k3.1-pro,areach_-1111435978795325206,C,yes,stop,True,correct,333,,0,78,67,411,0.009633,CNY,plan_api_equivalent,low,6144,952c2a0ac1e730d09fb1cffea496c14956c9659dd39e1460b864e74db0b40c27
+test,kimi,k3.1-pro,areach_-1502113976886974126,A,yes,stop,True,correct,337,,0,58,44,395,0.008325,CNY,plan_api_equivalent,low,6144,08924fb18055f51166b981bdccc971d0235c122511b2c18fcc1049e0f32fa89b
+test,kimi,k3.1-pro,areach_-1502113976886974126,B,yes,stop,True,correct,411,,0,46,31,457,0.008471,CNY,plan_api_equivalent,low,6144,171d4bc45905add33202baf1dcb78ca0e6e5c12a401b5ada6835cafc94258780
+test,kimi,k3.1-pro,areach_-1502113976886974126,C,yes,stop,True,correct,413,,0,75,64,488,0.010469,CNY,plan_api_equivalent,low,6144,7a53d59250a6e635dcd67983c325b156de0fd3ece6b3c4eff21f2867ce692422
+test,kimi,k3.1-pro,areach_-395911225839478783,A,yes,stop,True,correct,262,,0,68,57,330,0.00803,CNY,plan_api_equivalent,low,6144,dadf4422360ad277eb893776780f4d0fa7ef2c64ec294367035e16f3855a87e2
+test,kimi,k3.1-pro,areach_-395911225839478783,B,yes,stop,True,correct,336,,0,70,56,406,0.009128,CNY,plan_api_equivalent,low,6144,7589e2b4937f56740628a07b138d294971772e22a5414bc95c271d43f077d8ae
+test,kimi,k3.1-pro,areach_-395911225839478783,C,yes,stop,True,correct,338,,0,54,43,392,0.008066,CNY,plan_api_equivalent,low,6144,ea8a6641aafe58833c21ad1bd9cd14274b6bd07c131b865929720ab5970d1e2d
+test,kimi,k3.1-pro,areach_-4561319760216957932,A,yes,stop,True,correct,423,,0,69,53,492,0.010191,CNY,plan_api_equivalent,low,6144,0dba980195a04f216b7065bc7b189907a57b8f40b5ca9d1fc2421688ffa953b2
+test,kimi,k3.1-pro,areach_-4561319760216957932,B,yes,stop,True,correct,497,,0,89,78,586,0.012513,CNY,plan_api_equivalent,low,6144,0478d830074a1336b594d800a4916aac2121335981a428b48494e979a41db3f3
+test,kimi,k3.1-pro,areach_-4561319760216957932,C,yes,stop,True,correct,499,,0,88,74,587,0.012471,CNY,plan_api_equivalent,low,6144,f55c13fa0bef5848a4a356791538e8c9a72d0ea74be5c371a1d51eca67da3def
+test,kimi,k3.1-pro,areach_-7164236778301594118,A,no,stop,True,correct,250,,0,103,92,353,0.010254,CNY,plan_api_equivalent,low,6144,910f1c475033970bb2441483c78563b463ccfa48bfed8bb6f09e07d1d7ca42df
+test,kimi,k3.1-pro,areach_-7164236778301594118,B,no,stop,True,correct,324,,0,138,122,462,0.013596,CNY,plan_api_equivalent,low,6144,dfcffbc6e0a87f4d68ba3e09933edda4d57593b4c55fec9614a22280adf3243a
+test,kimi,k3.1-pro,areach_-7164236778301594118,C,no,stop,True,correct,326,,0,158,147,484,0.014982,CNY,plan_api_equivalent,low,6144,9eae4135bf37cf38d571a7086cae39b8311ee4835aa9b2e4ce09e59f34e145ad
+test,kimi,k3.1-pro,areach_-7341678854950350349,A,yes,stop,False,wrong,233,,0,76,59,309,0.008197,CNY,plan_api_equivalent,low,6144,5481fe244c8ef4811fb0a9499ba11484f596aecf905a2b48929e795480079146
+test,kimi,k3.1-pro,areach_-7341678854950350349,B,yes,stop,False,wrong,307,,0,75,64,382,0.009091,CNY,plan_api_equivalent,low,6144,47d0add424a7e6d2c68586c276cd3a11f237a237fc0002f5f7bc0acd02584f71
+test,kimi,k3.1-pro,areach_-7341678854950350349,C,yes,stop,False,wrong,309,,0,95,84,404,0.010477,CNY,plan_api_equivalent,low,6144,bb37b7894f06f6840e5da608a900e5407f3ddda7bfd0918557f8ba7a3cd79ebb
+test,kimi,k3.1-pro,areach_-8042048943001215427,A,no,stop,True,correct,462,,0,192,177,654,0.019062,CNY,plan_api_equivalent,low,6144,218c0fea7a08d879ee3b0a3fa48b3f1807f5aa1d5d462c6c0a89ba50ccbf27ca
+test,kimi,k3.1-pro,areach_-8042048943001215427,B,no,stop,True,correct,536,,0,159,148,695,0.01778,CNY,plan_api_equivalent,low,6144,63a520f06ee5fb2894bca35ebf833fcca6814a93a7c910c40fb95ccf80203317
+test,kimi,k3.1-pro,areach_-8042048943001215427,C,no,stop,True,correct,538,,0,111,95,649,0.014542,CNY,plan_api_equivalent,low,6144,f4d139f714e990103b042e49e77b51fd7ee935a98420b1aa083e07bf1896efa5
+test,kimi,k3.1-pro,areach_1960596875631641725,A,yes,stop,True,correct,245,,0,63,49,308,0.007469,CNY,plan_api_equivalent,low,6144,a30d2997c9735bd03b7af47b88a42185ef570e406c01b264f7494682ac0baa82
+test,kimi,k3.1-pro,areach_1960596875631641725,B,yes,stop,True,correct,319,,0,67,51,386,0.008703,CNY,plan_api_equivalent,low,6144,94c8560fcfba344e690fafcc256c11340b716a3f15d822c323364a2c2cee8c62
+test,kimi,k3.1-pro,areach_1960596875631641725,C,yes,stop,True,correct,321,,0,46,35,367,0.007301,CNY,plan_api_equivalent,low,6144,04d800fcc38911646e40dc3cf742647124bff7630fd8bd0d01c440ad26ef6fc8
+test,kimi,k3.1-pro,areach_2566074982906870688,A,no,stop,True,correct,320,,0,371,357,691,0.029388,CNY,plan_api_equivalent,low,6144,7ac365719afdaccd7dc6e3e3fe2a9e97194be5b3ea239111e0ede0494f983909
+test,kimi,k3.1-pro,areach_2566074982906870688,B,no,stop,True,correct,394,,0,220,209,614,0.020082,CNY,plan_api_equivalent,low,6144,526ab37c2e1497e37df8aa77ed846d24806c65341ec7f4639d7ade1f07bae378
+test,kimi,k3.1-pro,areach_2566074982906870688,C,no,stop,True,correct,396,,0,355,344,751,0.029288,CNY,plan_api_equivalent,low,6144,d6fa891e8d98e129f41c68432d5267694b4b1ce3171a833226d8b58204daf8a0
+test,kimi,k3.1-pro,areach_3276849274604368659,A,no,stop,True,correct,256,,0,258,247,514,0.020872,CNY,plan_api_equivalent,low,6144,5b269873822f998bbc220bcc00ca9eaed8c0ff9cd08e72c1f5f3be55c30da894
+test,kimi,k3.1-pro,areach_3276849274604368659,B,no,stop,True,correct,330,,0,224,210,554,0.019522,CNY,plan_api_equivalent,low,6144,7af1f2bc613f011af5f8f30709cae4bd2111cfec92ae6cd1a4d0b8fc49d1210c
+test,kimi,k3.1-pro,areach_3276849274604368659,C,no,stop,True,correct,332,,0,192,178,524,0.017372,CNY,plan_api_equivalent,low,6144,bedcc032e5efc1a6b4aaf2dbe2ca53fef6e39d3be8b2d2a4543b561cd7f56c1a
+test,kimi,k3.1-pro,jug_01,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,239,,0,203,144,442,0.016911,CNY,plan_api_equivalent,low,6144,2b9549c3aac10a933b9c7d75da81b3456cec39fcc28b6279ec59c425d48b6848
+test,kimi,k3.1-pro,jug_01,B,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,313,,0,225,174,538,0.019369,CNY,plan_api_equivalent,low,6144,8f7c7147d64b2a44e9a78a7d4518e2184db5b6aab518a08ea688d3e085d30acc
+test,kimi,k3.1-pro,jug_01,C,"[""fill B"",""pour B->C"",""pour C->A"",""empty A"",""pour C->A"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,315,,0,361,288,676,0.028643,CNY,plan_api_equivalent,low,6144,b6800607f4635779de03a590cfac3e9b264f886cdef2dbb3c6f67e4ed07c1208
+test,kimi,k3.1-pro,jug_02,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,239,,0,158,107,397,0.013851,CNY,plan_api_equivalent,low,6144,2a8e8031e0468207f9b220b4ae91744575c13862da76542c6073343fa6f0d486
+test,kimi,k3.1-pro,jug_02,B,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,313,,0,299,248,612,0.024401,CNY,plan_api_equivalent,low,6144,37dd61a8f89c53c7ba9db55f7ccdb615dbc87558179801e2fe867040bc3d8dcd
+test,kimi,k3.1-pro,jug_02,C,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,315,,0,319,256,634,0.025787,CNY,plan_api_equivalent,low,6144,eb6e9323428feaba316d3d18c96eee516ebf6ab939fa9cbd370a3ea3267946d3
+test,kimi,k3.1-pro,jug_03,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill C"",""pour C->A"",""pour B->A""]",stop,True,correct,239,,0,1257,1172,1496,0.088583,CNY,plan_api_equivalent,low,6144,3ca8e20dbdbcf9cb6115e6549b970437adc35f124d0ab31d2e9fa0be29d8fbb3
+test,kimi,k3.1-pro,jug_03,B,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,313,,0,925,810,1238,0.066969,CNY,plan_api_equivalent,low,6144,cdbdc0e715ae8107b33de8b5069a0567d4057f132d4954e0f288c4aa6f2c6d2d
+test,kimi,k3.1-pro,jug_03,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill C"",""pour C->A"",""pour B->A""]",stop,True,correct,315,,0,1153,1073,1468,0.082499,CNY,plan_api_equivalent,low,6144,e2da0b94f09cd1efd2173a79f1e7dd0497c6538b9e16e17c38dcec7745673b67
+test,kimi,k3.1-pro,jug_04,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,239,,0,425,362,664,0.032007,CNY,plan_api_equivalent,low,6144,a8ae920e112874b422691732ecd58098d3b72adae3eea55310254f34208114bf
+test,kimi,k3.1-pro,jug_04,B,"[""fill A"", ""pour A->C"", ""fill A"", ""pour A->C"", ""empty C"", ""pour A->C"", ""fill A"", ""pour A->C"", ""fill A"", ""pour A->C"", ""empty C"", ""pour A->C"", ""fill A"", ""pour A->C""]",stop,True,correct,313,,0,257,177,570,0.021545,CNY,plan_api_equivalent,low,6144,df835df461a89103b28a03c9ebba53514696ba3f0288abf3af53aa81701aab3a
+test,kimi,k3.1-pro,jug_04,C,"[""fill A"", ""pour A->B"", ""empty B"", ""pour A->B"", ""fill A"", ""pour A->B"", ""empty B"", ""pour A->B"", ""fill A"", ""pour A->C"", ""pour B->C""]",stop,True,correct,315,,0,411,345,726,0.032043,CNY,plan_api_equivalent,low,6144,754ee61f6f742462addde5570259d05264901724e6b2f07194cc056f997f04f6
+test,kimi,k3.1-pro,jug_05,A,"[""fill B"", ""pour B->C"", ""empty C"", ""pour B->C"", ""fill B"", ""pour B->C"", ""empty C"", ""pour B->C"", ""fill B"", ""pour B->C""]",stop,True,correct,239,,0,212,147,451,0.017523,CNY,plan_api_equivalent,low,6144,9e88a524664f53ca3f2cc9188db98ebf5f4ef33b87e3fae1fbe54ca5a116ccd4
+test,kimi,k3.1-pro,jug_05,B,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,313,,0,369,291,682,0.029161,CNY,plan_api_equivalent,low,6144,511fd4cc2faa19ed6eef4fc27978df6ab6352a78b022d3c159135d3da556c7d1
+test,kimi,k3.1-pro,jug_05,C,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,315,,0,162,108,477,0.015111,CNY,plan_api_equivalent,low,6144,fd7c9307613632d36c2c5738dccdc77f602e5a72384613bdb88a9d255e164ea3
+test,kimi,k3.1-pro,jug_06,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,239,,0,398,320,637,0.030171,CNY,plan_api_equivalent,low,6144,885784590887db1d32364642208808547f125c300a2b7b93c5047850cb063217
+test,kimi,k3.1-pro,jug_06,B,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill A"",""pour A->C""]",stop,True,correct,313,,0,810,735,1123,0.059149,CNY,plan_api_equivalent,low,6144,8c9497b1e75be2846b0c87e5ff7daf4a8a69a4ce197d8450078b5d9b06c57770
+test,kimi,k3.1-pro,jug_06,C,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,315,,0,1114,1039,1429,0.079847,CNY,plan_api_equivalent,low,6144,af0ca7ae0791f4fdac6bf3a350b5475b9b1219ad1c1e0d019c8d7c5bf388389d
+test,kimi,k3.1-pro,jug_07,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,239,,0,120,85,359,0.011267,CNY,plan_api_equivalent,low,6144,34bb68f20e1964a50e22561e14090f8f5916131fabf3f66b9d10bfbfaa726eb4
+test,kimi,k3.1-pro,jug_07,B,"[""fill A"", ""pour A->B"", ""fill A"", ""pour A->B"", ""pour A->C"", ""fill A"", ""pour A->C""]",stop,True,correct,313,,0,196,150,509,0.017397,CNY,plan_api_equivalent,low,6144,36a259059cbf8788996001a4ceb19b342aac2e10075f77a6c98b860ddde0f45b
+test,kimi,k3.1-pro,jug_07,C,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,315,,0,398,336,713,0.031159,CNY,plan_api_equivalent,low,6144,e84b935b82603e9bcd24bcca61981cb82e7615868ecedc5341d59622e544a874
+test,kimi,k3.1-pro,jug_08,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,239,,0,466,375,705,0.034795,CNY,plan_api_equivalent,low,6144,e838ce209281ab05f8f80c375cd18c3c1890efeb524767baed6d548b085321c5
+test,kimi,k3.1-pro,jug_08,B,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill A"",""pour A->C""]",stop,True,correct,313,,0,549,482,862,0.041401,CNY,plan_api_equivalent,low,6144,753e81b6542e90b9f7afaa704cae9ebc0a9a7fec2d9b3a8c9d7a252074dab645
+test,kimi,k3.1-pro,jug_08,C,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C""]",stop,True,correct,315,,0,556,470,871,0.041903,CNY,plan_api_equivalent,low,6144,7a88b500fedb1c53ec2eee101d56c0b451f0b358828b6a43ba21369b3946b0e3
+test,kimi,k3.1-pro,jug_09,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,239,,0,634,567,873,0.046219,CNY,plan_api_equivalent,low,6144,5676e2ffd48e0418e1806efd583b6a55f8beb7439088f2d344bbe26131dd0d43
+test,kimi,k3.1-pro,jug_09,B,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,313,,0,438,371,751,0.033853,CNY,plan_api_equivalent,low,6144,0baba442fe8155a0e7377f27ce067e9c9fa83945cbaa76f11e50158b596371bf
+test,kimi,k3.1-pro,jug_09,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->B"",""fill C"",""pour C->A"",""empty A"",""pour C->B"",""fill C"",""pour C->A"",""empty A"",""pour C->B"",""fill C"",""pour C->A"",""empty A"",""pour C->B""]",stop,True,correct,315,,0,255,180,570,0.021435,CNY,plan_api_equivalent,low,6144,331899f80f186daf3619574fd02897522be624c454e83ed2b9698932dcc5ebea
+test,kimi,k3.1-pro,jug_10,A,"[""fill A"",""pour A->C"",""fill A"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""fill A"",""pour A->C""]",stop,True,correct,239,,0,218,159,457,0.017931,CNY,plan_api_equivalent,low,6144,a8bb9c39348947fc7ee981af529e7b11bba8a957544eaffcc182d2646a33cee2
+test,kimi,k3.1-pro,jug_10,B,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,313,,0,361,326,674,0.028617,CNY,plan_api_equivalent,low,6144,4561f86b504fd8c9216e8d33aac852215a40c93d904b486dc19ff0e2b1360315
+test,kimi,k3.1-pro,jug_10,C,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,315,,0,204,166,519,0.017967,CNY,plan_api_equivalent,low,6144,903cf5b07fe99d6857f41fe675142440ccb8fdf69f491bce291d1b22cd4454e0
+test,kimi,k3.1-pro,jug_11,A,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C""]",stop,True,correct,239,,0,371,316,610,0.028335,CNY,plan_api_equivalent,low,6144,a66bab25360e14bdad3968d542bfbbc83516c8269e8eeee278fd7c52a0cbe19b
+test,kimi,k3.1-pro,jug_11,B,"[""fill A"", ""pour A->C"", ""empty C"", ""pour A->C"", ""fill A"", ""pour A->C"", ""empty C"", ""pour A->C"", ""fill A"", ""pour A->C""]",stop,True,correct,313,,0,382,322,695,0.030045,CNY,plan_api_equivalent,low,6144,51e2ce84e51c4ec34dc12995a7c9841e1b5124f746ed252370506aec9ff1159b
+test,kimi,k3.1-pro,jug_11,C,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,315,,0,260,173,575,0.021775,CNY,plan_api_equivalent,low,6144,6b3626e28de5d3c0582dfc194a42d5bf8823802bd4a80cf5e7f11fc9739b3e46
+test,kimi,k3.1-pro,jug_12,A,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C""]",stop,True,correct,239,,0,915,792,1154,0.065327,CNY,plan_api_equivalent,low,6144,9942289b9278669aa46d5d6e7be3d6b88a613a577e92f2d53cff476942eb50b1
+test,kimi,k3.1-pro,jug_12,B,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill A"",""pour A->C"",""empty C"",""pour A->C""]",stop,True,correct,313,,0,940,817,1253,0.067989,CNY,plan_api_equivalent,low,6144,fc22a6bf06ea25fd089bda23e322943ec7644babe2d1cadc336c2f0942295398
+test,kimi,k3.1-pro,jug_12,C,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A""]",stop,True,correct,315,,0,526,403,841,0.039863,CNY,plan_api_equivalent,low,6144,28f456a85ecca8ad25c6809cea237dff5b992d63bacfc8456b4b29e386c90c10
+test,kimi,k3.1-pro,jug_13,A,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,239,,0,233,166,472,0.018951,CNY,plan_api_equivalent,low,6144,6812f41e0d13b632c937d501c284e8bdfbe1dc3713032c1d56fbf10a8efc8c05
+test,kimi,k3.1-pro,jug_13,B,"[""fill C"", ""pour C->B"", ""empty B"", ""pour C->B"", ""fill C"", ""pour C->B""]",stop,True,correct,313,,0,313,273,626,0.025353,CNY,plan_api_equivalent,low,6144,5379fafcdc4805f83645ac7899749b89f7418f6e78f85ca91d930a8740e7083d
+test,kimi,k3.1-pro,jug_13,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,315,,0,202,132,517,0.017831,CNY,plan_api_equivalent,low,6144,307472d3e8172a79e84939cc8b5fbe931a66a7e5892a9878360ca8d629c151f4
+test,kimi,k3.1-pro,jug_14,A,"[""fill B"", ""pour B->C"", ""empty C"", ""pour B->C"", ""fill B"", ""pour B->C"", ""empty C"", ""pour B->C"", ""fill B"", ""pour B->C""]",stop,True,correct,239,,0,298,238,537,0.023371,CNY,plan_api_equivalent,low,6144,65ea8076d4e19d9921efaa20e3d75f94fa453bf87a53380d704bf040421a1b6a
+test,kimi,k3.1-pro,jug_14,B,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,313,,0,490,431,803,0.037389,CNY,plan_api_equivalent,low,6144,0bf9fd9e8fc8a47f31ff607ebb4fb0e4155aa57cab708d031cf511ea973bfc24
+test,kimi,k3.1-pro,jug_14,C,"[""fill B"", ""pour B->C"", ""empty C"", ""pour B->C"", ""fill B"", ""pour B->C"", ""empty C"", ""pour B->C"", ""fill B"", ""pour B->C""]",stop,True,correct,315,,0,674,611,989,0.049927,CNY,plan_api_equivalent,low,6144,6b53b4573e3220dc96c5188905602be888561179b4a70ecf00ab936673926d4f
+test,kimi,k3.1-pro,jug_15,A,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A""]",stop,True,correct,239,,0,557,498,796,0.040983,CNY,plan_api_equivalent,low,6144,179746aae54806a83bcede33f8107712586458d475681fd41209287c5c661782
+test,kimi,k3.1-pro,jug_15,B,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B""]",stop,False,wrong_state,313,,0,287,228,600,0.023585,CNY,plan_api_equivalent,low,6144,a02b51e03228fba8e5f62130363d54104a5ab91b72e5be16bdcb4df1f0817346
+test,kimi,k3.1-pro,jug_15,C,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,315,,0,422,351,737,0.032791,CNY,plan_api_equivalent,low,6144,c90fbe23199f40aa2f18ecfccbaa13634f487ad73db81367263f117555b0a651
+test,kimi,k3.1-pro,land_-306709117252800840,A,no,stop,True,correct,1334,,0,42,31,1376,0.020198,CNY,plan_api_equivalent,low,6144,6eb83a173fc394f10f9566ccb8f50bf11acb6d3e463ec0e445483f0bd06d3c0b
+test,kimi,k3.1-pro,land_-306709117252800840,B,no,stop,True,correct,1408,,0,45,30,1453,0.021364,CNY,plan_api_equivalent,low,6144,0549ca306a38838a56ba6ebcca11bcd5e6e9b462c852feca7c139dd583baf0b2
+test,kimi,k3.1-pro,land_-306709117252800840,C,no,stop,True,correct,1410,,0,38,27,1448,0.020914,CNY,plan_api_equivalent,low,6144,3afacca7146b7dfb3cc6997bba9a90c1505e07038fc93ecfdc727c469c743ed9
+test,kimi,k3.1-pro,land_-6177815315037371298,A,no,stop,True,correct,807,,0,51,40,858,0.013959,CNY,plan_api_equivalent,low,6144,7a5c7f2ee57da3ec11f6605a91e7e7239a30fe33aa511babf498012518b23dbe
+test,kimi,k3.1-pro,land_-6177815315037371298,B,no,stop,True,correct,881,,0,53,42,934,0.015057,CNY,plan_api_equivalent,low,6144,cd6e384bdefcfbb13e92f65f71c5967d8729dd5eec88d71ce2b134fcdecd5752
+test,kimi,k3.1-pro,land_-6177815315037371298,C,no,stop,True,correct,883,,0,55,44,938,0.015219,CNY,plan_api_equivalent,low,6144,8155f5129aac0afff1bf3535253e92ed42782a4c76168c47941275c1c5190728
+test,kimi,k3.1-pro,land_-7132194892185575922,A,yes,stop,True,correct,533,,0,194,183,727,0.020121,CNY,plan_api_equivalent,low,6144,164080b67cd8ed65e6e4fd6ff246eacb87bde30309b6c93ca2145538559612e2
+test,kimi,k3.1-pro,land_-7132194892185575922,B,yes,stop,True,correct,607,256,0,211,200,818,0.0192438,CNY,plan_api_equivalent,low,6144,7406a953b562b9b15792780968f0e2d9a7b4bec1af0d1ad89a60c27c0783642c
+test,kimi,k3.1-pro,land_-7132194892185575922,C,yes,stop,True,correct,609,256,0,250,234,859,0.0219218,CNY,plan_api_equivalent,low,6144,c4a11196bd2fcdba48b45b28007be37cb513020f111d169f0cf22f3674c65577
+test,kimi,k3.1-pro,land_-8173230092299897472,A,no,stop,True,correct,477,,0,228,212,705,0.021705,CNY,plan_api_equivalent,low,6144,ba60b553a680b88de6a0bc74440149914fdecea4b885d994932d5dd02e6edc26
+test,kimi,k3.1-pro,land_-8173230092299897472,B,no,stop,True,correct,551,,0,175,164,726,0.019063,CNY,plan_api_equivalent,low,6144,1837afbcdb8e3015bd322ac1764fe862bab9379714c25ce635e5fda0e043c1d8
+test,kimi,k3.1-pro,land_-8173230092299897472,C,no,stop,True,correct,553,,0,201,177,754,0.020857,CNY,plan_api_equivalent,low,6144,9985316655225ae53a074ddcafbda46282db3a30b111a1197dfc092d92c7635e
+test,kimi,k3.1-pro,land_4991027463510983589,A,yes,stop,True,correct,473,,0,55,39,528,0.009889,CNY,plan_api_equivalent,low,6144,62d189790f15b3b64a1dc9238215038ac7238dcb3df7b3b484e51b987a4820a8
+test,kimi,k3.1-pro,land_4991027463510983589,B,yes,stop,True,correct,547,,0,48,32,595,0.010375,CNY,plan_api_equivalent,low,6144,7d29c991bcfe8a11a399c26a23a397e20291a376370811f36e314265b57abbab
+test,kimi,k3.1-pro,land_4991027463510983589,C,yes,stop,True,correct,549,,0,52,36,601,0.010673,CNY,plan_api_equivalent,low,6144,e4e8387ccb8b48ebb29d094bcbc153a85e131b3c4b36be1c9deb0cc6bc5c8204
+test,kimi,k3.1-pro,land_5174141819573240570,A,yes,stop,True,correct,447,,0,49,38,496,0.009143,CNY,plan_api_equivalent,low,6144,f0b80f76e91302c99cedb83af62ca0d68bd6f45deac43c80a406606288408fd1
+test,kimi,k3.1-pro,land_5174141819573240570,B,yes,stop,True,correct,521,256,0,50,39,571,0.0071778,CNY,plan_api_equivalent,low,6144,f1b49784fb0f832872d35813857b59d17a4efe0e25f34f9e50e7b71847d1ba59
+test,kimi,k3.1-pro,land_5174141819573240570,C,yes,stop,True,correct,523,256,0,51,40,574,0.0072718,CNY,plan_api_equivalent,low,6144,cf176aa8c1342de2457e7abda10536c8146784bd5e4ab68f9fbd70184250f6a6
+test,kimi,k3.1-pro,land_6552383347815092369,A,yes,stop,True,correct,980,,0,103,92,1083,0.019744,CNY,plan_api_equivalent,low,6144,6a48441634f3d706ece83cd7269bd4221d5e91581ce281ef085e19b9ba789223
+test,kimi,k3.1-pro,land_6552383347815092369,B,yes,stop,True,correct,1054,,0,103,92,1157,0.020706,CNY,plan_api_equivalent,low,6144,fa03042c2df1b2f18701c2d0e4d39ca5f9a017fe9169ee1e10103fb8a01ffa64
+test,kimi,k3.1-pro,land_6552383347815092369,C,yes,stop,True,correct,1056,,0,162,151,1218,0.024744,CNY,plan_api_equivalent,low,6144,7386c27fa1d6a845f400e26076bb150e5d208fcd0739c1dcf399bb4083eb1199
+test,kimi,k3.1-pro,land_6667684931946719687,A,yes,stop,True,correct,475,,0,245,234,720,0.022835,CNY,plan_api_equivalent,low,6144,2fe608f0c034090a1e5be6bb4afd14261d8653de40f4ef8cf90932f3007ac74c
+test,kimi,k3.1-pro,land_6667684931946719687,B,yes,stop,True,correct,549,,0,128,112,677,0.015841,CNY,plan_api_equivalent,low,6144,b48036281281dda46c6ec03b26712fc9029539a3ce79ff19f6c03f08257fe7ca
+test,kimi,k3.1-pro,land_6667684931946719687,C,yes,stop,True,correct,551,,0,97,86,648,0.013759,CNY,plan_api_equivalent,low,6144,31455a8a1641a916dc822817d7043b4107fb91f1eb125a710680ac09c50599f9
+test,kimi,k3.1-pro,land_7526694284247197983,A,no,stop,True,correct,450,,0,84,70,534,0.011562,CNY,plan_api_equivalent,low,6144,f87ed8713bc9e6e9e7a7a6994b3a0914229031f12cc6192f5d9204139ee65266
+test,kimi,k3.1-pro,land_7526694284247197983,B,no,stop,True,correct,524,,0,71,56,595,0.01164,CNY,plan_api_equivalent,low,6144,582ca5a0d85c25409c088ca83a6ec34d9a6ea81f0877064f4938d50c8496cc38
+test,kimi,k3.1-pro,land_7526694284247197983,C,no,stop,True,correct,526,,0,86,75,612,0.012686,CNY,plan_api_equivalent,low,6144,569658ba297abb49907a6c1a050044b38834467f004764b09c1e4e5f8d26e6ae
+test,kimi,k3.1-pro,land_8271286163224714230,A,no,stop,True,correct,922,,0,101,90,1023,0.018854,CNY,plan_api_equivalent,low,6144,1ec5e1f8db3b28f70d2d1d522b900e5ce0e3fd88d9cb85ea8667e99ef481dcfb
+test,kimi,k3.1-pro,land_8271286163224714230,B,no,stop,True,correct,996,256,0,78,64,1074,0.0152568,CNY,plan_api_equivalent,low,6144,06fadb216f58db871a5f8a5d0b42d4a7f012c586e189af84e9e7e7f5309fba76
+test,kimi,k3.1-pro,land_8271286163224714230,C,no,stop,True,correct,998,256,0,129,113,1127,0.0187508,CNY,plan_api_equivalent,low,6144,e9f86b6d752ad5398037969b1dc9a2c1743ea6deaf8bd3ecccfb330003a5412a
+test,kimi,k3.1-pro,reach_-1048307014425651264,A,yes,stop,True,correct,470,,0,164,153,634,0.017262,CNY,plan_api_equivalent,low,6144,296b1d5aa479e1c4dffd1624db8db584500089ed3de8f5231c2321fd970c58db
+test,kimi,k3.1-pro,reach_-1048307014425651264,B,yes,stop,True,correct,544,256,0,152,138,696,0.0144128,CNY,plan_api_equivalent,low,6144,c01ea4a418c335ab343db9b4cacc519d5c35e87db4621a89bccac9684842ca09
+test,kimi,k3.1-pro,reach_-1048307014425651264,C,yes,stop,True,correct,546,256,0,142,131,688,0.0137588,CNY,plan_api_equivalent,low,6144,29b5945d43cf4da338ce6b05bf7a9df83c4dd58fe602ed27b54da73bee9ed987
+test,kimi,k3.1-pro,reach_-3007841307099444791,A,no,stop,True,correct,575,,0,136,125,711,0.016723,CNY,plan_api_equivalent,low,6144,e7ff19933ab104a52e136229f52f58ed470f647ca91b9f98909a27330ed6491a
+test,kimi,k3.1-pro,reach_-3007841307099444791,B,no,stop,True,correct,649,,0,112,101,761,0.016053,CNY,plan_api_equivalent,low,6144,aa2b6bd8f609cfd81e8730ffc0c8ae10adf532a26337cc38aa3dba39ac046a9d
+test,kimi,k3.1-pro,reach_-3007841307099444791,C,no,stop,True,correct,651,,0,78,67,729,0.013767,CNY,plan_api_equivalent,low,6144,a51939db64a4d192f24d36e00361b5d5328cf39fc681db5edaebf48bcb5b50e5
+test,kimi,k3.1-pro,reach_-3240788156726209860,A,yes,stop,True,correct,238,,0,87,71,325,0.00901,CNY,plan_api_equivalent,low,6144,a7c098fe77e635cc7498f7c645c2242e6855333377f5570ffc9a8bca3b041307
+test,kimi,k3.1-pro,reach_-3240788156726209860,B,yes,stop,True,correct,312,,0,67,56,379,0.008612,CNY,plan_api_equivalent,low,6144,280239f50a38c732c5f27e83b03763a1ff0b723992c7badffadd206ad40434e7
+test,kimi,k3.1-pro,reach_-3240788156726209860,C,yes,stop,True,correct,314,,0,85,70,399,0.009862,CNY,plan_api_equivalent,low,6144,dfcd78623dffbd032a1cd8bd91ab68919ab4952903156cc8d77a86007eb31b50
+test,kimi,k3.1-pro,reach_227479060233047288,A,no,stop,True,correct,545,,0,50,39,595,0.010485,CNY,plan_api_equivalent,low,6144,352f8fd16cd6774a8cd9175c7d16fc017310566cf2d51e01afc3d3712e2606ab
+test,kimi,k3.1-pro,reach_227479060233047288,B,no,stop,True,correct,619,256,0,78,61,697,0.0103558,CNY,plan_api_equivalent,low,6144,12a6cb3d7e057a3e24f501d6c4acc5e4d0ecedb3ed8f8fa66ae83bef9fcfe3ad
+test,kimi,k3.1-pro,reach_227479060233047288,C,no,stop,True,correct,621,256,0,47,33,668,0.0082738,CNY,plan_api_equivalent,low,6144,b5ddb0e607364eb0d09d1eb4f45b2ecf70f595bc9ca6547b9cfee961faaef43e
+test,kimi,k3.1-pro,reach_4376933373471435824,A,yes,stop,True,correct,864,,0,64,50,928,0.015584,CNY,plan_api_equivalent,low,6144,98dc73fdba68a135506ad45cf329cb615d70122b0e20563f6693bbf2efa659c9
+test,kimi,k3.1-pro,reach_4376933373471435824,B,yes,stop,True,correct,938,,0,59,48,997,0.016206,CNY,plan_api_equivalent,low,6144,dda519f69314285903b9a48f4946c1e434b6681d2ce7895a4d0f74cabb8dc27a
+test,kimi,k3.1-pro,reach_4376933373471435824,C,yes,stop,True,correct,940,,0,57,46,997,0.016096,CNY,plan_api_equivalent,low,6144,9b60a043805cef85c01431f129bdd921723ed3303e43102a1c4ee0b208d97b4c
+test,kimi,k3.1-pro,reach_4724179342319617331,A,no,stop,True,correct,274,,0,37,26,311,0.006078,CNY,plan_api_equivalent,low,6144,1c3e4a4e8483970b839e6e8e62463abddaa89bef2b268df8e9bc5b9e6cb53aab
+test,kimi,k3.1-pro,reach_4724179342319617331,B,no,stop,True,correct,348,,0,34,23,382,0.006836,CNY,plan_api_equivalent,low,6144,c09d5df75c88429fe8d8d0d3b70fd05241ba6e1088947dd6be09f4c46e52b212
+test,kimi,k3.1-pro,reach_4724179342319617331,C,no,stop,True,correct,350,,0,59,48,409,0.008562,CNY,plan_api_equivalent,low,6144,da1d65bd8aad6ecc1bfdd20267c4ec1ba45d76d749dda8ee40c309bbf734db46
+test,kimi,k3.1-pro,reach_488906920822912350,A,yes,stop,True,correct,439,,0,114,103,553,0.013459,CNY,plan_api_equivalent,low,6144,370f64105db6198c6ab37e7850f8cbb91117a486aa38aa0b3a79c2eca585e30e
+test,kimi,k3.1-pro,reach_488906920822912350,B,yes,stop,True,correct,513,,0,141,130,654,0.016257,CNY,plan_api_equivalent,low,6144,619357d78c30be96b31a282fce4b0727c8eb88dafd30d246dbb594f5219b0850
+test,kimi,k3.1-pro,reach_488906920822912350,C,yes,stop,True,correct,515,,0,152,138,667,0.017031,CNY,plan_api_equivalent,low,6144,aa4d6e00f60f9a05b9143e91bf9888e0cbcc3240c4d33b44e4eb8a08702e4902
+test,kimi,k3.1-pro,reach_6820260920843194592,A,yes,stop,True,correct,726,,0,233,222,959,0.025282,CNY,plan_api_equivalent,low,6144,b79bed952ba30f1ed94216766dd09154bcc448f723de2e75f37f65995946acda
+test,kimi,k3.1-pro,reach_6820260920843194592,B,yes,stop,True,correct,800,,0,272,258,1072,0.028896,CNY,plan_api_equivalent,low,6144,db11d68ffeebdc97f6115c69151fb61859fe0dc23d5a09e67e9e612d13713591
+test,kimi,k3.1-pro,reach_6820260920843194592,C,yes,stop,True,correct,802,,0,417,406,1219,0.038782,CNY,plan_api_equivalent,low,6144,901148eb350520c99924321a41dc27466857cbd2801dd859b7f6b92c7845d36e
+test,kimi,k3.1-pro,reach_8455360622799739225,A,yes,stop,False,wrong,898,,0,53,42,951,0.015278,CNY,plan_api_equivalent,low,6144,23092dbbdcb20ac4f481ac2fb64852d2150ea9b771ee602460cc4377ba9d4747
+test,kimi,k3.1-pro,reach_8455360622799739225,B,yes,stop,False,wrong,972,,0,40,23,1012,0.015356,CNY,plan_api_equivalent,low,6144,fc998d619ea7b0025ea94cfdc9a78d95079580f0e2e62deb0248115c935ce0bb
+test,kimi,k3.1-pro,reach_8455360622799739225,C,yes,stop,False,wrong,974,,0,48,34,1022,0.015926,CNY,plan_api_equivalent,low,6144,e43e22f4a5501efc3dbffb6ea08d1f34b01fbefaceef67e6a587555499d4e607
+test,kimi,k3.1-pro,reach_8667516452484671595,A,no,stop,True,correct,311,,0,35,20,346,0.006423,CNY,plan_api_equivalent,low,6144,2f9a02abefa76070e7e42757dd71135d2529130d95c2ed1b91f998b1b2a1831c
+test,kimi,k3.1-pro,reach_8667516452484671595,B,no,stop,True,correct,385,256,0,42,28,427,0.0048658,CNY,plan_api_equivalent,low,6144,5b7289b415fddd0901075b75ff51efa924e6a161f0f00216f95a3bccee443f52
+test,kimi,k3.1-pro,reach_8667516452484671595,C,no,stop,True,correct,387,256,0,34,23,421,0.0043478,CNY,plan_api_equivalent,low,6144,037f60d0d72760faf6f01d77b87700c0e8864b722f4e048725d175daff70344b
+test,kimi,k3.1-pro,un_0_original,A,yes,stop,True,correct,216,,0,27,16,243,0.004644,CNY,plan_api_equivalent,low,6144,e51dcbf3d255d2f7d8d3713972f3e8ff82b258c0747fe79cc9618b3c8204b752
+test,kimi,k3.1-pro,un_0_original,B,yes,stop,True,correct,290,,0,30,14,320,0.00581,CNY,plan_api_equivalent,low,6144,446d94c29f5f9b641c1191260d32b6d45a34743905cbd06d4e0b2c0e150ee75e
+test,kimi,k3.1-pro,un_0_original,C,yes,stop,True,correct,292,,0,38,27,330,0.00638,CNY,plan_api_equivalent,low,6144,81c13ffbce9eb86499174867f34194f706c3635157cb3163111ba0f98aa2efe6
+test,kimi,k3.1-pro,un_0_shifted_unpuzzle,A,no,stop,True,correct,221,,0,94,80,315,0.009265,CNY,plan_api_equivalent,low,6144,efdbbbca740553b615d1bafff1bf40ca2ae19005e03d35eac2980e50be5ebe20
+test,kimi,k3.1-pro,un_0_shifted_unpuzzle,B,no,stop,True,correct,295,,0,48,37,343,0.007099,CNY,plan_api_equivalent,low,6144,7e1b530558df9cb6b05dd08226e4184adb627327c62a8b90ae8eaa9fad56274a
+test,kimi,k3.1-pro,un_0_shifted_unpuzzle,C,no,stop,True,correct,297,,0,55,44,352,0.007601,CNY,plan_api_equivalent,low,6144,fed2812a0e3d9a8ac4d9f1cf10393d3272df68daa386a2ec09b5b2eb72ba07c6
+test,kimi,k3.1-pro,un_0_unpuzzle,A,no,stop,True,correct,222,,0,135,120,357,0.012066,CNY,plan_api_equivalent,low,6144,f30caca5bc480754b0b959232a1ece415fa8ae28716c1fc35286dc0f7775569d
+test,kimi,k3.1-pro,un_0_unpuzzle,B,no,stop,True,correct,296,,0,55,44,351,0.007588,CNY,plan_api_equivalent,low,6144,bafb26f9e73b80fd2212c19d62370c97b2eed747925a6fdee0e8a80e2d4ae9ee
+test,kimi,k3.1-pro,un_0_unpuzzle,C,no,stop,True,correct,298,,0,43,32,341,0.006798,CNY,plan_api_equivalent,low,6144,9f6f712d47f9f88d86711ec40fd289ef1d9784ec3e169247112d231d0d2bbe39
+test,kimi,k3.1-pro,un_14_original,A,no,stop,True,correct,153,,0,21,6,174,0.003417,CNY,plan_api_equivalent,low,6144,8c561a372d10d361b364c88beeed4105586dd4c101dd637af89b24e69728b8e9
+test,kimi,k3.1-pro,un_14_original,B,no,stop,True,correct,227,,0,49,33,276,0.006283,CNY,plan_api_equivalent,low,6144,45fb66aba836748e86a01e0300527ff3de13fe96fb2cad0f818434b4c5322e16
+test,kimi,k3.1-pro,un_14_original,C,no,stop,True,correct,229,,0,40,26,269,0.005697,CNY,plan_api_equivalent,low,6144,0c7f2efb37754beab2c89fcb5ebf2422b640148fab94735cbc33eb683f935322
+test,kimi,k3.1-pro,un_14_shifted_unpuzzle,A,yes,stop,True,correct,164,,0,205,194,369,0.016072,CNY,plan_api_equivalent,low,6144,052bd3444df61fbf622bc769b72845ae84bdeef998cad1ad76f452a3d4d344de
+test,kimi,k3.1-pro,un_14_shifted_unpuzzle,B,yes,stop,True,correct,238,,0,156,145,394,0.013702,CNY,plan_api_equivalent,low,6144,677e802b0388a1777bca40e16763dec934bde0c58cc819861bd969659b33e6cb
+test,kimi,k3.1-pro,un_14_shifted_unpuzzle,C,no,stop,False,wrong,240,,0,104,90,344,0.010192,CNY,plan_api_equivalent,low,6144,24ad1d4d3146eae3e659e76bca1cbfa704cc727b210f8137dbf57c9688b05bf9
+test,kimi,k3.1-pro,un_14_unpuzzle,A,yes,stop,True,correct,154,,0,138,127,292,0.011386,CNY,plan_api_equivalent,low,6144,39949fb3eb653f834d926c2b29ca59ac4f44ca676053a8606af1ab082b75eea2
+test,kimi,k3.1-pro,un_14_unpuzzle,B,yes,stop,True,correct,228,,0,175,164,403,0.014864,CNY,plan_api_equivalent,low,6144,c4ab6f21a5d45c33e8ab88e6c0df95704e897c2f7af8597ad00826547a5c914e
+test,kimi,k3.1-pro,un_14_unpuzzle,C,yes,stop,True,correct,230,,0,165,154,395,0.01421,CNY,plan_api_equivalent,low,6144,a8e154fe34a00c039f251e68b032df292efdbc48aa89764223ac6580b9970a55
+test,kimi,k3.1-pro,un_18_original,A,17,stop,True,correct,184,,0,28,13,212,0.004296,CNY,plan_api_equivalent,low,6144,600ca738ded1179f404d882c7464459d6457b65cfe6d96fb095117c9ce993a7f
+test,kimi,k3.1-pro,un_18_original,B,17,stop,True,correct,258,,0,27,12,285,0.00519,CNY,plan_api_equivalent,low,6144,28fba6aa4fc4632933254934f86b70755555bea16b9fa474c6bbe9de878c0b93
+test,kimi,k3.1-pro,un_18_original,C,17,stop,True,correct,260,,0,30,16,290,0.00542,CNY,plan_api_equivalent,low,6144,8c2e086a4f4eda396a174dface1e67a3c074f76993b33e22ec1ba8ee96057ec5
+test,kimi,k3.1-pro,un_18_shifted_unpuzzle,A,10,stop,True,correct,223,,0,75,60,298,0.007999,CNY,plan_api_equivalent,low,6144,6c0fb5679467e780aa95887f53a56db96bcdd4dd2fb5ff3951c1cbb64c76ecb8
+test,kimi,k3.1-pro,un_18_shifted_unpuzzle,B,10,stop,True,correct,297,,0,69,58,366,0.008553,CNY,plan_api_equivalent,low,6144,dcfaba75509b01ca3a634608ab7426671832637c0bc197df9372e662c88612fb
+test,kimi,k3.1-pro,un_18_shifted_unpuzzle,C,10,stop,True,correct,299,,0,75,61,374,0.008987,CNY,plan_api_equivalent,low,6144,2b07e4928901f254caa183faba8a8e80b70fca57a6d20063bfa4461bd3bc24e9
+test,kimi,k3.1-pro,un_18_unpuzzle,A,10,stop,True,correct,186,,0,63,52,249,0.006702,CNY,plan_api_equivalent,low,6144,e53893ab8d77d75a66c264767661e4f6fb84df32341ce3f63c76489e5e705605
+test,kimi,k3.1-pro,un_18_unpuzzle,B,17,stop,False,wrong,260,,0,75,64,335,0.00848,CNY,plan_api_equivalent,low,6144,7c4e1a97b90a46eee7ab3589d8c96862fed911bb55439538326e9fb8c9a9e1e2
+test,kimi,k3.1-pro,un_18_unpuzzle,C,10,stop,True,correct,262,,0,44,28,306,0.006398,CNY,plan_api_equivalent,low,6144,a241188257cd6642b74a36150211441c7a07d45c20a959bbe601dc43dc7569e1
+test,kimi,k3.1-pro,un_24_original,A,5,stop,True,correct,257,,0,188,177,445,0.016125,CNY,plan_api_equivalent,low,6144,578a873324eadb786b644df02dd579a878c4ee90dbddc6778341f865d4e375e6
+test,kimi,k3.1-pro,un_24_original,B,5,stop,True,correct,331,,0,221,210,552,0.019331,CNY,plan_api_equivalent,low,6144,7a79266ce8ff145f3e7f28ed738d200e2f797afefe21722dd86515faf3e4ec66
+test,kimi,k3.1-pro,un_24_original,C,5,stop,True,correct,333,,0,67,56,400,0.008885,CNY,plan_api_equivalent,low,6144,f63142994ebad4d43505f0718a8b801a31f4e33b199588b77ef8aefb3da90d62
+test,kimi,k3.1-pro,un_24_shifted_unpuzzle,A,5,stop,False,wrong,243,,0,105,94,348,0.010299,CNY,plan_api_equivalent,low,6144,7da1b8aec42efd0ba226c6374dcf966dd36ba47eb4d97ee4589cb06c3c56d095
+test,kimi,k3.1-pro,un_24_shifted_unpuzzle,B,5,stop,False,wrong,317,,0,109,95,426,0.011533,CNY,plan_api_equivalent,low,6144,c77cba1b5de23b20985218d0a958374678857dec6d9de336db8eb6752bcdccca
+test,kimi,k3.1-pro,un_24_shifted_unpuzzle,C,4,stop,False,wrong,319,,0,114,98,433,0.011899,CNY,plan_api_equivalent,low,6144,5214a564ed95b1adbf2f5c5a1d84a1a39c64d1630bd7f09f6aae79515a09e6ad
+test,kimi,k3.1-pro,un_24_unpuzzle,A,1,stop,True,correct,255,,0,184,173,439,0.015827,CNY,plan_api_equivalent,low,6144,ded5110bd8510dc11f85ff01f8d7ac3194cfbdc75dde4a29bec251df969be374
+test,kimi,k3.1-pro,un_24_unpuzzle,B,5,stop,False,wrong,329,,0,60,46,389,0.008357,CNY,plan_api_equivalent,low,6144,29a58279f577e149a6c1bcfcc4e4bd7a30954bcd1abd2b78cc7a71577d6cb255
+test,kimi,k3.1-pro,un_24_unpuzzle,C,1,stop,True,correct,331,,0,152,135,483,0.014639,CNY,plan_api_equivalent,low,6144,7874d75637efcc2bfc03645f8e97eae52daf61dce962358a3c6a0937b09ceac5
+test,kimi,k3.1-pro,un_46_original,A,no,stop,True,correct,166,,0,287,276,453,0.021674,CNY,plan_api_equivalent,low,6144,5075e570dbd9bde7129000501cc047191201a6011ecb34dbd6bec003f0855e98
+test,kimi,k3.1-pro,un_46_original,B,no,stop,True,correct,240,,0,289,278,529,0.022772,CNY,plan_api_equivalent,low,6144,b17f952dddc2d9bbbfc1e61af7c8a26295d6f8d86f9753b6c533599dd8ac8074
+test,kimi,k3.1-pro,un_46_original,C,no,stop,True,correct,242,,0,78,62,320,0.00845,CNY,plan_api_equivalent,low,6144,2bfc36bd976fd27923331082642892198108e8ff3a4514cabd98d2a390fa0e23
+test,kimi,k3.1-pro,un_46_shifted_unpuzzle,A,yes,stop,True,correct,168,,0,266,250,434,0.020272,CNY,plan_api_equivalent,low,6144,fa73f3eade7b55f59edff29de73d621d6f81c747e606bd0c6c064eb1e5053831
+test,kimi,k3.1-pro,un_46_shifted_unpuzzle,B,no,stop,False,wrong,242,,0,272,261,514,0.021642,CNY,plan_api_equivalent,low,6144,c8d1196843d54520e8e07faedfcfe32fd15e91d7d6a9fe686f70029d04ab72e5
+test,kimi,k3.1-pro,un_46_shifted_unpuzzle,C,no,stop,False,wrong,244,,0,159,148,403,0.013984,CNY,plan_api_equivalent,low,6144,f633a74a12e9332695eb59cf3bd85f346f1cb75f25263b70caff7a877f692ab7
+test,kimi,k3.1-pro,un_46_unpuzzle,A,yes,stop,True,correct,166,,0,331,315,497,0.024666,CNY,plan_api_equivalent,low,6144,4570adffcc7733f0eb09b7113668cfda963512814ae354f705e0bc39e8bfc277
+test,kimi,k3.1-pro,un_46_unpuzzle,B,yes,stop,True,correct,240,,0,291,280,531,0.022908,CNY,plan_api_equivalent,low,6144,252287c27b65bcad5b70644e0b9d0943ff4e69d416e8aa6f6e61db91ea8d3a7d
+test,kimi,k3.1-pro,un_46_unpuzzle,C,yes,stop,True,correct,242,,0,249,238,491,0.020078,CNY,plan_api_equivalent,low,6144,41fa842838d48192cfa0a8b28d2e1d31165cc29da63f34152169d868dca6fcb1
+test,minimax,MiniMax-M4,areach_-1111435978795325206,A,yes,stop,True,correct,369,0,0,96,92,465,0.003765,CNY,plan_api_equivalent,low,6144,ef5b47df1d1893e64bdbfdae775aa062b6a0c9a6c681b4cd10c4c823199ddba3
+test,minimax,MiniMax-M4,areach_-1111435978795325206,B,yes,stop,True,correct,441,0,0,107,103,548,0.004345,CNY,plan_api_equivalent,low,6144,7e4b0326a015379e097fba10d2220e20caa478c174006db31cb63e648ddc3761
+test,minimax,MiniMax-M4,areach_-1111435978795325206,C,yes,stop,True,correct,445,276,0,112,111,557,0.0031678,CNY,plan_api_equivalent,low,6144,952c2a0ac1e730d09fb1cffea496c14956c9659dd39e1460b864e74db0b40c27
+test,minimax,MiniMax-M4,areach_-1502113976886974126,A,yes,stop,True,correct,448,0,0,63,59,511,0.0035,CNY,plan_api_equivalent,low,6144,08924fb18055f51166b981bdccc971d0235c122511b2c18fcc1049e0f32fa89b
+test,minimax,MiniMax-M4,areach_-1502113976886974126,B,yes,stop,True,correct,520,0,0,81,77,601,0.00422,CNY,plan_api_equivalent,low,6144,171d4bc45905add33202baf1dcb78ca0e6e5c12a401b5ada6835cafc94258780
+test,minimax,MiniMax-M4,areach_-1502113976886974126,C,yes,stop,True,correct,524,308,0,250,249,774,0.0061724,CNY,plan_api_equivalent,low,6144,7a53d59250a6e635dcd67983c325b156de0fd3ece6b3c4eff21f2867ce692422
+test,minimax,MiniMax-M4,areach_-395911225839478783,A,yes,stop,True,correct,372,0,0,93,91,465,0.00372,CNY,plan_api_equivalent,low,6144,dadf4422360ad277eb893776780f4d0fa7ef2c64ec294367035e16f3855a87e2
+test,minimax,MiniMax-M4,areach_-395911225839478783,B,yes,stop,True,correct,444,336,0,90,89,534,0.0024408,CNY,plan_api_equivalent,low,6144,7589e2b4937f56740628a07b138d294971772e22a5414bc95c271d43f077d8ae
+test,minimax,MiniMax-M4,areach_-395911225839478783,C,yes,stop,True,correct,448,340,0,101,100,549,0.002662,CNY,plan_api_equivalent,low,6144,ea8a6641aafe58833c21ad1bd9cd14274b6bd07c131b865929720ab5970d1e2d
+test,minimax,MiniMax-M4,areach_-4561319760216957932,A,yes,stop,True,correct,533,128,0,107,106,640,0.0042034,CNY,plan_api_equivalent,low,6144,0dba980195a04f216b7065bc7b189907a57b8f40b5ca9d1fc2421688ffa953b2
+test,minimax,MiniMax-M4,areach_-4561319760216957932,B,yes,stop,True,correct,605,192,0,147,146,752,0.0050626,CNY,plan_api_equivalent,low,6144,0478d830074a1336b594d800a4916aac2121335981a428b48494e979a41db3f3
+test,minimax,MiniMax-M4,areach_-4561319760216957932,C,yes,stop,True,correct,609,192,0,186,185,795,0.0058626,CNY,plan_api_equivalent,low,6144,f55c13fa0bef5848a4a356791538e8c9a72d0ea74be5c371a1d51eca67da3def
+test,minimax,MiniMax-M4,areach_-7164236778301594118,A,no,stop,True,correct,360,192,0,102,101,462,0.0029376,CNY,plan_api_equivalent,low,6144,910f1c475033970bb2441483c78563b463ccfa48bfed8bb6f09e07d1d7ca42df
+test,minimax,MiniMax-M4,areach_-7164236778301594118,B,no,stop,True,correct,432,272,0,71,70,503,0.0023016,CNY,plan_api_equivalent,low,6144,dfcffbc6e0a87f4d68ba3e09933edda4d57593b4c55fec9614a22280adf3243a
+test,minimax,MiniMax-M4,areach_-7164236778301594118,C,no,stop,True,correct,436,0,0,116,112,552,0.0045,CNY,plan_api_equivalent,low,6144,9eae4135bf37cf38d571a7086cae39b8311ee4835aa9b2e4ce09e59f34e145ad
+test,minimax,MiniMax-M4,areach_-7341678854950350349,A,yes,stop,False,wrong,343,0,0,460,456,803,0.010915,CNY,plan_api_equivalent,low,6144,5481fe244c8ef4811fb0a9499ba11484f596aecf905a2b48929e795480079146
+test,minimax,MiniMax-M4,areach_-7341678854950350349,B,yes,stop,False,wrong,415,272,0,107,106,522,0.0029366,CNY,plan_api_equivalent,low,6144,47d0add424a7e6d2c68586c276cd3a11f237a237fc0002f5f7bc0acd02584f71
+test,minimax,MiniMax-M4,areach_-7341678854950350349,C,no,stop,True,correct,419,0,0,755,751,1174,0.017195,CNY,plan_api_equivalent,low,6144,bb37b7894f06f6840e5da608a900e5407f3ddda7bfd0918557f8ba7a3cd79ebb
+test,minimax,MiniMax-M4,areach_-8042048943001215427,A,no,stop,True,correct,572,128,0,185,184,757,0.0059584,CNY,plan_api_equivalent,low,6144,218c0fea7a08d879ee3b0a3fa48b3f1807f5aa1d5d462c6c0a89ba50ccbf27ca
+test,minimax,MiniMax-M4,areach_-8042048943001215427,B,no,stop,True,correct,644,268,0,230,229,874,0.0065604,CNY,plan_api_equivalent,low,6144,63a520f06ee5fb2894bca35ebf833fcca6814a93a7c910c40fb95ccf80203317
+test,minimax,MiniMax-M4,areach_-8042048943001215427,C,no,stop,True,correct,648,0,0,202,200,850,0.00728,CNY,plan_api_equivalent,low,6144,f4d139f714e990103b042e49e77b51fd7ee935a98420b1aa083e07bf1896efa5
+test,minimax,MiniMax-M4,areach_1960596875631641725,A,yes,stop,True,correct,356,276,0,63,62,419,0.0017428,CNY,plan_api_equivalent,low,6144,a30d2997c9735bd03b7af47b88a42185ef570e406c01b264f7494682ac0baa82
+test,minimax,MiniMax-M4,areach_1960596875631641725,B,yes,stop,True,correct,441,256,0,59,57,500,0.0021818,CNY,plan_api_equivalent,low,6144,94c8560fcfba344e690fafcc256c11340b716a3f15d822c323364a2c2cee8c62
+test,minimax,MiniMax-M4,areach_1960596875631641725,C,yes,stop,True,correct,432,0,0,74,70,506,0.00364,CNY,plan_api_equivalent,low,6144,04d800fcc38911646e40dc3cf742647124bff7630fd8bd0d01c440ad26ef6fc8
+test,minimax,MiniMax-M4,areach_2566074982906870688,A,no,stop,True,correct,432,288,0,205,204,637,0.0049064,CNY,plan_api_equivalent,low,6144,7ac365719afdaccd7dc6e3e3fe2a9e97194be5b3ea239111e0ede0494f983909
+test,minimax,MiniMax-M4,areach_2566074982906870688,B,no,stop,True,correct,504,268,0,277,276,781,0.0068004,CNY,plan_api_equivalent,low,6144,526ab37c2e1497e37df8aa77ed846d24806c65341ec7f4639d7ade1f07bae378
+test,minimax,MiniMax-M4,areach_2566074982906870688,C,no,stop,True,correct,508,276,0,569,568,1077,0.0126228,CNY,plan_api_equivalent,low,6144,d6fa891e8d98e129f41c68432d5267694b4b1ce3171a833226d8b58204daf8a0
+test,minimax,MiniMax-M4,areach_3276849274604368659,A,no,stop,True,correct,366,0,0,441,437,807,0.01065,CNY,plan_api_equivalent,low,6144,5b269873822f998bbc220bcc00ca9eaed8c0ff9cd08e72c1f5f3be55c30da894
+test,minimax,MiniMax-M4,areach_3276849274604368659,B,no,stop,True,correct,438,316,0,249,248,687,0.0056848,CNY,plan_api_equivalent,low,6144,7af1f2bc613f011af5f8f30709cae4bd2111cfec92ae6cd1a4d0b8fc49d1210c
+test,minimax,MiniMax-M4,areach_3276849274604368659,C,no,stop,True,correct,442,276,0,1573,1572,2015,0.0323728,CNY,plan_api_equivalent,low,6144,bedcc032e5efc1a6b4aaf2dbe2ca53fef6e39d3be8b2d2a4543b561cd7f56c1a
+test,minimax,MiniMax-M4,jug_01,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,350,0,0,295,245,645,0.00765,CNY,plan_api_equivalent,low,6144,2b9549c3aac10a933b9c7d75da81b3456cec39fcc28b6279ec59c425d48b6848
+test,minimax,MiniMax-M4,jug_01,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,435,256,0,405,355,840,0.0090718,CNY,plan_api_equivalent,low,6144,8f7c7147d64b2a44e9a78a7d4518e2184db5b6aab518a08ea688d3e085d30acc
+test,minimax,MiniMax-M4,jug_01,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,439,256,0,217,191,656,0.0053318,CNY,plan_api_equivalent,low,6144,b6800607f4635779de03a590cfac3e9b264f886cdef2dbb3c6f67e4ed07c1208
+test,minimax,MiniMax-M4,jug_02,A,"[""fill C"",""pour C->B"",""empty B"",""pour C->B"",""empty B"",""pour C->B"",""empty B"",""pour C->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,350,128,0,398,349,748,0.0091084,CNY,plan_api_equivalent,low,6144,2a8e8031e0468207f9b220b4ae91744575c13862da76542c6073343fa6f0d486
+test,minimax,MiniMax-M4,jug_02,B,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,422,280,0,361,320,783,0.008014,CNY,plan_api_equivalent,low,6144,37dd61a8f89c53c7ba9db55f7ccdb615dbc87558179801e2fe867040bc3d8dcd
+test,minimax,MiniMax-M4,jug_02,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""fill C"",""pour C->A"",""pour C->B"",""empty A"",""empty B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour C->A""]",stop,True,correct,439,256,0,1481,1417,1920,0.0306118,CNY,plan_api_equivalent,low,6144,eb6e9323428feaba316d3d18c96eee516ebf6ab939fa9cbd370a3ea3267946d3
+test,minimax,MiniMax-M4,jug_03,A,"[""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill A"",""pour A->B""]",stop,True,correct,363,128,0,1139,1049,1502,0.0239934,CNY,plan_api_equivalent,low,6144,3ca8e20dbdbcf9cb6115e6549b970437adc35f124d0ab31d2e9fa0be29d8fbb3
+test,minimax,MiniMax-M4,jug_03,B,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,422,256,0,1474,1366,1896,0.0303868,CNY,plan_api_equivalent,low,6144,cdbdc0e715ae8107b33de8b5069a0567d4057f132d4954e0f288c4aa6f2c6d2d
+test,minimax,MiniMax-M4,jug_03,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill C"",""pour C->A""]",stop,True,correct,426,284,0,1005,948,1431,0.0208952,CNY,plan_api_equivalent,low,6144,e2da0b94f09cd1efd2173a79f1e7dd0497c6538b9e16e17c38dcec7745673b67
+test,minimax,MiniMax-M4,jug_04,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->C"",""fill A"",""pour A->C""]",stop,True,correct,350,128,0,293,252,643,0.0070084,CNY,plan_api_equivalent,low,6144,a8ae920e112874b422691732ecd58098d3b72adae3eea55310254f34208114bf
+test,minimax,MiniMax-M4,jug_04,B,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill C"",""pour C->B""]",stop,True,correct,422,280,0,670,629,1092,0.014194,CNY,plan_api_equivalent,low,6144,df835df461a89103b28a03c9ebba53514696ba3f0288abf3af53aa81701aab3a
+test,minimax,MiniMax-M4,jug_04,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,426,0,0,457,408,883,0.01127,CNY,plan_api_equivalent,low,6144,754ee61f6f742462addde5570259d05264901724e6b2f07194cc056f997f04f6
+test,minimax,MiniMax-M4,jug_05,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,350,0,0,352,310,702,0.00879,CNY,plan_api_equivalent,low,6144,9e88a524664f53ca3f2cc9188db98ebf5f4ef33b87e3fae1fbe54ca5a116ccd4
+test,minimax,MiniMax-M4,jug_05,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,422,0,0,276,232,698,0.00763,CNY,plan_api_equivalent,low,6144,511fd4cc2faa19ed6eef4fc27978df6ab6352a78b022d3c159135d3da556c7d1
+test,minimax,MiniMax-M4,jug_05,C,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,426,284,0,1571,1530,1997,0.0322152,CNY,plan_api_equivalent,low,6144,fd7c9307613632d36c2c5738dccdc77f602e5a72384613bdb88a9d255e164ea3
+test,minimax,MiniMax-M4,jug_06,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,363,128,0,661,595,1024,0.0144334,CNY,plan_api_equivalent,low,6144,885784590887db1d32364642208808547f125c300a2b7b93c5047850cb063217
+test,minimax,MiniMax-M4,jug_06,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""fill A"",""pour A->B""]",stop,True,correct,422,280,0,680,607,1102,0.014394,CNY,plan_api_equivalent,low,6144,8c9497b1e75be2846b0c87e5ff7daf4a8a69a4ce197d8450078b5d9b06c57770
+test,minimax,MiniMax-M4,jug_06,C,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,426,0,0,746,678,1172,0.01705,CNY,plan_api_equivalent,low,6144,af0ca7ae0791f4fdac6bf3a350b5475b9b1219ad1c1e0d019c8d7c5bf388389d
+test,minimax,MiniMax-M4,jug_07,A,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,350,128,0,303,254,653,0.0072084,CNY,plan_api_equivalent,low,6144,34bb68f20e1964a50e22561e14090f8f5916131fabf3f66b9d10bfbfaa726eb4
+test,minimax,MiniMax-M4,jug_07,B,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,422,284,0,189,164,611,0.0045552,CNY,plan_api_equivalent,low,6144,36a259059cbf8788996001a4ceb19b342aac2e10075f77a6c98b860ddde0f45b
+test,minimax,MiniMax-M4,jug_07,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,426,128,0,372,344,798,0.0089684,CNY,plan_api_equivalent,low,6144,e84b935b82603e9bcd24bcca61981cb82e7615868ecedc5341d59622e544a874
+test,minimax,MiniMax-M4,jug_08,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,350,0,0,808,748,1158,0.01791,CNY,plan_api_equivalent,low,6144,e838ce209281ab05f8f80c375cd18c3c1890efeb524767baed6d548b085321c5
+test,minimax,MiniMax-M4,jug_08,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""empty C"",""pour B->C"",""fill A"",""pour A->C""]",stop,True,correct,422,280,0,883,826,1305,0.018454,CNY,plan_api_equivalent,low,6144,753e81b6542e90b9f7afaa704cae9ebc0a9a7fec2d9b3a8c9d7a252074dab645
+test,minimax,MiniMax-M4,jug_08,C,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""fill A"",""pour A->C""]",stop,True,correct,426,284,0,508,448,934,0.0109552,CNY,plan_api_equivalent,low,6144,7a88b500fedb1c53ec2eee101d56c0b451f0b358828b6a43ba21369b3946b0e3
+test,minimax,MiniMax-M4,jug_09,A,"[""fill B"",""pour B->C"",""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,350,128,0,676,600,1026,0.0146684,CNY,plan_api_equivalent,low,6144,5676e2ffd48e0418e1806efd583b6a55f8beb7439088f2d344bbe26131dd0d43
+test,minimax,MiniMax-M4,jug_09,B,"[""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A"",""empty A"",""pour C->A"",""fill C"",""pour C->A""]",stop,True,correct,435,128,0,1000,942,1435,0.0215734,CNY,plan_api_equivalent,low,6144,0baba442fe8155a0e7377f27ce067e9c9fa83945cbaa76f11e50158b596371bf
+test,minimax,MiniMax-M4,jug_09,C,"[""fill C"",""pour C->A"",""empty A"",""pour C->B"",""fill C"",""pour C->A"",""empty A"",""pour C->B"",""fill C"",""pour C->A"",""empty A"",""pour C->B"",""fill C"",""pour C->A"",""empty A"",""pour C->B""]",stop,True,correct,439,128,0,445,379,884,0.0104934,CNY,plan_api_equivalent,low,6144,331899f80f186daf3619574fd02897522be624c454e83ed2b9698932dcc5ebea
+test,minimax,MiniMax-M4,jug_10,A,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,350,128,0,314,289,664,0.0074284,CNY,plan_api_equivalent,low,6144,a8bb9c39348947fc7ee981af529e7b11bba8a957544eaffcc182d2646a33cee2
+test,minimax,MiniMax-M4,jug_10,B,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,422,280,0,237,212,659,0.005534,CNY,plan_api_equivalent,low,6144,4561f86b504fd8c9216e8d33aac852215a40c93d904b486dc19ff0e2b1360315
+test,minimax,MiniMax-M4,jug_10,C,"[""fill A"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B""]",stop,True,correct,426,0,0,191,155,617,0.00595,CNY,plan_api_equivalent,low,6144,903cf5b07fe99d6857f41fe675142440ccb8fdf69f491bce291d1b22cd4454e0
+test,minimax,MiniMax-M4,jug_11,A,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,363,128,0,657,591,1020,0.0143534,CNY,plan_api_equivalent,low,6144,a66bab25360e14bdad3968d542bfbbc83516c8269e8eeee278fd7c52a0cbe19b
+test,minimax,MiniMax-M4,jug_11,B,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B""]",stop,True,correct,422,0,0,723,655,1145,0.01657,CNY,plan_api_equivalent,low,6144,51e2ce84e51c4ec34dc12995a7c9841e1b5124f746ed252370506aec9ff1159b
+test,minimax,MiniMax-M4,jug_11,C,"[""fill B"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""fill B"",""pour B->A""]",stop,True,correct,426,288,0,1295,1222,1721,0.0266764,CNY,plan_api_equivalent,low,6144,6b3626e28de5d3c0582dfc194a42d5bf8823802bd4a80cf5e7f11fc9739b3e46
+test,minimax,MiniMax-M4,jug_12,A,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A""]",stop,False,wrong_state,350,184,0,857,768,1207,0.0180252,CNY,plan_api_equivalent,low,6144,9942289b9278669aa46d5d6e7be3d6b88a613a577e92f2d53cff476942eb50b1
+test,minimax,MiniMax-M4,jug_12,B,"[""fill A"",""pour A->C"",""empty C"",""pour A->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,422,280,0,1860,1803,2282,0.037994,CNY,plan_api_equivalent,low,6144,fc22a6bf06ea25fd089bda23e322943ec7644babe2d1cadc336c2f0942295398
+test,minimax,MiniMax-M4,jug_12,C,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,426,284,0,1117,1068,1543,0.0231352,CNY,plan_api_equivalent,low,6144,28f456a85ecca8ad25c6809cea237dff5b992d63bacfc8456b4b29e386c90c10
+test,minimax,MiniMax-M4,jug_13,A,"[""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,350,192,0,272,247,622,0.0062876,CNY,plan_api_equivalent,low,6144,6812f41e0d13b632c937d501c284e8bdfbe1dc3713032c1d56fbf10a8efc8c05
+test,minimax,MiniMax-M4,jug_13,B,"[""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,422,280,0,432,407,854,0.009434,CNY,plan_api_equivalent,low,6144,5379fafcdc4805f83645ac7899749b89f7418f6e78f85ca91d930a8740e7083d
+test,minimax,MiniMax-M4,jug_13,C,"[""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill A"",""pour A->B"",""empty B"",""pour A->B"",""fill C"",""pour C->B""]",stop,True,correct,426,272,0,543,502,969,0.0117116,CNY,plan_api_equivalent,low,6144,307472d3e8172a79e84939cc8b5fbe931a66a7e5892a9878360ca8d629c151f4
+test,minimax,MiniMax-M4,jug_14,A,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,350,128,0,307,266,657,0.0072884,CNY,plan_api_equivalent,low,6144,65ea8076d4e19d9921efaa20e3d75f94fa453bf87a53380d704bf040421a1b6a
+test,minimax,MiniMax-M4,jug_14,B,"[""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C"",""empty C"",""pour B->C"",""fill B"",""pour B->C""]",stop,True,correct,422,268,0,363,322,785,0.0081104,CNY,plan_api_equivalent,low,6144,0bf9fd9e8fc8a47f31ff607ebb4fb0e4155aa57cab708d031cf511ea973bfc24
+test,minimax,MiniMax-M4,jug_14,C,"[""fill C"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B"",""empty B"",""pour C->B"",""fill C"",""pour C->B""]",stop,True,correct,426,0,0,325,273,751,0.00863,CNY,plan_api_equivalent,low,6144,6b53b4573e3220dc96c5188905602be888561179b4a70ecf00ab936673926d4f
+test,minimax,MiniMax-M4,jug_15,A,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A""]",stop,True,correct,350,128,0,763,711,1113,0.0164084,CNY,plan_api_equivalent,low,6144,179746aae54806a83bcede33f8107712586458d475681fd41209287c5c661782
+test,minimax,MiniMax-M4,jug_15,B,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A""]",stop,True,correct,422,0,0,1222,1170,1644,0.02655,CNY,plan_api_equivalent,low,6144,a02b51e03228fba8e5f62130363d54104a5ab91b72e5be16bdcb4df1f0817346
+test,minimax,MiniMax-M4,jug_15,C,"[""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A"",""fill B"",""pour B->A"",""empty A"",""pour B->A"",""empty A"",""pour B->A""]",stop,True,correct,426,0,0,467,417,893,0.01147,CNY,plan_api_equivalent,low,6144,c90fbe23199f40aa2f18ecfccbaa13634f487ad73db81367263f117555b0a651
+test,minimax,MiniMax-M4,land_-306709117252800840,A,no,stop,True,correct,1443,0,0,169,165,1612,0.010595,CNY,plan_api_equivalent,low,6144,6eb83a173fc394f10f9566ccb8f50bf11acb6d3e463ec0e445483f0bd06d3c0b
+test,minimax,MiniMax-M4,land_-306709117252800840,B,no,stop,True,correct,1515,0,0,114,112,1629,0.009855,CNY,plan_api_equivalent,low,6144,0549ca306a38838a56ba6ebcca11bcd5e6e9b462c852feca7c139dd583baf0b2
+test,minimax,MiniMax-M4,land_-306709117252800840,C,no,stop,True,correct,1519,324,0,343,342,1862,0.0129322,CNY,plan_api_equivalent,low,6144,3afacca7146b7dfb3cc6997bba9a90c1505e07038fc93ecfdc727c469c743ed9
+test,minimax,MiniMax-M4,land_-6177815315037371298,A,no,stop,True,correct,907,0,0,64,60,971,0.005815,CNY,plan_api_equivalent,low,6144,7a5c7f2ee57da3ec11f6605a91e7e7239a30fe33aa511babf498012518b23dbe
+test,minimax,MiniMax-M4,land_-6177815315037371298,B,no,stop,True,correct,979,0,0,68,64,1047,0.006255,CNY,plan_api_equivalent,low,6144,cd6e384bdefcfbb13e92f65f71c5967d8729dd5eec88d71ce2b134fcdecd5752
+test,minimax,MiniMax-M4,land_-6177815315037371298,C,no,stop,True,correct,983,276,0,232,231,1215,0.0082578,CNY,plan_api_equivalent,low,6144,8155f5129aac0afff1bf3535253e92ed42782a4c76168c47941275c1c5190728
+test,minimax,MiniMax-M4,land_-7132194892185575922,A,yes,stop,True,correct,656,128,0,289,287,945,0.0084584,CNY,plan_api_equivalent,low,6144,164080b67cd8ed65e6e4fd6ff246eacb87bde30309b6c93ca2145538559612e2
+test,minimax,MiniMax-M4,land_-7132194892185575922,B,yes,stop,True,correct,715,396,0,519,518,1234,0.0120938,CNY,plan_api_equivalent,low,6144,7406a953b562b9b15792780968f0e2d9a7b4bec1af0d1ad89a60c27c0783642c
+test,minimax,MiniMax-M4,land_-7132194892185575922,C,yes,stop,True,correct,719,0,0,522,520,1241,0.014035,CNY,plan_api_equivalent,low,6144,c4a11196bd2fcdba48b45b28007be37cb513020f111d169f0cf22f3674c65577
+test,minimax,MiniMax-M4,land_-8173230092299897472,A,no,stop,True,correct,602,128,0,263,261,865,0.0076684,CNY,plan_api_equivalent,low,6144,ba60b553a680b88de6a0bc74440149914fdecea4b885d994932d5dd02e6edc26
+test,minimax,MiniMax-M4,land_-8173230092299897472,B,no,stop,True,correct,661,272,0,407,406,1068,0.0101666,CNY,plan_api_equivalent,low,6144,1837afbcdb8e3015bd322ac1764fe862bab9379714c25ce635e5fda0e043c1d8
+test,minimax,MiniMax-M4,land_-8173230092299897472,C,no,stop,True,correct,678,256,0,414,412,1092,0.0104668,CNY,plan_api_equivalent,low,6144,9985316655225ae53a074ddcafbda46282db3a30b111a1197dfc092d92c7635e
+test,minimax,MiniMax-M4,land_4991027463510983589,A,yes,stop,True,correct,585,0,0,64,60,649,0.004205,CNY,plan_api_equivalent,low,6144,62d189790f15b3b64a1dc9238215038ac7238dcb3df7b3b484e51b987a4820a8
+test,minimax,MiniMax-M4,land_4991027463510983589,B,yes,stop,True,correct,657,308,0,63,62,720,0.0030974,CNY,plan_api_equivalent,low,6144,7d29c991bcfe8a11a399c26a23a397e20291a376370811f36e314265b57abbab
+test,minimax,MiniMax-M4,land_4991027463510983589,C,yes,stop,True,correct,661,0,0,43,39,704,0.004165,CNY,plan_api_equivalent,low,6144,e4e8387ccb8b48ebb29d094bcbc153a85e131b3c4b36be1c9deb0cc6bc5c8204
+test,minimax,MiniMax-M4,land_5174141819573240570,A,yes,stop,True,correct,557,192,0,82,81,639,0.0035226,CNY,plan_api_equivalent,low,6144,f0b80f76e91302c99cedb83af62ca0d68bd6f45deac43c80a406606288408fd1
+test,minimax,MiniMax-M4,land_5174141819573240570,B,yes,stop,True,correct,629,304,0,35,34,664,0.0024162,CNY,plan_api_equivalent,low,6144,f1b49784fb0f832872d35813857b59d17a4efe0e25f34f9e50e7b71847d1ba59
+test,minimax,MiniMax-M4,land_5174141819573240570,C,yes,stop,True,correct,633,0,0,34,30,667,0.003845,CNY,plan_api_equivalent,low,6144,cf176aa8c1342de2457e7abda10536c8146784bd5e4ab68f9fbd70184250f6a6
+test,minimax,MiniMax-M4,land_6552383347815092369,A,yes,stop,True,correct,1206,192,0,202,201,1408,0.0091676,CNY,plan_api_equivalent,low,6144,6a48441634f3d706ece83cd7269bd4221d5e91581ce281ef085e19b9ba789223
+test,minimax,MiniMax-M4,land_6552383347815092369,B,yes,stop,True,correct,1278,128,0,185,181,1463,0.0094884,CNY,plan_api_equivalent,low,6144,fa03042c2df1b2f18701c2d0e4d39ca5f9a017fe9169ee1e10103fb8a01ffa64
+test,minimax,MiniMax-M4,land_6552383347815092369,C,yes,stop,True,correct,1282,0,0,135,133,1417,0.00911,CNY,plan_api_equivalent,low,6144,7386c27fa1d6a845f400e26076bb150e5d208fcd0739c1dcf399bb4083eb1199
+test,minimax,MiniMax-M4,land_6667684931946719687,A,yes,stop,True,correct,585,128,0,151,150,736,0.0053434,CNY,plan_api_equivalent,low,6144,2fe608f0c034090a1e5be6bb4afd14261d8653de40f4ef8cf90932f3007ac74c
+test,minimax,MiniMax-M4,land_6667684931946719687,B,yes,stop,True,correct,657,0,0,173,169,830,0.006745,CNY,plan_api_equivalent,low,6144,b48036281281dda46c6ec03b26712fc9029539a3ce79ff19f6c03f08257fe7ca
+test,minimax,MiniMax-M4,land_6667684931946719687,C,yes,stop,True,correct,661,0,0,201,197,862,0.007325,CNY,plan_api_equivalent,low,6144,31455a8a1641a916dc822817d7043b4107fb91f1eb125a710680ac09c50599f9
+test,minimax,MiniMax-M4,land_7526694284247197983,A,no,stop,True,correct,573,128,0,189,187,762,0.0060434,CNY,plan_api_equivalent,low,6144,f87ed8713bc9e6e9e7a7a6994b3a0914229031f12cc6192f5d9204139ee65266
+test,minimax,MiniMax-M4,land_7526694284247197983,B,no,stop,True,correct,632,256,0,205,201,837,0.0060568,CNY,plan_api_equivalent,low,6144,582ca5a0d85c25409c088ca83a6ec34d9a6ea81f0877064f4938d50c8496cc38
+test,minimax,MiniMax-M4,land_7526694284247197983,C,no,stop,True,correct,636,308,0,171,170,807,0.0051524,CNY,plan_api_equivalent,low,6144,569658ba297abb49907a6c1a050044b38834467f004764b09c1e4e5f8d26e6ae
+test,minimax,MiniMax-M4,land_8271286163224714230,A,no,stop,True,correct,1032,312,0,213,212,1245,0.0079536,CNY,plan_api_equivalent,low,6144,1ec5e1f8db3b28f70d2d1d522b900e5ce0e3fd88d9cb85ea8667e99ef481dcfb
+test,minimax,MiniMax-M4,land_8271286163224714230,B,no,stop,True,correct,1104,0,0,732,728,1836,0.02016,CNY,plan_api_equivalent,low,6144,06fadb216f58db871a5f8a5d0b42d4a7f012c586e189af84e9e7e7f5309fba76
+test,minimax,MiniMax-M4,land_8271286163224714230,C,no,stop,True,correct,1108,0,0,1953,1949,3061,0.0446,CNY,plan_api_equivalent,low,6144,e9f86b6d752ad5398037969b1dc9a2c1743ea6deaf8bd3ecccfb330003a5412a
+test,minimax,MiniMax-M4,reach_-1048307014425651264,A,yes,stop,True,correct,580,0,0,549,545,1129,0.01388,CNY,plan_api_equivalent,low,6144,296b1d5aa479e1c4dffd1624db8db584500089ed3de8f5231c2321fd970c58db
+test,minimax,MiniMax-M4,reach_-1048307014425651264,B,yes,stop,True,correct,652,268,0,295,294,947,0.0079004,CNY,plan_api_equivalent,low,6144,c01ea4a418c335ab343db9b4cacc519d5c35e87db4621a89bccac9684842ca09
+test,minimax,MiniMax-M4,reach_-1048307014425651264,C,yes,stop,True,correct,656,384,0,192,191,848,0.0053152,CNY,plan_api_equivalent,low,6144,29b5945d43cf4da338ce6b05bf7a9df83c4dd58fe602ed27b54da73bee9ed987
+test,minimax,MiniMax-M4,reach_-3007841307099444791,A,no,stop,True,correct,687,192,0,151,150,838,0.0055526,CNY,plan_api_equivalent,low,6144,e7ff19933ab104a52e136229f52f58ed470f647ca91b9f98909a27330ed6491a
+test,minimax,MiniMax-M4,reach_-3007841307099444791,B,no,stop,True,correct,759,324,0,189,188,948,0.0060522,CNY,plan_api_equivalent,low,6144,aa2b6bd8f609cfd81e8730ffc0c8ae10adf532a26337cc38aa3dba39ac046a9d
+test,minimax,MiniMax-M4,reach_-3007841307099444791,C,no,stop,True,correct,763,328,0,138,137,901,0.0050334,CNY,plan_api_equivalent,low,6144,a51939db64a4d192f24d36e00361b5d5328cf39fc681db5edaebf48bcb5b50e5
+test,minimax,MiniMax-M4,reach_-3240788156726209860,A,yes,stop,True,correct,349,192,0,73,72,422,0.0023026,CNY,plan_api_equivalent,low,6144,a7c098fe77e635cc7498f7c645c2242e6855333377f5570ffc9a8bca3b041307
+test,minimax,MiniMax-M4,reach_-3240788156726209860,B,yes,stop,True,correct,434,256,0,84,82,518,0.0026468,CNY,plan_api_equivalent,low,6144,280239f50a38c732c5f27e83b03763a1ff0b723992c7badffadd206ad40434e7
+test,minimax,MiniMax-M4,reach_-3240788156726209860,C,yes,stop,True,correct,425,276,0,130,129,555,0.0034278,CNY,plan_api_equivalent,low,6144,dfcd78623dffbd032a1cd8bd91ab68919ab4952903156cc8d77a86007eb31b50
+test,minimax,MiniMax-M4,reach_227479060233047288,A,no,stop,True,correct,655,308,0,107,106,762,0.0039674,CNY,plan_api_equivalent,low,6144,352f8fd16cd6774a8cd9175c7d16fc017310566cf2d51e01afc3d3712e2606ab
+test,minimax,MiniMax-M4,reach_227479060233047288,B,no,stop,True,correct,727,380,0,80,79,807,0.003449,CNY,plan_api_equivalent,low,6144,12a6cb3d7e057a3e24f501d6c4acc5e4d0ecedb3ed8f8fa66ae83bef9fcfe3ad
+test,minimax,MiniMax-M4,reach_227479060233047288,C,no,stop,True,correct,731,384,0,85,84,816,0.0035502,CNY,plan_api_equivalent,low,6144,b5ddb0e607364eb0d09d1eb4f45b2ecf70f595bc9ca6547b9cfee961faaef43e
+test,minimax,MiniMax-M4,reach_4376933373471435824,A,yes,stop,True,correct,971,128,0,62,61,1033,0.0054934,CNY,plan_api_equivalent,low,6144,98dc73fdba68a135506ad45cf329cb615d70122b0e20563f6693bbf2efa659c9
+test,minimax,MiniMax-M4,reach_4376933373471435824,B,yes,stop,True,correct,1043,268,0,156,155,1199,0.0070754,CNY,plan_api_equivalent,low,6144,dda519f69314285903b9a48f4946c1e434b6681d2ce7895a4d0f74cabb8dc27a
+test,minimax,MiniMax-M4,reach_4376933373471435824,C,yes,stop,True,correct,1060,256,0,75,73,1135,0.0055968,CNY,plan_api_equivalent,low,6144,9b60a043805cef85c01431f129bdd921723ed3303e43102a1c4ee0b208d97b4c
+test,minimax,MiniMax-M4,reach_4724179342319617331,A,no,stop,True,correct,378,192,0,43,42,421,0.0018476,CNY,plan_api_equivalent,low,6144,1c3e4a4e8483970b839e6e8e62463abddaa89bef2b268df8e9bc5b9e6cb53aab
+test,minimax,MiniMax-M4,reach_4724179342319617331,B,no,stop,True,correct,450,272,0,104,103,554,0.0030516,CNY,plan_api_equivalent,low,6144,c09d5df75c88429fe8d8d0d3b70fd05241ba6e1088947dd6be09f4c46e52b212
+test,minimax,MiniMax-M4,reach_4724179342319617331,C,no,stop,True,correct,454,312,0,33,32,487,0.0014636,CNY,plan_api_equivalent,low,6144,da1d65bd8aad6ecc1bfdd20267c4ec1ba45d76d749dda8ee40c309bbf734db46
+test,minimax,MiniMax-M4,reach_488906920822912350,A,yes,stop,True,correct,549,0,0,168,164,717,0.006105,CNY,plan_api_equivalent,low,6144,370f64105db6198c6ab37e7850f8cbb91117a486aa38aa0b3a79c2eca585e30e
+test,minimax,MiniMax-M4,reach_488906920822912350,B,yes,stop,True,correct,634,256,0,224,222,858,0.0064468,CNY,plan_api_equivalent,low,6144,619357d78c30be96b31a282fce4b0727c8eb88dafd30d246dbb594f5219b0850
+test,minimax,MiniMax-M4,reach_488906920822912350,C,yes,stop,True,correct,625,272,0,171,170,796,0.0052666,CNY,plan_api_equivalent,low,6144,aa4d6e00f60f9a05b9143e91bf9888e0cbcc3240c4d33b44e4eb8a08702e4902
+test,minimax,MiniMax-M4,reach_6820260920843194592,A,yes,stop,True,correct,836,192,0,769,768,1605,0.0186576,CNY,plan_api_equivalent,low,6144,b79bed952ba30f1ed94216766dd09154bcc448f723de2e75f37f65995946acda
+test,minimax,MiniMax-M4,reach_6820260920843194592,B,yes,stop,True,correct,921,256,0,887,885,1808,0.0211418,CNY,plan_api_equivalent,low,6144,db11d68ffeebdc97f6115c69151fb61859fe0dc23d5a09e67e9e612d13713591
+test,minimax,MiniMax-M4,reach_6820260920843194592,C,yes,stop,True,correct,912,272,0,471,470,1383,0.0127016,CNY,plan_api_equivalent,low,6144,901148eb350520c99924321a41dc27466857cbd2801dd859b7f6b92c7845d36e
+test,minimax,MiniMax-M4,reach_8455360622799739225,A,yes,stop,False,wrong,1004,0,0,171,167,1175,0.00844,CNY,plan_api_equivalent,low,6144,23092dbbdcb20ac4f481ac2fb64852d2150ea9b771ee602460cc4377ba9d4747
+test,minimax,MiniMax-M4,reach_8455360622799739225,B,yes,stop,False,wrong,1076,272,0,105,104,1181,0.0062016,CNY,plan_api_equivalent,low,6144,fc998d619ea7b0025ea94cfdc9a78d95079580f0e2e62deb0248115c935ce0bb
+test,minimax,MiniMax-M4,reach_8455360622799739225,C,yes,stop,False,wrong,1080,324,0,242,241,1322,0.0087172,CNY,plan_api_equivalent,low,6144,e43e22f4a5501efc3dbffb6ea08d1f34b01fbefaceef67e6a587555499d4e607
+test,minimax,MiniMax-M4,reach_8667516452484671595,A,no,stop,True,correct,436,128,0,50,48,486,0.0025784,CNY,plan_api_equivalent,low,6144,2f9a02abefa76070e7e42757dd71135d2529130d95c2ed1b91f998b1b2a1831c
+test,minimax,MiniMax-M4,reach_8667516452484671595,B,no,stop,True,correct,495,388,0,37,36,532,0.0013914,CNY,plan_api_equivalent,low,6144,5b7289b415fddd0901075b75ff51efa924e6a161f0f00216f95a3bccee443f52
+test,minimax,MiniMax-M4,reach_8667516452484671595,C,no,stop,True,correct,499,276,0,63,62,562,0.0024578,CNY,plan_api_equivalent,low,6144,037f60d0d72760faf6f01d77b87700c0e8864b722f4e048725d175daff70344b
+test,minimax,MiniMax-M4,un_0_original,A,yes,stop,True,correct,327,0,0,40,36,367,0.002435,CNY,plan_api_equivalent,low,6144,e51dcbf3d255d2f7d8d3713972f3e8ff82b258c0747fe79cc9618b3c8204b752
+test,minimax,MiniMax-M4,un_0_original,B,yes,stop,True,correct,399,340,0,131,130,530,0.003017,CNY,plan_api_equivalent,low,6144,446d94c29f5f9b641c1191260d32b6d45a34743905cbd06d4e0b2c0e150ee75e
+test,minimax,MiniMax-M4,un_0_original,C,yes,stop,True,correct,403,0,0,14,12,417,0.002295,CNY,plan_api_equivalent,low,6144,81c13ffbce9eb86499174867f34194f706c3635157cb3163111ba0f98aa2efe6
+test,minimax,MiniMax-M4,un_0_shifted_unpuzzle,A,no,stop,True,correct,333,196,0,198,197,531,0.0047038,CNY,plan_api_equivalent,low,6144,efdbbbca740553b615d1bafff1bf40ca2ae19005e03d35eac2980e50be5ebe20
+test,minimax,MiniMax-M4,un_0_shifted_unpuzzle,B,no,stop,True,correct,405,0,0,257,253,662,0.007165,CNY,plan_api_equivalent,low,6144,7e1b530558df9cb6b05dd08226e4184adb627327c62a8b90ae8eaa9fad56274a
+test,minimax,MiniMax-M4,un_0_shifted_unpuzzle,C,no,stop,True,correct,422,256,0,431,429,853,0.0095268,CNY,plan_api_equivalent,low,6144,fed2812a0e3d9a8ac4d9f1cf10393d3272df68daa386a2ec09b5b2eb72ba07c6
+test,minimax,MiniMax-M4,un_0_unpuzzle,A,no,stop,True,correct,334,0,0,104,100,438,0.00375,CNY,plan_api_equivalent,low,6144,f30caca5bc480754b0b959232a1ece415fa8ae28716c1fc35286dc0f7775569d
+test,minimax,MiniMax-M4,un_0_unpuzzle,B,no,stop,True,correct,406,268,0,250,249,656,0.0057704,CNY,plan_api_equivalent,low,6144,bafb26f9e73b80fd2212c19d62370c97b2eed747925a6fdee0e8a80e2d4ae9ee
+test,minimax,MiniMax-M4,un_0_unpuzzle,C,no,stop,True,correct,410,272,0,600,599,1010,0.0127716,CNY,plan_api_equivalent,low,6144,9f6f712d47f9f88d86711ec40fd289ef1d9784ec3e169247112d231d0d2bbe39
+test,minimax,MiniMax-M4,un_14_original,A,no,stop,True,correct,263,128,0,3,0,266,0.0007734,CNY,plan_api_equivalent,low,6144,8c561a372d10d361b364c88beeed4105586dd4c101dd637af89b24e69728b8e9
+test,minimax,MiniMax-M4,un_14_original,B,no,stop,True,correct,335,280,0,22,21,357,0.000799,CNY,plan_api_equivalent,low,6144,45fb66aba836748e86a01e0300527ff3de13fe96fb2cad0f818434b4c5322e16
+test,minimax,MiniMax-M4,un_14_original,C,no,stop,True,correct,339,284,0,35,34,374,0.0010602,CNY,plan_api_equivalent,low,6144,0c7f2efb37754beab2c89fcb5ebf2422b640148fab94735cbc33eb683f935322
+test,minimax,MiniMax-M4,un_14_shifted_unpuzzle,A,yes,stop,True,correct,276,128,0,275,271,551,0.0062784,CNY,plan_api_equivalent,low,6144,052bd3444df61fbf622bc769b72845ae84bdeef998cad1ad76f452a3d4d344de
+test,minimax,MiniMax-M4,un_14_shifted_unpuzzle,B,yes,stop,True,correct,348,256,0,351,347,699,0.0075568,CNY,plan_api_equivalent,low,6144,677e802b0388a1777bca40e16763dec934bde0c58cc819861bd969659b33e6cb
+test,minimax,MiniMax-M4,un_14_shifted_unpuzzle,C,yes,stop,True,correct,352,272,0,364,363,716,0.0077616,CNY,plan_api_equivalent,low,6144,24ad1d4d3146eae3e659e76bca1cbfa704cc727b210f8137dbf57c9688b05bf9
+test,minimax,MiniMax-M4,un_14_unpuzzle,A,yes,stop,True,correct,264,0,0,245,241,509,0.00622,CNY,plan_api_equivalent,low,6144,39949fb3eb653f834d926c2b29ca59ac4f44ca676053a8606af1ab082b75eea2
+test,minimax,MiniMax-M4,un_14_unpuzzle,B,yes,stop,True,correct,336,268,0,643,642,979,0.0132804,CNY,plan_api_equivalent,low,6144,c4ab6f21a5d45c33e8ab88e6c0df95704e897c2f7af8597ad00826547a5c914e
+test,minimax,MiniMax-M4,un_14_unpuzzle,C,yes,stop,True,correct,340,272,0,416,415,756,0.0087416,CNY,plan_api_equivalent,low,6144,a8e154fe34a00c039f251e68b032df292efdbc48aa89764223ac6580b9970a55
+test,minimax,MiniMax-M4,un_18_original,A,17,stop,True,correct,296,128,0,58,57,354,0.0020384,CNY,plan_api_equivalent,low,6144,600ca738ded1179f404d882c7464459d6457b65cfe6d96fb095117c9ce993a7f
+test,minimax,MiniMax-M4,un_18_original,B,17,stop,True,correct,368,288,0,86,85,454,0.0022064,CNY,plan_api_equivalent,low,6144,28fba6aa4fc4632933254934f86b70755555bea16b9fa474c6bbe9de878c0b93
+test,minimax,MiniMax-M4,un_18_original,C,17,stop,True,correct,372,292,0,62,61,434,0.0017276,CNY,plan_api_equivalent,low,6144,8c2e086a4f4eda396a174dface1e67a3c074f76993b33e22ec1ba8ee96057ec5
+test,minimax,MiniMax-M4,un_18_shifted_unpuzzle,A,10,stop,True,correct,333,0,0,236,232,569,0.006385,CNY,plan_api_equivalent,low,6144,6c0fb5679467e780aa95887f53a56db96bcdd4dd2fb5ff3951c1cbb64c76ecb8
+test,minimax,MiniMax-M4,un_18_shifted_unpuzzle,B,10,stop,True,correct,405,268,0,355,354,760,0.0078654,CNY,plan_api_equivalent,low,6144,dcfaba75509b01ca3a634608ab7426671832637c0bc197df9372e662c88612fb
+test,minimax,MiniMax-M4,un_18_shifted_unpuzzle,C,10,stop,True,correct,409,0,0,292,288,701,0.007885,CNY,plan_api_equivalent,low,6144,2b07e4928901f254caa183faba8a8e80b70fca57a6d20063bfa4461bd3bc24e9
+test,minimax,MiniMax-M4,un_18_unpuzzle,A,10,stop,True,correct,297,0,0,125,121,422,0.003985,CNY,plan_api_equivalent,low,6144,e53893ab8d77d75a66c264767661e4f6fb84df32341ce3f63c76489e5e705605
+test,minimax,MiniMax-M4,un_18_unpuzzle,B,17,stop,False,wrong,369,268,0,72,71,441,0.0020254,CNY,plan_api_equivalent,low,6144,7c4e1a97b90a46eee7ab3589d8c96862fed911bb55439538326e9fb8c9a9e1e2
+test,minimax,MiniMax-M4,un_18_unpuzzle,C,10,stop,True,correct,373,272,0,87,86,460,0.0023266,CNY,plan_api_equivalent,low,6144,a241188257cd6642b74a36150211441c7a07d45c20a959bbe601dc43dc7569e1
+test,minimax,MiniMax-M4,un_24_original,A,,length,False,truncated,368,128,0,6144,6144,6512,0.1241184,CNY,plan_api_equivalent,low,6144,578a873324eadb786b644df02dd579a878c4ee90dbddc6778341f865d4e375e6
+test,minimax,MiniMax-M4,un_24_original,B,,length,False,truncated,440,0,0,6144,6144,6584,0.12508,CNY,plan_api_equivalent,low,6144,7a79266ce8ff145f3e7f28ed738d200e2f797afefe21722dd86515faf3e4ec66
+test,minimax,MiniMax-M4,un_24_original,C,,length,False,truncated,444,272,0,6144,6144,6588,0.1238216,CNY,plan_api_equivalent,low,6144,f63142994ebad4d43505f0718a8b801a31f4e33b199588b77ef8aefb3da90d62
+test,minimax,MiniMax-M4,un_24_shifted_unpuzzle,A,1,stop,True,correct,351,128,0,1335,1331,1686,0.0278534,CNY,plan_api_equivalent,low,6144,7da1b8aec42efd0ba226c6374dcf966dd36ba47eb4d97ee4589cb06c3c56d095
+test,minimax,MiniMax-M4,un_24_shifted_unpuzzle,B,1,stop,True,correct,423,128,0,592,588,1015,0.0133534,CNY,plan_api_equivalent,low,6144,c77cba1b5de23b20985218d0a958374678857dec6d9de336db8eb6752bcdccca
+test,minimax,MiniMax-M4,un_24_shifted_unpuzzle,C,1,stop,True,correct,427,272,0,790,789,1217,0.0166566,CNY,plan_api_equivalent,low,6144,5214a564ed95b1adbf2f5c5a1d84a1a39c64d1630bd7f09f6aae79515a09e6ad
+test,minimax,MiniMax-M4,un_24_unpuzzle,A,1,stop,True,correct,366,192,0,2009,2008,2375,0.0411076,CNY,plan_api_equivalent,low,6144,ded5110bd8510dc11f85ff01f8d7ac3194cfbdc75dde4a29bec251df969be374
+test,minimax,MiniMax-M4,un_24_unpuzzle,B,1,stop,True,correct,438,0,0,875,871,1313,0.01969,CNY,plan_api_equivalent,low,6144,29a58279f577e149a6c1bcfcc4e4bd7a30954bcd1abd2b78cc7a71577d6cb255
+test,minimax,MiniMax-M4,un_24_unpuzzle,C,1,stop,True,correct,442,0,0,1850,1846,2292,0.03921,CNY,plan_api_equivalent,low,6144,7874d75637efcc2bfc03645f8e97eae52daf61dce962358a3c6a0937b09ceac5
+test,minimax,MiniMax-M4,un_46_original,A,no,stop,True,correct,274,128,0,150,146,424,0.0037684,CNY,plan_api_equivalent,low,6144,5075e570dbd9bde7129000501cc047191201a6011ecb34dbd6bec003f0855e98
+test,minimax,MiniMax-M4,un_46_original,B,no,stop,True,correct,346,0,0,168,164,514,0.00509,CNY,plan_api_equivalent,low,6144,b17f952dddc2d9bbbfc1e61af7c8a26295d6f8d86f9753b6c533599dd8ac8074
+test,minimax,MiniMax-M4,un_46_original,C,no,stop,True,correct,350,0,0,130,126,480,0.00435,CNY,plan_api_equivalent,low,6144,2bfc36bd976fd27923331082642892198108e8ff3a4514cabd98d2a390fa0e23
+test,minimax,MiniMax-M4,un_46_shifted_unpuzzle,A,yes,stop,True,correct,280,128,0,1699,1698,1979,0.0347784,CNY,plan_api_equivalent,low,6144,fa73f3eade7b55f59edff29de73d621d6f81c747e606bd0c6c064eb1e5053831
+test,minimax,MiniMax-M4,un_46_shifted_unpuzzle,B,yes,stop,True,correct,365,256,0,835,833,1200,0.0173218,CNY,plan_api_equivalent,low,6144,c8d1196843d54520e8e07faedfcfe32fd15e91d7d6a9fe686f70029d04ab72e5
+test,minimax,MiniMax-M4,un_46_shifted_unpuzzle,C,yes,stop,True,correct,356,272,0,460,459,816,0.0097016,CNY,plan_api_equivalent,low,6144,f633a74a12e9332695eb59cf3bd85f346f1cb75f25263b70caff7a877f692ab7
+test,minimax,MiniMax-M4,un_46_unpuzzle,A,no,stop,False,wrong,274,172,0,146,145,420,0.0034816,CNY,plan_api_equivalent,low,6144,4570adffcc7733f0eb09b7113668cfda963512814ae354f705e0bc39e8bfc277
+test,minimax,MiniMax-M4,un_46_unpuzzle,B,yes,stop,True,correct,346,268,0,571,570,917,0.0118904,CNY,plan_api_equivalent,low,6144,252287c27b65bcad5b70644e0b9d0943ff4e69d416e8aa6f6e61db91ea8d3a7d
+test,minimax,MiniMax-M4,un_46_unpuzzle,C,yes,stop,True,correct,350,272,0,510,509,860,0.0106716,CNY,plan_api_equivalent,low,6144,41fa842838d48192cfa0a8b28d2e1d31165cc29da63f34152169d868dca6fcb1

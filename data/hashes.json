@@ -1,0 +1,10 @@
+{
+  "data/round1/design.json": "cced718884bcc4095929970ad50112ecd16ba35cbdcd40e946a77c2fc7cda6da",
+  "data/round1/responses.csv": "c90a9abefe71659edc8d36b0d24598f5c2b5b3295af9b2a6d7a619da70a2dff8",
+  "data/round1/sources.json": "0e636e6cd8d2e5900d2e5efb5d17c3ba67674f11c298ecf80d983cd0b3dffab5",
+  "data/round2/dev1.json": "63deefab690cb2a0383dee80e0279e15177adf74c694471997ea23ae822be466",
+  "data/round2/dev2.json": "34decda623f6d55522fbdfe9310a39726cc47094272ee87e939f79f974760ba9",
+  "data/round2/dev3.json": "30ebf7db790e7ff38edeee3e00eee9fbfe091af395e5c150e29876c161ee9107",
+  "data/round2/responses.csv": "5cf25806c24955edebaeca547ac7b2732a892f9d8ff11c4b36db1d507b7afd51",
+  "data/round2/test.json": "f32d5a967d111fd61febd8bbd59dae3f8c654b835094d4c5c1784e3173676d05"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "reach_test.parquet",
+    "source": "https://huggingface.co/datasets/ibm-research/acp_bench/resolve/05e5883d9afbcfa3bdc8f270cb345ef0b9526d4a/acp_reach_bool/test.parquet",
+    "sha256": "5f3a42a45bad365561ea9f17402943987edda7f89d81409ca151f16b277835a2"
+  },
+  {
+    "file": "reach_validation.parquet",
+    "source": "https://huggingface.co/datasets/ibm-research/acp_bench/resolve/05e5883d9afbcfa3bdc8f270cb345ef0b9526d4a/acp_reach_bool/validation.parquet",
+    "sha256": "18506cdaade4078e8181208bfd883e3ed610bbdcf6396db684e438d5aca62daa"
+  },
+  {
+    "file": "areach_test.parquet",
+    "source": "https://huggingface.co/datasets/ibm-research/acp_bench/resolve/05e5883d9afbcfa3bdc8f270cb345ef0b9526d4a/acp_areach_bool/test.parquet",
+    "sha256": "372dfdc5a3a317108048ed8c67d4df1e8710fd3fafd54dd634034ffe23d9f155"
+  },
+  {
+    "file": "areach_validation.parquet",
+    "source": "https://huggingface.co/datasets/ibm-research/acp_bench/resolve/05e5883d9afbcfa3bdc8f270cb345ef0b9526d4a/acp_areach_bool/validation.parquet",
+    "sha256": "20d196859d478a937435b2bb3f33124ec7d3aad8ec5109d9cd1093d9e5574700"
+  },
+  {
+    "file": "land_test.parquet",
+    "source": "https://huggingface.co/datasets/ibm-research/acp_bench/resolve/05e5883d9afbcfa3bdc8f270cb345ef0b9526d4a/acp_land_bool/test.parquet",
+    "sha256": "f8802afb1e638b12754a43db3c90ca0e3d537e0fd6bb199f98635fda0c104fa5"
+  },
+  {
+    "file": "land_validation.parquet",
+    "source": "https://huggingface.co/datasets/ibm-research/acp_bench/resolve/05e5883d9afbcfa3bdc8f270cb345ef0b9526d4a/acp_land_bool/validation.parquet",
+    "sha256": "53830784dcf86d76faf5a3aad985bf350426070edaa72b8ec2e9799043ac4d4f"
+  },
+  {
+    "file": "shifted_unpuzzles.json",
+    "source": "https://raw.githubusercontent.com/google-deepmind/unpuzzles_and_simple_reasoning/39bc520a2f4c243eb04ce1cc27f28c7c61d12e42/datasets/shifted_unpuzzles.json",
+    "sha256": "70642aa2502743fe5392cb66d7622ffb487e4020e467f00c6934ab76cd4bd415"
+  },
+  {
+    "file": "jugs.py.txt",
+    "source": "https://raw.githubusercontent.com/open-thought/reasoning-gym/290bfc4fdd295dca6720a87c4cf8f21a37ba6995/reasoning_gym/algorithmic/jugs.py",
+    "sha256": "9a14c33afbb2fcf0b182d80a2c300ef62f42a70b04768032550020c50dfe0d8d"
+  }
+]

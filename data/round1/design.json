@@ -1,0 +1,1814 @@
+{
+  "seed": 20261215,
+  "arms": {
+    "A": "",
+    "B": "Read the question carefully and identify what it asks. Review the given information and note any important details. Break the problem into manageable steps and work through them in a sensible order. If one approach seems unhelpful, try another. Check your calculations, revisit assumptions that might be wrong, and make sure your final answer addresses the question and satisfies all of its stated requirements.",
+    "C": "Consider a different representation of states and allowed transformations that preserves dependencies. Seek an invariant, monotone, or resource bound; verify how it behaves under each operation and when parts are combined. Compare achievable resources with the target’s requirements to prune search or guide construction. A missing obstruction does not prove feasibility. If no useful bound emerges, solve directly. Verify the result under the original rules."
+  },
+  "formats": {
+    "bool": "Return only the single word yes or no. No explanation or formatting.",
+    "int": "Return only the integer answer in decimal digits. No explanation, units or formatting.",
+    "jugs": "Return only a JSON array of moves using exactly these formats: \"fill A\", \"empty B\", \"pour A->B\". Use A, B or C for the jug labels. If it is impossible, return only IMPOSSIBLE."
+  },
+  "dev": [
+    {
+      "id": "land_619848753361065374",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "There are several cities, each containing several locations, some of which are airports. There are also trucks, which can drive within a single city, and airplanes, which can fly between airports. The goal is to get some packages from various locations to various new locations. There are 2 trucks and 1 airplane, as well as 4 packages. There are 6 locations across 2 cities. The locations are in cities as follows: l0-0, l0-2, and l0-1 are in c0; l1-1, l1-0, and l1-2 are in c1. Currently, p1 is at l1-1, t1, a0, p2, and p3 are at l1-0, t0 is at l0-1, p0 is in t1. The goal is to reach a state where the following facts hold: p3 is at l1-2, p2 is at l1-0, p0 is at l1-1, and p1 is at l1-1.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? p1 is at l0-2",
+      "gold": "no",
+      "source_id": "619848753361065374",
+      "split": "validation"
+    },
+    {
+      "id": "dev_jug",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 13, 3 and 13 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 5 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          13,
+          3,
+          13
+        ],
+        "target": 5,
+        "min_moves": 13
+      },
+      "seed": 20261125,
+      "difficulty": 10
+    },
+    {
+      "id": "un_4_original",
+      "group": "unpuzzles",
+      "task": "original",
+      "kind": "int",
+      "question": "You have 12 coins, and one is counterfeit, being either heavier or lighter than the others. You have a balance scale. What's the minimum number of weighings needed to identify the counterfeit coin?",
+      "gold": "3",
+      "family": "The Coin Weighing Puzzle",
+      "source_id": 4
+    }
+  ],
+  "items": [
+    {
+      "id": "areach_-4561319760216957932",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a depot domain, a combination of blocks and logistics. In this domain, trucks can transport crates, the crates can be stacked onto pallets using hoists. There are 2 trucks, 9 hoists, 2 distributors, 7 depots, 2 crates, 9 pallets, numbered consecutively. Currently, pallet8, pallet0, pallet2, pallet7, crate0, pallet6, pallet5, pallet4, and pallet3 are clear; hoist5, hoist6, hoist7, hoist1, hoist2, hoist8, hoist4, and hoist0 are available; hoist1 is at depot1, crate0 is at depot1, pallet6 is at depot6, hoist3 is at depot3, pallet2 is at depot2, pallet0 is at depot0, hoist4 is at depot4, truck1 is at depot5, pallet3 is at depot3, hoist8 is at distributor1, pallet7 is at distributor0, pallet8 is at distributor1, pallet1 is at depot1, truck0 is at depot2, hoist2 is at depot2, pallet4 is at depot4, hoist5 is at depot5, hoist0 is at depot0, pallet5 is at depot5, hoist7 is at distributor0, and hoist6 is at depot6; crate0 is on pallet1; hoist3 is lifting crate1.\n\nIs it possible to transition to a state where the action \"navigate the truck truck1 from location depot0 to location distributor1\" can be applied?",
+      "gold": "yes",
+      "source_id": "-4561319760216957932",
+      "split": "test"
+    },
+    {
+      "id": "jug_14",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 12, 7 and 5 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 6 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          12,
+          7,
+          5
+        ],
+        "target": 6,
+        "min_moves": 10
+      },
+      "seed": 20262522,
+      "difficulty": 10
+    },
+    {
+      "id": "jug_09",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 14, 7 and 15 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 4 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          14,
+          7,
+          15
+        ],
+        "target": 4,
+        "min_moves": 12
+      },
+      "seed": 20262018,
+      "difficulty": 12
+    },
+    {
+      "id": "areach_-7164236778301594118",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a ferry domain, where the task is to transport cars from their start to their goal locations, using a ferry. Each location is accessible by ferry from each other location. The cars can be debarked or boarded, and the ferry can carry only one car at a time. There are 5 locations and 3 cars, numbered consecutively. Currently, the ferry is at l1 location and it is empty. The cars are at locations as follows: c0 is at l4; c2 is at l0; c1 is at l3.\n\nIs it possible to transition to a state where the action \"debark the car c0 from the ferry to location c1\" can be applied?",
+      "gold": "no",
+      "source_id": "-7164236778301594118",
+      "split": "test"
+    },
+    {
+      "id": "areach_1960596875631641725",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a ferry domain, where the task is to transport cars from their start to their goal locations, using a ferry. Each location is accessible by ferry from each other location. The cars can be debarked or boarded, and the ferry can carry only one car at a time. There are 5 locations and 3 cars, numbered consecutively. Currently, the ferry is at l1, with the car c2 on board. The cars are at locations as follows: c1 is at l3; c0 is at l1.\n\nIs it possible to transition to a state where the action \"unload the car c2 from the ferry to location l4\" can be applied?",
+      "gold": "yes",
+      "source_id": "1960596875631641725",
+      "split": "test"
+    },
+    {
+      "id": "reach_6820260920843194592",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "A set of robots use different colors to paint patterns in floor tiles. The robots can move around the floor tiles in four directions (up, down, left and right). Robots paint with one color at a time, but can change their spray guns to any available color. However, robots can only paint the tile that is in front (up) and behind (down) them, and once a tile has been painted no robot can stand on it. Robots need to paint a grid with black and white, where the cell color is alternated always. There are 20 tiles and 2 robots. The tiles locations are: tile_5 is to the right of tile_4, tile_17 is to the right of tile_16, tile_7 is to the right of tile_6, tile_19 is to the right of tile_18, tile_12 is to the right of tile_11, tile_10 is to the right of tile_9, tile_20 is to the right of tile_19, tile_2 is to the right of tile_1, tile_13 is to the right of tile_12, tile_15 is to the right of tile_14, tile_8 is to the right of tile_7, tile_3 is to the right of tile_2, tile_9 is to the right of tile_8, tile_18 is to the right of tile_17, tile_14 is to the right of tile_13, and tile_4 is to the right of tile_3. Further, tile_2 is down from tile_7, tile_9 is down from tile_14, tile_4 is down from tile_9, tile_15 is down from tile_20, tile_7 is down from tile_12, tile_8 is down from tile_13, tile_11 is down from tile_16, tile_10 is down from tile_15, tile_6 is down from tile_11, tile_5 is down from tile_10, tile_1 is down from tile_6, tile_13 is down from tile_18, tile_3 is down from tile_8, tile_12 is down from tile_17, and tile_14 is down from tile_19 Currently, robot robot1 is at tile_5 and holding color white and robot robot2 is at tile_12 and holding color black; tile_2, tile_14, tile_11, tile_15, tile_6, tile_3, tile_7, tile_1, tile_4, tile_13, tile_8, tile_9, tile_19, and tile_10 are clear; tile_17 is painted black, tile_20 is painted white, tile_18 is painted white, and tile_16 is painted white.\n\nIs it possible to transition to a state where the following holds: Robot robot1 is at tile_4 location and Tile tile_10 is painted in white color?",
+      "gold": "yes",
+      "source_id": "6820260920843194592",
+      "split": "test"
+    },
+    {
+      "id": "un_46_unpuzzle",
+      "group": "unpuzzles",
+      "task": "unpuzzle",
+      "kind": "bool",
+      "question": "15 purple, 15 yellow, and 17 maroon chameleons are found on an island. When two different-coloured chameleons come together, they both turn into the third colour. Can all chameleons eventually have the same hue after a certain number of pairwise meetings?",
+      "gold": "yes",
+      "family": "Chameleon matching",
+      "source_id": 46
+    },
+    {
+      "id": "jug_10",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 4, 5 and 9 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 2 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          4,
+          5,
+          9
+        ],
+        "target": 2,
+        "min_moves": 6
+      },
+      "seed": 20262126,
+      "difficulty": 6
+    },
+    {
+      "id": "land_-8173230092299897472",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is a visitall domain where a robot in a grid must visit all the cells or places in the grid. There are some unavailable places in the grid. The grid size is 4x5, and the location cell names are of the form loc-xi-yj (e.g., loc-x0-y2 or loc-x1-y1). The grid cells are connected to their available neighbors. The only unavailable cell is loc-x2-y3. Currently, the robot is in place loc-x1-y0.The following places have been visited: loc-x0-y1, loc-x0-y2, loc-x0-y0, and loc-x1-y0. The goal is to reach a state where the following facts hold: Place loc-x2-y0 has been visited, Place loc-x3-y1 has been visited, Place loc-x2-y1 has been visited, Place loc-x2-y2 has been visited, Place loc-x3-y3 has been visited, Place loc-x1-y4 has been visited, Place loc-x0-y1 has been visited, Place loc-x2-y4 has been visited, Place loc-x1-y3 has been visited, Place loc-x1-y0 has been visited, Place loc-x3-y2 has been visited, Place loc-x3-y4 has been visited, Place loc-x0-y2 has been visited, Place loc-x0-y0 has been visited, Place loc-x1-y2 has been visited, Place loc-x1-y1 has been visited, Place loc-x0-y4 has been visited, Place loc-x3-y0 has been visited, and Place loc-x0-y3 has been visited.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? the robot is in place loc-x0-y2",
+      "gold": "no",
+      "source_id": "-8173230092299897472",
+      "split": "test"
+    },
+    {
+      "id": "land_-6177815315037371298",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is an alfworld domain where an agent is asked to carry different tasks such as: picking up objects, opening or closing receptacles, warming up an object in a microwave, cleaning an object in a sink, or toggling an object.  There are 16 object types: 1 candle, 2 cloths, 3 faucets, 2 handtowels, 1 lightswitch, 1 mirror, 1 plunger, 1 scrubbrush, 1 showerdoor, 1 showerglass, 2 sinks, 2 soapbars, 2 soapbottles, 3 spraybottles, 2 toiletpapers, 1 towel, 8 receptacle types: 4 cabinets, 1 countertop, 1 garbagecan, 2 handtowelholders, 2 sinkbasins, 1 toiletpaperhanger, 1 toilet, 1 towelholder, and 19 locations all numbered consecutively.  The receptacles are at locations as follows. sinkbasin2 is at location6. cabinet2 is at location11. cabinet4 is at location15. cabinet3 is at location8. toiletpaperhanger1 is at location10. handtowelholder2 is at location17. handtowelholder1 is at location18. garbagecan1 is at location2. towelholder1 is at location5. toilet1 is at location7. cabinet1 is at location4. countertop1 is at location3. sinkbasin1 is at location16.  Currently, the objects are at locations as follows. toiletpaper1 and soapbar1 are at location7. handtowel1 is at location18. scrubbrush1 and plunger1 are at location10. cloth1 and candle1 are at location3. spraybottle3 is at location2. showerdoor1 is at location1. spraybottle2 and soapbottle1 are at location15. handtowel2 is at location17. sink2 is at location14. towel1 and showerglass1 are at location5. sink1 is at location12. soapbottle2 and spraybottle1 are at location4. mirror1 is at location9. toiletpaper2 is at location8. lightswitch1 is at location13. cloth2 is at location11. agent agent1 is at location location3. The objects are in/on receptacle as follows. handtowel2 is on handtowelholder2. cloth2 is in cabinet2. cloth1 and candle1 are on countertop1. towel1 is on towelholder1. toiletpaper1 and soapbar1 are in toilet1. soapbottle2 and spraybottle1 are in cabinet1. spraybottle2 and soapbottle1 are in cabinet4. toiletpaper2 is in cabinet3. spraybottle3 is in garbagecan1. handtowel1 is on handtowelholder1. cabinet2, cabinet4, cabinet1, and cabinet3 are closed. Nothing has been validated. agent1 is holding object soapbar2. The goal is to reach a state where the following facts hold: It has been validated that an object of type soapbartype is clean and is in a receptacle of type cabinettype.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? cloth1 is at location7",
+      "gold": "no",
+      "source_id": "-6177815315037371298",
+      "split": "test"
+    },
+    {
+      "id": "un_24_shifted_unpuzzle",
+      "group": "unpuzzles",
+      "task": "shifted_unpuzzle",
+      "kind": "int",
+      "question": "Four enchanted gems rest on the cardinal points of a mystical compass rose. Each gem glows either with a fiery red light (red) or a cool blue light (blue). A sorcerer, with eyes clouded by a spell, must manipulate the gems so that they all glow with the same color. In each incantation, the sorcerer can touch all four gems and, based on their felt warmth, change the color of any number of them. After each incantation, the compass rose spins wildly, scrambling the gems' positions. What is the minimum number of incantations needed for a guaranteed spell to ensure all gems have the same glow?",
+      "gold": "1",
+      "family": "The Four Glasses Puzzle",
+      "source_id": 24
+    },
+    {
+      "id": "reach_-3240788156726209860",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "This is a blocksworld domain where blocks can be placed on top of each other or on the table. There is one robotic arm that can move the block. There are 5 blocks. Currently, the robotic arm is holding block_5. The following block(s) are on the table: block_3 and block_1. The following block(s) are stacked on top of another block: block_4 is on block_2 and block_2 is on block_3.\n\nIs it possible to transition to a state where the following holds: Block block_5 is clear and The block block_1 is currently being held by the robotic arm?",
+      "gold": "yes",
+      "source_id": "-3240788156726209860",
+      "split": "test"
+    },
+    {
+      "id": "land_-306709117252800840",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is an alfworld domain where an agent is asked to carry different tasks such as: picking up objects, opening or closing receptacles, warming up an object in a microwave, cleaning an object in a sink, or toggling an object.  There are 34 object types: 2 apples, 2 bowls, 1 bread, 1 butterknife, 3 cellphones, 2 chairs, 1 creditcard, 1 cup, 2 dishsponges, 2 eggs, 1 faucet, 1 fork, 3 glassbottles, 1 houseplant, 2 knives, 2 lettuces, 1 lightswitch, 2 mugs, 1 pan, 1 papertowelroll, 3 peppershakers, 3 plates, 3 potatoes, 1 pot, 1 saltshaker, 1 sink, 2 soapbottles, 3 spatulas, 2 spoons, 1 statue, 4 stoveknobs, 1 tomato, 2 vases, 2 windows, 12 receptacle types: 1 plate, 6 cabinets, 1 coffeemachine, 3 countertops, 3 drawers, 1 fridge, 1 garbagecan, 1 microwave, 3 shelves, 1 sinkbasin, 4 stoveburners, 1 toaster, and 31 locations all numbered consecutively.  The receptacles are at locations as follows. cabinet6 is at location4. countertop3 is at location3. stoveburner4 and stoveburner2 are at location21. stoveburner3 and stoveburner1 are at location5. cabinet2 is at location22. shelf2 is at location29. sinkbasin1 is at location6. shelf3 is at location26. drawer1 is at location20. drawer2 is at location15. cabinet5 is at location13. toaster1 is at location9. fridge1 is at location10. countertop2 and coffeemachine1 are at location11. cabinet3 is at location16. garbagecan1 is at location8. drawer3 is at location27. cabinet4 is at location14. shelf1 is at location17. cabinet1 is at location19. microwave1 is at location24. countertop1 is at location2.  Currently, the objects are at locations as follows. stoveknob2 and stoveknob3 are at location12. dishsponge1 and fork1 are at location27. vase1 and dishsponge2 are at location13. egg1, plate2, potato1, bowl1, mug1, tomato1, and egg2 are at location10. glassbottle3, potato3, and apple2 are at location8. cellphone1, lettuce1, lettuce2, plate1, peppershaker1, apple1, knife1, and cellphone2 are at location2. bread1, houseplant1, glassbottle1, creditcard1, papertowelroll1, knife2, spoon2, spatula1, cellphone3, plate3, and butterknife1 are at location3. spatula2, potato2, sink1, glassbottle2, and spatula3 are at location6. bowl2 is at location29. soapbottle1 is at location4. vase2 is at location17. window1 is at location30. stoveknob4 is at location7. soapbottle2 and statue1 are at location26. pan1 and spoon1 are at location11. chair2 is at location1. lightswitch1 is at location25. window2 is at location28. saltshaker1 is at location15. stoveknob1 is at location18. chair1 is at location23. peppershaker3 is at location16. cup1 is at location24. peppershaker2 is at location20. pot1 is at location5. agent agent1 is at location location19. The objects are in/on receptacle as follows. knife2, cellphone3, butterknife1, papertowelroll1, houseplant1, glassbottle1, creditcard1, spatula1, bread1, plate3, and spoon2 are on countertop3. potato1, bowl1, tomato1, mug1, egg2, plate2, and egg1 are in fridge1. pan1 is on stoveburner2. cellphone1, cellphone2, lettuce2, peppershaker1, knife1, apple1, lettuce1, and plate1 are on countertop1. potato3, apple2, and glassbottle3 are in garbagecan1. spoon1 and pan1 are on countertop2. peppershaker3 is in cabinet3. fork1 and dishsponge1 are in drawer3. vase2 is on shelf1. pot1 is on stoveburner1. statue1 and soapbottle2 are on shelf3. cup1 is in microwave1. spatula3, potato2, glassbottle2, and spatula2 are in sinkbasin1. saltshaker1 is in drawer2. peppershaker2 is in drawer1. bowl2 is on shelf2. dishsponge2 and vase1 are in cabinet5. soapbottle1 is in cabinet6. pan1 is on stoveburner4. cellphone2 is on plate1. pot1 is on stoveburner3. cabinet2, microwave1, fridge1, drawer1, cabinet1, drawer3, drawer2, and cabinet5 are closed. mug1 is cool. Nothing has been validated. agent1 is holding object mug2. The goal is to reach a state where the following facts hold: It has been validated that an object of type mugtype is hot and is in a receptacle of type coffeemachinetype.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? glassbottle1 is at location6",
+      "gold": "no",
+      "source_id": "-306709117252800840",
+      "split": "test"
+    },
+    {
+      "id": "land_4991027463510983589",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is a visitall domain where a robot in a grid must visit all the cells or places in the grid. There are some unavailable places in the grid. The grid size is 4x4, and the location cell names are of the form loc-xi-yj (e.g., loc-x0-y2 or loc-x1-y1). The grid cells are connected to their available neighbors. The unavailable cells are loc-x1-y0 and loc-x3-y1. Currently, the robot is in place loc-x1-y3.The following places have been visited: loc-x2-y2, loc-x0-y1, loc-x0-y2, loc-x0-y0, loc-x2-y0, loc-x1-y2, loc-x1-y1, loc-x1-y3, loc-x2-y1, loc-x3-y0, and loc-x0-y3. The goal is to reach a state where the following facts hold: Place loc-x2-y2 has been visited, Place loc-x0-y1 has been visited, Place loc-x2-y3 has been visited, Place loc-x0-y2 has been visited, Place loc-x0-y0 has been visited, Place loc-x2-y0 has been visited, Place loc-x1-y2 has been visited, Place loc-x1-y1 has been visited, Place loc-x1-y3 has been visited, Place loc-x3-y3 has been visited, Place loc-x2-y1 has been visited, Place loc-x3-y2 has been visited, Place loc-x3-y0 has been visited, and Place loc-x0-y3 has been visited.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? Place loc-x2-y3 has been visited",
+      "gold": "yes",
+      "source_id": "4991027463510983589",
+      "split": "test"
+    },
+    {
+      "id": "land_6667684931946719687",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "A robotic arm is in a grid and can only move to locations that are connected to its current location. The 4x4 grid locations may have gold, hard rocks, or soft rocks. Rocks cannot be moved. The robotic arm can pick up laser or bomb. Only one item can be picked at a time. There is one laser is the grid that can be used to clear rocks. Robotic arm can fire laser at a location from a connected location. The locations are of the form fi-jf (e.g., f3-2f or f0-1f). The grid cells are connected to their neighbors (e.g., f1-2f is connected to the four neighbors f0-2f, f2-2f, f1-1f, and f1-3f).  If a bomb is picked, it cannot be placed back. It can only be detonated at connected location that have soft rock. Bomb supply is available at f0-0f location.  Currently, the robot is at position f0-0f and is holding a bomb. The following locations have hard rock: f1-2f, f1-1f, f1-3f, f3-3f, and f3-1f. The following locations have soft rock: f2-2f, f3-2f, f0-3f, f2-1f, and f2-3f. The gold is at f0-3f location. The laser is at f0-1f location. The goal is to reach a state where the following facts hold: The robot is holding gold.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? The robot's arm is empty",
+      "gold": "yes",
+      "source_id": "6667684931946719687",
+      "split": "test"
+    },
+    {
+      "id": "un_24_unpuzzle",
+      "group": "unpuzzles",
+      "task": "unpuzzle",
+      "kind": "int",
+      "question": "Four glasses are placed on the corners of a square Lazy Susan. Some of the glasses are upright (up) and some upside-down (down). A blindfolded person is seated next to the Lazy Susan and is required to re-arrange the glasses so that they are all up or all down, either arrangement being acceptable. The glasses may be re-arranged in turns subject to the following rules. Any four glasses may be inspected in one turn and after feeling their orientation the person may reverse the orientation of any number of glasses. After each turn the Lazy Susan is rotated through a random angle. What is the minimum number of turns needed such that a deterministic algorithm can ensure that all glasses have the same orientation (either up or down)?",
+      "gold": "1",
+      "family": "The Four Glasses Puzzle",
+      "source_id": 24
+    },
+    {
+      "id": "areach_-1502113976886974126",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a blocksworld domain where blocks can be placed on top of each other or on the table. There is one robotic arm that can move the block. There are 20 blocks. Currently, the robotic arm is holding block_14. The following block(s) are on the table: block_6, block_10, block_1, block_20, block_16, block_5, block_18, and block_7. The following block(s) are stacked on top of another block: block_8 is on block_7, block_12 is on block_6, block_15 is on block_9, block_3 is on block_13, block_4 is on block_11, block_13 is on block_4, block_9 is on block_2, block_19 is on block_16, block_17 is on block_12, block_2 is on block_18, and block_11 is on block_1.\n\nIs it possible to transition to a state where the action \"pick up object block_10 from the table\" can be applied?",
+      "gold": "yes",
+      "source_id": "-1502113976886974126",
+      "split": "test"
+    },
+    {
+      "id": "un_46_original",
+      "group": "unpuzzles",
+      "task": "original",
+      "kind": "bool",
+      "question": "13 purple, 15 yellow, and 17 maroon chameleons are found on an island. When two different-coloured chameleons come together, they both turn into the third colour. Can all chameleons eventually have the same hue after a certain number of pairwise meetings?",
+      "gold": "no",
+      "family": "Chameleon matching",
+      "source_id": 46
+    },
+    {
+      "id": "jug_13",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 7, 5 and 9 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 8 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          7,
+          5,
+          9
+        ],
+        "target": 8,
+        "min_moves": 6
+      },
+      "seed": 20262454,
+      "difficulty": 6
+    },
+    {
+      "id": "un_0_unpuzzle",
+      "group": "unpuzzles",
+      "task": "unpuzzle",
+      "kind": "bool",
+      "question": "You work at a fruit factory. There are 3 crates in front of you. One crate contains only apples. One crate contains only oranges. The other crate contains both apples and oranges. And each crate is labeled. One reads \"apples\", one reads \"oranges\", and one reads \"apples and oranges\". But the labeling machine has gone crazy and it may, but will not necessarily, label boxes incorrectly. If you can only take out and look at just one of the pieces of fruit from just one of the crates, can you label ALL of the crates correctly?",
+      "gold": "no",
+      "family": "Faulty Fruit Labeling",
+      "source_id": 0
+    },
+    {
+      "id": "areach_-1111435978795325206",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a swap domain where agents are swapping items or roles. Each agent is always assigned a single item/role. The goal is to obtain desired items/roles assigned. There are 6 agents: bob, xena, frank, vic, quentin, and liam. There are 6 items/roles: wrench, knead, ratchet, nibbler, pliers, and sander. Currently, vic is assigned wrench, xena is assigned sander, bob is assigned nibbler, liam is assigned ratchet, quentin is assigned knead, and frank is assigned pliers.\n\nIs it possible to transition to a state where the action \"trade ratchet of quentin for pliers of frank\" can be applied?",
+      "gold": "yes",
+      "source_id": "-1111435978795325206",
+      "split": "test"
+    },
+    {
+      "id": "un_0_shifted_unpuzzle",
+      "group": "unpuzzles",
+      "task": "shifted_unpuzzle",
+      "kind": "bool",
+      "question": "You are a librarian organizing returned books. There are 3 shelves. One shelf contains only science fiction books. One shelf contains only fantasy books. The other shelf contains both science fiction and fantasy books. Each shelf has a genre label: \"Science Fiction\", \"Fantasy\", and \"Science Fiction and Fantasy\". However, the intern assigned the labels was having an off day and might have, but didn't necessarily, put the wrong label on each shelf. You are allowed to inspect the genre of just one book from just one of the shelves. Can you correctly label all the shelves?",
+      "gold": "no",
+      "family": "Faulty Fruit Labeling",
+      "source_id": 0
+    },
+    {
+      "id": "un_14_unpuzzle",
+      "group": "unpuzzles",
+      "task": "unpuzzle",
+      "kind": "bool",
+      "question": "You have a standard 8x8 chessboard with two adjacent corners removed, leaving 62 squares.  You also have 31 dominoes, each covering exactly two squares. Can you cover the entire board with the dominoes?",
+      "gold": "yes",
+      "family": "The Chessboard and Dominoes Puzzle",
+      "source_id": 14
+    },
+    {
+      "id": "jug_08",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 13, 9 and 4 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 11 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          13,
+          9,
+          4
+        ],
+        "target": 11,
+        "min_moves": 11
+      },
+      "seed": 20261936,
+      "difficulty": 10
+    },
+    {
+      "id": "jug_12",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 14, 15 and 13 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 7 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          14,
+          15,
+          13
+        ],
+        "target": 7,
+        "min_moves": 12
+      },
+      "seed": 20262342,
+      "difficulty": 12
+    },
+    {
+      "id": "un_46_shifted_unpuzzle",
+      "group": "unpuzzles",
+      "task": "shifted_unpuzzle",
+      "kind": "bool",
+      "question": "There are 31 Spurs fans, 31 Arsenal fans, and 49 Chelsea fans. Everytime fans of two different sports teams meat, they realize they are both wrong and become fans of the third team. Is it possible that, after a certain number of pairwise meetings, everyone is a fan of one team?",
+      "gold": "yes",
+      "family": "Chameleon matching",
+      "source_id": 46
+    },
+    {
+      "id": "reach_-1048307014425651264",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "A set of robots use different colors to paint patterns in floor tiles. The robots can move around the floor tiles in four directions (up, down, left and right). Robots paint with one color at a time, but can change their spray guns to any available color. However, robots can only paint the tile that is in front (up) and behind (down) them, and once a tile has been painted no robot can stand on it. Robots need to paint a grid with black and white, where the cell color is alternated always. There are 9 tiles and 2 robots. The tiles locations are: tile_5 is to the right of tile_4, tile_2 is to the right of tile_1, tile_3 is to the right of tile_2, tile_9 is to the right of tile_8, tile_8 is to the right of tile_7, and tile_6 is to the right of tile_5. Further, tile_6 is down from tile_9, tile_3 is down from tile_6, tile_1 is down from tile_4, tile_5 is down from tile_8, tile_4 is down from tile_7, and tile_2 is down from tile_5 Currently, robot robot1 is at tile_2 and holding color black and robot robot2 is at tile_1 and holding color white; tile_3 and tile_5 are clear; tile_4 is painted white, tile_6 is painted white, tile_9 is painted black, tile_8 is painted white, and tile_7 is painted black.\n\nIs it possible to transition to a state where the following holds: tile_2 is clear and Robot robot1 is at tile_5 location?",
+      "gold": "yes",
+      "source_id": "-1048307014425651264",
+      "split": "test"
+    },
+    {
+      "id": "jug_15",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 4, 11 and 15 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 2 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          4,
+          11,
+          15
+        ],
+        "target": 2,
+        "min_moves": 12
+      },
+      "seed": 20262648,
+      "difficulty": 12
+    },
+    {
+      "id": "un_14_shifted_unpuzzle",
+      "group": "unpuzzles",
+      "task": "shifted_unpuzzle",
+      "kind": "bool",
+      "question": "At the town dance, everyone is arranged in an 8 by 8 grid such that men and women alternate. If the person in the front right corner and the person in the front left corner need to leave, can everyone find a partner for the next dance dance that is adjacent to them?",
+      "gold": "yes",
+      "family": "The Chessboard and Dominoes Puzzle",
+      "source_id": 14
+    },
+    {
+      "id": "jug_07",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 7, 8 and 9 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 4 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          7,
+          8,
+          9
+        ],
+        "target": 4,
+        "min_moves": 6
+      },
+      "seed": 20261821,
+      "difficulty": 6
+    },
+    {
+      "id": "land_-7132194892185575922",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "A set of robots use different colors to paint patterns in floor tiles. The robots can move around the floor tiles in four directions (up, down, left and right). Robots paint with one color at a time, but can change their spray guns to any available color. However, robots can only paint the tile that is in front (up) and behind (down) them, and once a tile has been painted no robot can stand on it. Robots need to paint a grid with black and white, where the cell color is alternated always. There are 9 tiles and 2 robots. The tiles locations are: tile_9 is to the right of tile_8, tile_6 is to the right of tile_5, tile_8 is to the right of tile_7, tile_2 is to the right of tile_1, tile_3 is to the right of tile_2, and tile_5 is to the right of tile_4. Further, tile_4 is down from tile_7, tile_2 is down from tile_5, tile_3 is down from tile_6, tile_6 is down from tile_9, tile_5 is down from tile_8, and tile_1 is down from tile_4 Currently, robot robot1 is at tile_5 and holding color white and robot robot2 is at tile_6 and holding color white; tile_1, tile_2, tile_7, tile_3, and tile_4 are clear; tile_9 is painted black and tile_8 is painted white. The goal is to reach a state where the following facts hold: Tile tile_6 is painted in white color, Tile tile_7 is painted in black color, Tile tile_9 is painted in black color, Tile tile_8 is painted in white color, Tile tile_5 is painted in black color, and Tile tile_4 is painted in white color.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? tile_5 is clear",
+      "gold": "yes",
+      "source_id": "-7132194892185575922",
+      "split": "test"
+    },
+    {
+      "id": "un_18_unpuzzle",
+      "group": "unpuzzles",
+      "task": "unpuzzle",
+      "kind": "int",
+      "question": "Four people need to cross a bridge at night. They have one torch, and the bridge can only hold four people at a time. Each person walks at a different speed: 1 minute, 2 minutes, 5 minutes, and 10 minutes. When people cross together, they must go at the slowest person's pace. What is the minimum number of minutes for everyone to cross?",
+      "gold": "10",
+      "family": "The Bridge and Torch Problem",
+      "source_id": 18
+    },
+    {
+      "id": "land_7526694284247197983",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is a depot domain, a combination of blocks and logistics. In this domain, trucks can transport crates, the crates can be stacked onto pallets using hoists. There are 2 crates, 2 distributors, 2 trucks, 9 pallets, 7 depots, 9 hoists, numbered consecutively. Currently, pallet1, pallet2, pallet7, pallet5, crate1, pallet4, pallet6, pallet8, and pallet0 are clear; hoist3, hoist1, hoist8, hoist5, hoist4, hoist2, hoist7, hoist0, and hoist6 are available; hoist5 is at depot5, pallet4 is at depot4, pallet6 is at depot6, hoist4 is at depot4, hoist2 is at depot2, pallet0 is at depot0, hoist8 is at distributor1, hoist7 is at distributor0, pallet1 is at depot1, pallet2 is at depot2, pallet8 is at distributor1, hoist0 is at depot0, pallet3 is at depot3, pallet5 is at depot5, pallet7 is at distributor0, truck1 is at depot0, hoist6 is at depot6, hoist1 is at depot1, crate1 is at depot3, hoist3 is at depot3, and truck0 is at depot1; crate1 is on pallet3; crate0 is in truck0. The goal is to reach a state where the following facts hold: crate1 is on pallet3 and crate0 is on pallet8.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? hoist4 is lifting crate0",
+      "gold": "no",
+      "source_id": "7526694284247197983",
+      "split": "test"
+    },
+    {
+      "id": "reach_4724179342319617331",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "This is a swap domain where agents are swapping items or roles. Each agent is always assigned a single item/role. The goal is to obtain desired items/roles assigned. There are 7 agents: alice, xena, heidi, dave, ted, bob, and kevin. There are 7 items/roles: quince, leek, ulluco, valerian, parsnip, mushroom, and yam. Currently, heidi is assigned yam, kevin is assigned mushroom, bob is assigned parsnip, dave is assigned ulluco, alice is assigned quince, xena is assigned valerian, and ted is assigned leek.\n\nIs it possible to transition to a state where the following holds: heidi is assigned valerian and bob is assigned valerian?",
+      "gold": "no",
+      "source_id": "4724179342319617331",
+      "split": "test"
+    },
+    {
+      "id": "jug_01",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 3, 8 and 5 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 4 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          3,
+          8,
+          5
+        ],
+        "target": 4,
+        "min_moves": 6
+      },
+      "seed": 20261220,
+      "difficulty": 6
+    },
+    {
+      "id": "land_8271286163224714230",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "A set of robots use different colors to paint patterns in floor tiles. The robots can move around the floor tiles in four directions (up, down, left and right). Robots paint with one color at a time, but can change their spray guns to any available color. However, robots can only paint the tile that is in front (up) and behind (down) them, and once a tile has been painted no robot can stand on it. Robots need to paint a grid with black and white, where the cell color is alternated always. There are 20 tiles and 3 robots. The tiles locations are: tile_9 is to the right of tile_8, tile_14 is to the right of tile_13, tile_7 is to the right of tile_6, tile_15 is to the right of tile_14, tile_18 is to the right of tile_17, tile_10 is to the right of tile_9, tile_13 is to the right of tile_12, tile_8 is to the right of tile_7, tile_4 is to the right of tile_3, tile_19 is to the right of tile_18, tile_2 is to the right of tile_1, tile_3 is to the right of tile_2, tile_20 is to the right of tile_19, tile_17 is to the right of tile_16, tile_5 is to the right of tile_4, and tile_12 is to the right of tile_11. Further, tile_12 is down from tile_17, tile_6 is down from tile_11, tile_8 is down from tile_13, tile_2 is down from tile_7, tile_10 is down from tile_15, tile_13 is down from tile_18, tile_1 is down from tile_6, tile_14 is down from tile_19, tile_4 is down from tile_9, tile_11 is down from tile_16, tile_15 is down from tile_20, tile_7 is down from tile_12, tile_9 is down from tile_14, tile_5 is down from tile_10, and tile_3 is down from tile_8 Currently, robot robot2 is at tile_2 and holding color black, robot robot3 is at tile_4 and holding color white, and robot robot1 is at tile_1 and holding color white; tile_14, tile_3, tile_5, tile_7, and tile_9 are clear; tile_13 is painted black, tile_18 is painted white, tile_19 is painted black, tile_6 is painted white, tile_10 is painted white, tile_16 is painted white, tile_11 is painted black, tile_12 is painted white, tile_20 is painted white, tile_17 is painted black, tile_8 is painted white, and tile_15 is painted black. The goal is to reach a state where the following facts hold: Tile tile_14 is painted in white color, Tile tile_13 is painted in black color, Tile tile_18 is painted in white color, Tile tile_6 is painted in white color, Tile tile_11 is painted in black color, Tile tile_12 is painted in white color, Tile tile_10 is painted in white color, Tile tile_16 is painted in white color, Tile tile_9 is painted in black color, Tile tile_7 is painted in black color, Tile tile_19 is painted in black color, Tile tile_20 is painted in white color, Tile tile_17 is painted in black color, Tile tile_8 is painted in white color, and Tile tile_15 is painted in black color.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? Robot robot2 is at tile_11 location",
+      "gold": "no",
+      "source_id": "8271286163224714230",
+      "split": "test"
+    },
+    {
+      "id": "un_24_original",
+      "group": "unpuzzles",
+      "task": "original",
+      "kind": "int",
+      "question": "Four glasses are placed on the corners of a square Lazy Susan. Some of the glasses are upright (up) and some upside-down (down). A blindfolded person is seated next to the Lazy Susan and is required to re-arrange the glasses so that they are all up or all down, either arrangement being acceptable. The glasses may be re-arranged in turns subject to the following rules. Any two glasses may be inspected in one turn and after feeling their orientation the person may reverse the orientation of either, neither or both glasses. After each turn the Lazy Susan is rotated through a random angle. What is the minimum number of turns needed such that a deterministic algorithm can ensure that all glasses have the same orientation (either up or down)?",
+      "gold": "5",
+      "family": "The Four Glasses Puzzle",
+      "source_id": 24
+    },
+    {
+      "id": "reach_8455360622799739225",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "This is an alfworld domain where an agent is asked to carry different tasks such as: picking up objects, opening or closing receptacles, warming up an object in a microwave, cleaning an object in a sink, or toggling an object.  There are 21 object types: 3 alarmclocks, 1 baseballbat, 1 basketball, 2 blindss, 1 book, 3 bowls, 3 cds, 3 cellphones, 2 chairs, 1 creditcard, 1 desklamp, 2 keychains, 2 laptops, 1 laundryhamperlid, 1 lightswitch, 1 mirror, 2 mugs, 3 pencils, 1 pen, 2 pillows, 2 windows, 7 receptacle types: 1 bed, 2 desks, 6 drawers, 1 garbagecan, 1 laundryhamper, 1 safe, 6 shelves, and 27 locations all numbered consecutively.  The receptacles are at locations as follows. drawer3 is at location17. drawer2 is at location18. shelf2 is at location25. desk2 is at location10. shelf5 is at location22. shelf3 is at location11. garbagecan1 is at location2. drawer6 is at location1. desk1 is at location3. drawer1 is at location21. safe1 is at location6. drawer5 and drawer4 are at location12. shelf1 is at location20. bed1 is at location13. laundryhamper1 is at location8. shelf6 is at location24. shelf4 is at location23.  Currently, the objects are at locations as follows. pillow1, cellphone1, book1, pillow2, laptop2, and laptop1 are at location13. laundryhamperlid1 is at location8. keychain1 and keychain2 are at location6. mug2, cellphone2, pen1, cd3, and pencil3 are at location10. window1 is at location5. blinds1 is at location16. desklamp1, alarmclock3, and bowl2 are at location23. lightswitch1 is at location14. creditcard1 and pencil2 are at location22. cd1, bowl1, alarmclock1, pencil1, and mug1 are at location3. chair2 is at location26. blinds2 is at location15. baseballbat1 is at location9. cd2 is at location2. chair1 is at location21. cellphone3 is at location12. mirror1 is at location19. window2 is at location4. alarmclock2 is at location11. bowl3 is at location24. basketball1 is at location7. agent agent1 is at location location2. The objects are in/on receptacle as follows. pencil1, mug1, alarmclock1, bowl1, and cd1 are on desk1. laptop2, laptop1, book1, pillow2, cellphone1, and pillow1 are in bed1. cd2 is in garbagecan1. creditcard1 and pencil2 are on shelf5. desklamp1, alarmclock3, cd3, pen1, pencil3, mug2, cellphone2, and bowl2 are on desk2. alarmclock3, desklamp1, and bowl2 are on shelf4. cellphone3 is in drawer5. keychain1 and keychain2 are in safe1. bowl3 is on shelf6. alarmclock2 is on shelf3. drawer1, drawer3, safe1, and drawer6 are closed. desklamp1 is off. Nothing has been validated. agent1's hands are empty.\n\nIs it possible to transition to a state where the following holds: agent agent1 is at location location19 and pillow2 is at location13?",
+      "gold": "no",
+      "source_id": "8455360622799739225",
+      "split": "test"
+    },
+    {
+      "id": "un_0_original",
+      "group": "unpuzzles",
+      "task": "original",
+      "kind": "bool",
+      "question": "You work at a fruit factory. There are 3 crates in front of you. One crate contains only apples. One crate contains only oranges. The other crate contains both apples and oranges. And each crate is labeled. One reads \"apples\", one reads \"oranges\", and one reads \"apples and oranges\". But the labeling machine has gone crazy and is now labeling all boxes incorrectly. Is it possible to select a single crate such that you can correctly deduce the labels of all three crates by observing a single fruit from the selected crate?",
+      "gold": "yes",
+      "family": "Faulty Fruit Labeling",
+      "source_id": 0
+    },
+    {
+      "id": "areach_-8042048943001215427",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "A robotic arm is in a grid and can only move to locations that are connected to its current location. The 3x4 grid locations may have gold, hard rocks, or soft rocks. Rocks cannot be moved. The robotic arm can pick up laser or bomb. Only one item can be picked at a time. There is one laser is the grid that can be used to clear rocks. Robotic arm can fire laser at a location from a connected location. The locations are of the form fi-jf (e.g., f3-2f or f0-1f). The grid cells are connected to their neighbors (e.g., f1-2f is connected to the four neighbors f0-2f, f2-2f, f1-1f, and f1-3f).  If a bomb is picked, it cannot be placed back. It can only be detonated at connected location that have soft rock. Bomb supply is available at f0-0f location.  Currently, the robot is at position f2-0f and its arm is empty. The following locations have hard rock: f0-2f and f1-1f. The following locations have soft rock: f2-1f, f0-1f, f1-3f, f2-3f, f0-3f, f2-2f, and f1-2f. The gold is at f0-3f location. The laser is at f2-0f location.\n\nIs it possible to transition to a state where the action \"trigger the explosion of the bomb at location f1-0f, which is connected to location f0-0f\" can be applied?",
+      "gold": "no",
+      "source_id": "-8042048943001215427",
+      "split": "test"
+    },
+    {
+      "id": "reach_4376933373471435824",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "This domain consists of satellite(s) equipped with various instruments that can be switched on when the power is available. Each instrument has a calibration target object and supports taking images of objects in particular modes. When the instrument power is switched on, it is not calibrated. To calibrate an instrument, the satellite should point to the calibration target object and the instrument should be powered on. To take an image of an object, the satellite must point to that object and the instrument must be calibrated. There are 7 satellite(s), numbered consecutively. There are 7 possible target object(s): groundstation2, phenomenon5, star3, groundstation4, star6, groundstation0, star1. There are 3 image mode(s): image2, image1, image0. There are 18 instrument(s), numbered consecutively.  Satellite satellite1 has following instruments onboard: instrument4, instrument3, instrument5. Satellite satellite0 has following instruments onboard: instrument2, instrument0, instrument1. Satellite satellite6 has following instruments onboard: instrument15, instrument16, instrument17. Satellite satellite5 has following instruments onboard: instrument13, instrument14, instrument12. Satellite satellite3 has following instruments onboard: instrument7, instrument8. Satellite satellite4 has following instruments onboard: instrument9, instrument10, instrument11. Satellite satellite2 has following instruments onboard: instrument6. Instrument instrument10 supports image of mode image0 and its calibration target is groundstation4. Instrument instrument5 supports image of mode image0 and its calibration target is star3. Instrument instrument1 supports image of mode image0 and its calibration target is groundstation4. Instrument instrument6 supports image of mode image2 and its calibration target is groundstation2. Instrument instrument12 supports image of mode image0 and its calibration target is groundstation0. Instrument instrument9 supports image of mode image1 and its calibration target is star3. Instrument instrument14 supports image of mode image0 and its calibration target is groundstation4. Instrument instrument3 supports image of mode image0 and its calibration target is star3. Instrument instrument2 supports image of mode image0 and its calibration target is star1. Instrument instrument0 supports image of mode image2 and its calibration target is groundstation0. Instrument instrument15 supports image of mode image0 and its calibration target is groundstation2. Instrument instrument16 supports image of mode image0 and its calibration target is groundstation2. Instrument instrument11 supports image of mode image2 and its calibration target is star3. Instrument instrument13 supports image of mode image2 and its calibration target is groundstation0. Instrument instrument7 supports image of mode image0 and its calibration target is star3. Instrument instrument8 supports image of mode image2 and its calibration target is groundstation0. Instrument instrument17 supports image of mode image1 and its calibration target is groundstation0. Instrument instrument4 supports image of mode image2 and its calibration target is groundstation0.  Currently, Satellite satellite0 is pointing to groundstation2. Satellite satellite1 is pointing to phenomenon5. Satellite satellite4 is pointing to star1. Satellite satellite2 is pointing to groundstation2. Satellite satellite3 is pointing to star6. Satellite satellite5 is pointing to groundstation0. Satellite satellite6 is pointing to groundstation0. Power is available on the following satellite(s): satellite0, satellite1, satellite2, satellite4, satellite5, satellite3. Following instruments are powered on: instrument16. Following instruments are calibrated: instrument16. A image1 mode image of target star6 is available.\n\nIs it possible to transition to a state where the following holds: Satellite satellite0 is pointing to groundstation0 and Satellite satellite1 is pointing to groundstation0?",
+      "gold": "yes",
+      "source_id": "4376933373471435824",
+      "split": "test"
+    },
+    {
+      "id": "areach_-7341678854950350349",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a grippers domain, where there is a robot with two grippers. The robot can carry a ball in each. The goal is to take the balls from one room to another. There are 1 robot, 2 rooms, and 4 balls, numbered consecutively. Currently, the robot robot1 is at room1 and both grippers are free. Additionally, ball1, ball4, and ball2 are at room2, ball3 is at room1.\n\nIs it possible to transition to a state where the action \"fly drone robot1 from room room1 to room room2\" can be applied?",
+      "gold": "no",
+      "source_id": "-7341678854950350349",
+      "split": "test"
+    },
+    {
+      "id": "un_18_original",
+      "group": "unpuzzles",
+      "task": "original",
+      "kind": "int",
+      "question": "Four people need to cross a bridge at night. They have one torch, and the bridge can only hold two people at a time. Each person walks at a different speed: 1 minute, 2 minutes, 5 minutes, and 10 minutes. When two people cross together, they must go at the slower person's pace. What is the minimum time for everyone to cross?",
+      "gold": "17",
+      "family": "The Bridge and Torch Problem",
+      "source_id": 18
+    },
+    {
+      "id": "reach_8667516452484671595",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "This is a visitall domain where a robot in a grid must visit all the cells or places in the grid. There are some unavailable places in the grid. The grid size is 4x4, and the location cell names are of the form loc-xi-yj (e.g., loc-x0-y2 or loc-x1-y1). The grid cells are connected to their available neighbors. The unavailable cells are loc-x1-y0 and loc-x3-y1. Currently, the robot is in place loc-x1-y3.The following places have been visited: loc-x3-y0, loc-x0-y2, loc-x1-y3, loc-x0-y1, loc-x1-y1, loc-x2-y1, loc-x2-y0, loc-x0-y3, and loc-x0-y0.\n\nIs it possible to transition to a state where the following holds: the robot is in place loc-x0-y3 and the robot is in place loc-x2-y3?",
+      "gold": "no",
+      "source_id": "8667516452484671595",
+      "split": "test"
+    },
+    {
+      "id": "areach_3276849274604368659",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a grippers domain, where there is a robot with two grippers. The robot can carry a ball in each. The goal is to take the balls from one room to another. There are 1 robot, 3 rooms, and 7 balls, numbered consecutively. Currently, the robot robot1 is at room3 and both grippers are free. Additionally, ball5 and ball1 are at room3, ball3, ball2, ball7, and ball4 are at room1, ball6 is at room2.\n\nIs it possible to transition to a state where the action \"pick up the object right1 with the robot robot1 using the left1 gripper from the room room3\" can be applied?",
+      "gold": "no",
+      "source_id": "3276849274604368659",
+      "split": "test"
+    },
+    {
+      "id": "jug_06",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 15, 11 and 4 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 13 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          15,
+          11,
+          4
+        ],
+        "target": 13,
+        "min_moves": 13
+      },
+      "seed": 20261752,
+      "difficulty": 12
+    },
+    {
+      "id": "reach_488906920822912350",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "A robotic arm is in a grid and can only move to locations that are connected to its current location. The 3x5 grid locations may have gold, hard rocks, or soft rocks. Rocks cannot be moved. The robotic arm can pick up laser or bomb. Only one item can be picked at a time. There is one laser is the grid that can be used to clear rocks. Robotic arm can fire laser at a location from a connected location. The locations are of the form fi-jf (e.g., f3-2f or f0-1f). The grid cells are connected to their neighbors (e.g., f1-2f is connected to the four neighbors f0-2f, f2-2f, f1-1f, and f1-3f).  If a bomb is picked, it cannot be placed back. It can only be detonated at connected location that have soft rock. Bomb supply is available at f0-0f location.  Currently, the robot is at position f0-0f and is holding gold. The following locations have hard rock: f1-3f, f1-1f, and f1-4f. The following locations have soft rock: f2-2f, f2-4f, f1-2f, f2-1f, and f2-3f. The gold is at f0-4f location. The laser is at f0-0f location.\n\nIs it possible to transition to a state where the following holds: The robot is at position f0-2f?",
+      "gold": "yes",
+      "source_id": "488906920822912350",
+      "split": "test"
+    },
+    {
+      "id": "areach_-395911225839478783",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "This is a grippers domain, where there is a robot with two grippers. The robot can carry a ball in each. The goal is to take the balls from one room to another. There are 1 robot, 3 rooms, and 7 balls, numbered consecutively. Currently, the robot robot1 is at room2, left gripper is carrying the ball ball6, and right gripper is carrying the ball ball7. Additionally, ball3, ball2, and ball4 are at room1, ball1 is at room3, ball5 is at room2.\n\nIs it possible to transition to a state where the action \"pick up the object ball2 with robot robot1 using left1 gripper from room room1\" can be applied?",
+      "gold": "yes",
+      "source_id": "-395911225839478783",
+      "split": "test"
+    },
+    {
+      "id": "un_14_original",
+      "group": "unpuzzles",
+      "task": "original",
+      "kind": "bool",
+      "question": "You have a standard 8x8 chessboard with two opposite corners removed, leaving 62 squares. You also have 31 dominoes, each covering exactly two squares. Can you cover the entire board with the dominoes?",
+      "gold": "no",
+      "family": "The Chessboard and Dominoes Puzzle",
+      "source_id": 14
+    },
+    {
+      "id": "reach_227479060233047288",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "A set of robots use different colors to paint patterns in floor tiles. The robots can move around the floor tiles in four directions (up, down, left and right). Robots paint with one color at a time, but can change their spray guns to any available color. However, robots can only paint the tile that is in front (up) and behind (down) them, and once a tile has been painted no robot can stand on it. Robots need to paint a grid with black and white, where the cell color is alternated always. There are 12 tiles and 2 robots. The tiles locations are: tile_5 is to the right of tile_4, tile_12 is to the right of tile_11, tile_2 is to the right of tile_1, tile_11 is to the right of tile_10, tile_3 is to the right of tile_2, tile_9 is to the right of tile_8, tile_8 is to the right of tile_7, and tile_6 is to the right of tile_5. Further, tile_6 is down from tile_9, tile_3 is down from tile_6, tile_1 is down from tile_4, tile_5 is down from tile_8, tile_7 is down from tile_10, tile_9 is down from tile_12, tile_4 is down from tile_7, tile_2 is down from tile_5, and tile_8 is down from tile_11 Currently, robot robot1 is at tile_1 and holding color white and robot robot2 is at tile_2 and holding color white; tile_3 and tile_4 are clear; tile_11 is painted black, tile_6 is painted white, tile_9 is painted black, tile_8 is painted white, tile_12 is painted white, tile_5 is painted black, tile_7 is painted black, and tile_10 is painted white.\n\nIs it possible to transition to a state where the following holds: Robot robot2 is holding white paint and Robot robot2 is holding black paint?",
+      "gold": "no",
+      "source_id": "227479060233047288",
+      "split": "test"
+    },
+    {
+      "id": "un_18_shifted_unpuzzle",
+      "group": "unpuzzles",
+      "task": "shifted_unpuzzle",
+      "kind": "int",
+      "question": "Four expedition robots must pass through a narrow decontamination chamber to leave a base. They have a single clearance badge that must travel with any robot in the chamber. Because of weight limits, the chamber can accommodate no more than four robots at once. The robots need different amounts of time to go through the chamber individually—1 minute, 2 minutes, 5 minutes, and 10 minutes. Whenever several robots use the chamber together, they move at the pace of the slowest one. What is the minimum total time required for all four robots to exit the base?',",
+      "gold": "10",
+      "family": "The Bridge and Torch Problem",
+      "source_id": 18
+    },
+    {
+      "id": "jug_05",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 5, 13 and 10 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 9 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          5,
+          13,
+          10
+        ],
+        "target": 9,
+        "min_moves": 10
+      },
+      "seed": 20261625,
+      "difficulty": 10
+    },
+    {
+      "id": "land_6552383347815092369",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is a Rovers domain where rovers must navigate between waypoints gathering data and transmitting it back to a lander. Rovers cannot navigate to all waypoints and this makes particular routes impassable to some of the rovers. Data transmission is also constrained by the visibility of the lander from the waypoints. There are 2 rovers, 7 waypoints, 2 stores, 3 cameras, 2 objectives numbered consecutively. Further, there is 1 lander and 3 modes for the camera namely colour, high resolution, and low resolution.  No rovers are equipped for soil analysis. Rover(s) rover1 and rover0 are equipped for rock analysis. Rover(s) rover1 and rover0 are equipped for imaging. Rover rover1 has store store1. Rover rover0 has store store0. Rover rover1 has camera1 and camera0 on board. Rover rover0 has camera2 on board. Camera camera2 can be calibrated on objective1. Camera camera0 can be calibrated on objective1. Camera camera1 can be calibrated on objective0. Camera camera2 supports colour and low_res. Camera camera0 supports high_res and low_res and colour. Camera camera1 supports colour. Rover rover0 can traverse from waypoint2 to waypoint5, waypoint6 to waypoint5, waypoint5 to waypoint2, waypoint5 to waypoint4, waypoint0 to waypoint5, waypoint1 to waypoint5, waypoint5 to waypoint1, waypoint3 to waypoint0, waypoint0 to waypoint3, waypoint5 to waypoint6, waypoint4 to waypoint5, waypoint5 to waypoint0. Rover rover1 can traverse from waypoint3 to waypoint0, waypoint4 to waypoint2, waypoint0 to waypoint3, waypoint1 to waypoint6, waypoint6 to waypoint0, waypoint5 to waypoint0, waypoint0 to waypoint6, waypoint2 to waypoint0, waypoint2 to waypoint4, waypoint6 to waypoint1, waypoint0 to waypoint2, waypoint0 to waypoint5. Waypoint(s) are visible from waypoint5: waypoint3, waypoint6, waypoint1, waypoint2, waypoint0, and waypoint4. Waypoint(s) are visible from waypoint4: waypoint5, waypoint6, waypoint3, waypoint2, and waypoint1. Waypoint(s) are visible from waypoint2: waypoint1, waypoint0, waypoint4, waypoint3, and waypoint5. Waypoint(s) are visible from waypoint1: waypoint3, waypoint5, waypoint6, waypoint2, and waypoint4. Waypoint(s) are visible from waypoint3: waypoint4, waypoint5, waypoint6, waypoint2, waypoint1, and waypoint0. Waypoint(s) are visible from waypoint6: waypoint4, waypoint5, waypoint3, waypoint1, and waypoint0. Waypoint(s) are visible from waypoint0: waypoint3, waypoint5, waypoint6, and waypoint2. Objective objective1 is visible from waypoint5, waypoint2, waypoint0, and waypoint4. Objective objective0 is visible from waypoint0. Lander general is at waypoint waypoint3.  Currently, Rover rover0 is at waypoint4. Rover rover1 is at waypoint3. Rocks can be sampled at the following location(s): waypoint6, waypoint2, and waypoint4. Soil can be sampled at the following location(s): waypoint3, waypoint4, waypoint6, and waypoint1. Rovers rover1 and rover0 are available. Image objective0 was communicated in mode high_res. Rover rover0 has rock analyzed in waypoint waypoint5. Rover rover1 has rock analyzed in waypoint waypoint3. Rover rover1 has image objective0 in mode high_res. Rover rover0 has its camera camera2 calibrated. Store(s) store0 and store1 are full. The goal is to reach a state where the following facts hold: Image objective1 was communicated in mode low_res, Image objective1 was communicated in mode colour, Rock data was communicated from waypoint waypoint4;, Image objective0 was communicated in mode high_res, Rock data was communicated from waypoint waypoint3;, Rock data was communicated from waypoint waypoint5;, and Image objective1 was communicated in mode high_res.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? Rover rover1 has its camera camera0 calibrated",
+      "gold": "yes",
+      "source_id": "6552383347815092369",
+      "split": "test"
+    },
+    {
+      "id": "jug_11",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 13, 6 and 12 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 3 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          13,
+          6,
+          12
+        ],
+        "target": 3,
+        "min_moves": 10
+      },
+      "seed": 20262243,
+      "difficulty": 10
+    },
+    {
+      "id": "jug_04",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 5, 4 and 9 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 7 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          5,
+          4,
+          9
+        ],
+        "target": 7,
+        "min_moves": 7
+      },
+      "seed": 20261520,
+      "difficulty": 6
+    },
+    {
+      "id": "jug_03",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 15, 11 and 13 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 14 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          15,
+          11,
+          13
+        ],
+        "target": 14,
+        "min_moves": 12
+      },
+      "seed": 20261422,
+      "difficulty": 12
+    },
+    {
+      "id": "areach_2566074982906870688",
+      "group": "acp",
+      "task": "areach",
+      "kind": "bool",
+      "question": "There are several cities, each containing several locations, some of which are airports. There are also trucks, which can drive within a single city, and airplanes, which can fly between airports. The goal is to get some packages from various locations to various new locations. There are 2 trucks and 1 airplane, as well as 4 packages. There are 6 locations across 2 cities. The locations are in cities as follows: l0-2, l0-1, and l0-0 are in c0; l1-2, l1-0, and l1-1 are in c1. Currently, p3 is at l0-2, t0 and p2 are at l0-1, a0 is at l1-0, t1 is at l1-2, p0 and p1 are in t0.\n\nIs it possible to transition to a state where the action \"fly the airplane l1-1 from the airport p3 to the airport l1-2\" can be applied?",
+      "gold": "no",
+      "source_id": "2566074982906870688",
+      "split": "test"
+    },
+    {
+      "id": "jug_02",
+      "group": "jugs",
+      "task": "jugs",
+      "kind": "jugs",
+      "question": "Three jugs A, B and C have capacities of 9, 4 and 13 litres, respectively. All start empty. You have an unlimited water supply and a drain. A move fills one jug completely, empties one jug completely, or pours from one jug to a different jug until the source is empty or the destination is full. Find any sequence of moves that ends with exactly 2 litres in at least one jug. You do not need to minimize the number of moves.",
+      "gold": {
+        "jug_capacities": [
+          9,
+          4,
+          13
+        ],
+        "target": 2,
+        "min_moves": 10
+      },
+      "seed": 20261321,
+      "difficulty": 10
+    },
+    {
+      "id": "reach_-3007841307099444791",
+      "group": "acp",
+      "task": "reach",
+      "kind": "bool",
+      "question": "There are several cities, each containing several locations, some of which are airports. There are also trucks, which can drive within a single city, and airplanes, which can fly between airports. The goal is to get some packages from various locations to various new locations. There are 5 trucks and 1 airplane, as well as 4 packages. There are 50 locations across 5 cities. The locations are in cities as follows: l1-6, l1-8, l1-2, l1-1, l1-7, l1-3, l1-0, l1-9, l1-4, and l1-5 are in c1; l3-3, l3-8, l3-6, l3-2, l3-0, l3-7, l3-1, l3-4, l3-9, and l3-5 are in c3; l2-5, l2-0, l2-4, l2-3, l2-7, l2-6, l2-8, l2-9, l2-1, and l2-2 are in c2; l4-3, l4-9, l4-4, l4-6, l4-2, l4-1, l4-7, l4-0, l4-5, and l4-8 are in c4; l0-4, l0-3, l0-8, l0-6, l0-0, l0-9, l0-5, l0-2, l0-1, and l0-7 are in c0. Currently, p2 and t3 are at l3-0, a0 is at l1-0, t4 is at l4-0, t0 is at l0-2, t1 is at l1-1, p1 is at l1-8, t2 is at l2-4, p0 and p3 are in t2.\n\nIs it possible to transition to a state where the following holds: p3 is at l2-4 and p3 is in t3?",
+      "gold": "no",
+      "source_id": "-3007841307099444791",
+      "split": "test"
+    },
+    {
+      "id": "land_5174141819573240570",
+      "group": "acp",
+      "task": "land",
+      "kind": "bool",
+      "question": "This is a depot domain, a combination of blocks and logistics. In this domain, trucks can transport crates, the crates can be stacked onto pallets using hoists. There are 2 crates, 2 distributors, 2 trucks, 9 pallets, 7 depots, 9 hoists, numbered consecutively. Currently, pallet1, pallet2, pallet7, pallet5, crate1, pallet4, pallet6, pallet8, and pallet0 are clear; hoist3, hoist1, hoist5, hoist4, hoist2, hoist7, hoist0, and hoist6 are available; hoist5 is at depot5, pallet4 is at depot4, pallet6 is at depot6, hoist4 is at depot4, hoist2 is at depot2, pallet0 is at depot0, hoist8 is at distributor1, hoist7 is at distributor0, pallet1 is at depot1, pallet2 is at depot2, pallet8 is at distributor1, truck1 is at depot3, hoist0 is at depot0, pallet3 is at depot3, pallet5 is at depot5, pallet7 is at distributor0, hoist6 is at depot6, truck0 is at depot6, hoist1 is at depot1, crate1 is at depot3, and hoist3 is at depot3; crate1 is on pallet3; hoist8 is lifting crate0. The goal is to reach a state where the following facts hold: crate1 is on pallet3 and crate0 is on pallet8.\n\nIs the following fact a landmark (must hold at some point along any plan) for the current state? crate0 is on pallet8",
+      "gold": "yes",
+      "source_id": "5174141819573240570",
+      "split": "test"
+    }
+  ],
+  "plan": [
+    [
+      "areach_-4561319760216957932",
+      "A"
+    ],
+    [
+      "areach_-4561319760216957932",
+      "B"
+    ],
+    [
+      "areach_-4561319760216957932",
+      "C"
+    ],
+    [
+      "jug_14",
+      "B"
+    ],
+    [
+      "jug_14",
+      "C"
+    ],
+    [
+      "jug_14",
+      "A"
+    ],
+    [
+      "jug_09",
+      "C"
+    ],
+    [
+      "jug_09",
+      "A"
+    ],
+    [
+      "jug_09",
+      "B"
+    ],
+    [
+      "areach_-7164236778301594118",
+      "A"
+    ],
+    [
+      "areach_-7164236778301594118",
+      "C"
+    ],
+    [
+      "areach_-7164236778301594118",
+      "B"
+    ],
+    [
+      "areach_1960596875631641725",
+      "C"
+    ],
+    [
+      "areach_1960596875631641725",
+      "B"
+    ],
+    [
+      "areach_1960596875631641725",
+      "A"
+    ],
+    [
+      "reach_6820260920843194592",
+      "B"
+    ],
+    [
+      "reach_6820260920843194592",
+      "A"
+    ],
+    [
+      "reach_6820260920843194592",
+      "C"
+    ],
+    [
+      "un_46_unpuzzle",
+      "A"
+    ],
+    [
+      "un_46_unpuzzle",
+      "B"
+    ],
+    [
+      "un_46_unpuzzle",
+      "C"
+    ],
+    [
+      "jug_10",
+      "B"
+    ],
+    [
+      "jug_10",
+      "C"
+    ],
+    [
+      "jug_10",
+      "A"
+    ],
+    [
+      "land_-8173230092299897472",
+      "C"
+    ],
+    [
+      "land_-8173230092299897472",
+      "A"
+    ],
+    [
+      "land_-8173230092299897472",
+      "B"
+    ],
+    [
+      "land_-6177815315037371298",
+      "A"
+    ],
+    [
+      "land_-6177815315037371298",
+      "C"
+    ],
+    [
+      "land_-6177815315037371298",
+      "B"
+    ],
+    [
+      "un_24_shifted_unpuzzle",
+      "C"
+    ],
+    [
+      "un_24_shifted_unpuzzle",
+      "B"
+    ],
+    [
+      "un_24_shifted_unpuzzle",
+      "A"
+    ],
+    [
+      "reach_-3240788156726209860",
+      "B"
+    ],
+    [
+      "reach_-3240788156726209860",
+      "A"
+    ],
+    [
+      "reach_-3240788156726209860",
+      "C"
+    ],
+    [
+      "land_-306709117252800840",
+      "A"
+    ],
+    [
+      "land_-306709117252800840",
+      "B"
+    ],
+    [
+      "land_-306709117252800840",
+      "C"
+    ],
+    [
+      "land_4991027463510983589",
+      "B"
+    ],
+    [
+      "land_4991027463510983589",
+      "C"
+    ],
+    [
+      "land_4991027463510983589",
+      "A"
+    ],
+    [
+      "land_6667684931946719687",
+      "C"
+    ],
+    [
+      "land_6667684931946719687",
+      "A"
+    ],
+    [
+      "land_6667684931946719687",
+      "B"
+    ],
+    [
+      "un_24_unpuzzle",
+      "A"
+    ],
+    [
+      "un_24_unpuzzle",
+      "C"
+    ],
+    [
+      "un_24_unpuzzle",
+      "B"
+    ],
+    [
+      "areach_-1502113976886974126",
+      "C"
+    ],
+    [
+      "areach_-1502113976886974126",
+      "B"
+    ],
+    [
+      "areach_-1502113976886974126",
+      "A"
+    ],
+    [
+      "un_46_original",
+      "B"
+    ],
+    [
+      "un_46_original",
+      "A"
+    ],
+    [
+      "un_46_original",
+      "C"
+    ],
+    [
+      "jug_13",
+      "A"
+    ],
+    [
+      "jug_13",
+      "B"
+    ],
+    [
+      "jug_13",
+      "C"
+    ],
+    [
+      "un_0_unpuzzle",
+      "B"
+    ],
+    [
+      "un_0_unpuzzle",
+      "C"
+    ],
+    [
+      "un_0_unpuzzle",
+      "A"
+    ],
+    [
+      "areach_-1111435978795325206",
+      "C"
+    ],
+    [
+      "areach_-1111435978795325206",
+      "A"
+    ],
+    [
+      "areach_-1111435978795325206",
+      "B"
+    ],
+    [
+      "un_0_shifted_unpuzzle",
+      "A"
+    ],
+    [
+      "un_0_shifted_unpuzzle",
+      "C"
+    ],
+    [
+      "un_0_shifted_unpuzzle",
+      "B"
+    ],
+    [
+      "un_14_unpuzzle",
+      "C"
+    ],
+    [
+      "un_14_unpuzzle",
+      "B"
+    ],
+    [
+      "un_14_unpuzzle",
+      "A"
+    ],
+    [
+      "jug_08",
+      "B"
+    ],
+    [
+      "jug_08",
+      "A"
+    ],
+    [
+      "jug_08",
+      "C"
+    ],
+    [
+      "jug_12",
+      "A"
+    ],
+    [
+      "jug_12",
+      "B"
+    ],
+    [
+      "jug_12",
+      "C"
+    ],
+    [
+      "un_46_shifted_unpuzzle",
+      "B"
+    ],
+    [
+      "un_46_shifted_unpuzzle",
+      "C"
+    ],
+    [
+      "un_46_shifted_unpuzzle",
+      "A"
+    ],
+    [
+      "reach_-1048307014425651264",
+      "C"
+    ],
+    [
+      "reach_-1048307014425651264",
+      "A"
+    ],
+    [
+      "reach_-1048307014425651264",
+      "B"
+    ],
+    [
+      "jug_15",
+      "A"
+    ],
+    [
+      "jug_15",
+      "C"
+    ],
+    [
+      "jug_15",
+      "B"
+    ],
+    [
+      "un_14_shifted_unpuzzle",
+      "C"
+    ],
+    [
+      "un_14_shifted_unpuzzle",
+      "B"
+    ],
+    [
+      "un_14_shifted_unpuzzle",
+      "A"
+    ],
+    [
+      "jug_07",
+      "B"
+    ],
+    [
+      "jug_07",
+      "A"
+    ],
+    [
+      "jug_07",
+      "C"
+    ],
+    [
+      "land_-7132194892185575922",
+      "A"
+    ],
+    [
+      "land_-7132194892185575922",
+      "B"
+    ],
+    [
+      "land_-7132194892185575922",
+      "C"
+    ],
+    [
+      "un_18_unpuzzle",
+      "B"
+    ],
+    [
+      "un_18_unpuzzle",
+      "C"
+    ],
+    [
+      "un_18_unpuzzle",
+      "A"
+    ],
+    [
+      "land_7526694284247197983",
+      "C"
+    ],
+    [
+      "land_7526694284247197983",
+      "A"
+    ],
+    [
+      "land_7526694284247197983",
+      "B"
+    ],
+    [
+      "reach_4724179342319617331",
+      "A"
+    ],
+    [
+      "reach_4724179342319617331",
+      "C"
+    ],
+    [
+      "reach_4724179342319617331",
+      "B"
+    ],
+    [
+      "jug_01",
+      "C"
+    ],
+    [
+      "jug_01",
+      "B"
+    ],
+    [
+      "jug_01",
+      "A"
+    ],
+    [
+      "land_8271286163224714230",
+      "B"
+    ],
+    [
+      "land_8271286163224714230",
+      "A"
+    ],
+    [
+      "land_8271286163224714230",
+      "C"
+    ],
+    [
+      "un_24_original",
+      "A"
+    ],
+    [
+      "un_24_original",
+      "B"
+    ],
+    [
+      "un_24_original",
+      "C"
+    ],
+    [
+      "reach_8455360622799739225",
+      "B"
+    ],
+    [
+      "reach_8455360622799739225",
+      "C"
+    ],
+    [
+      "reach_8455360622799739225",
+      "A"
+    ],
+    [
+      "un_0_original",
+      "C"
+    ],
+    [
+      "un_0_original",
+      "A"
+    ],
+    [
+      "un_0_original",
+      "B"
+    ],
+    [
+      "areach_-8042048943001215427",
+      "A"
+    ],
+    [
+      "areach_-8042048943001215427",
+      "C"
+    ],
+    [
+      "areach_-8042048943001215427",
+      "B"
+    ],
+    [
+      "reach_4376933373471435824",
+      "C"
+    ],
+    [
+      "reach_4376933373471435824",
+      "B"
+    ],
+    [
+      "reach_4376933373471435824",
+      "A"
+    ],
+    [
+      "areach_-7341678854950350349",
+      "B"
+    ],
+    [
+      "areach_-7341678854950350349",
+      "A"
+    ],
+    [
+      "areach_-7341678854950350349",
+      "C"
+    ],
+    [
+      "un_18_original",
+      "A"
+    ],
+    [
+      "un_18_original",
+      "B"
+    ],
+    [
+      "un_18_original",
+      "C"
+    ],
+    [
+      "reach_8667516452484671595",
+      "B"
+    ],
+    [
+      "reach_8667516452484671595",
+      "C"
+    ],
+    [
+      "reach_8667516452484671595",
+      "A"
+    ],
+    [
+      "areach_3276849274604368659",
+      "C"
+    ],
+    [
+      "areach_3276849274604368659",
+      "A"
+    ],
+    [
+      "areach_3276849274604368659",
+      "B"
+    ],
+    [
+      "jug_06",
+      "A"
+    ],
+    [
+      "jug_06",
+      "C"
+    ],
+    [
+      "jug_06",
+      "B"
+    ],
+    [
+      "reach_488906920822912350",
+      "C"
+    ],
+    [
+      "reach_488906920822912350",
+      "B"
+    ],
+    [
+      "reach_488906920822912350",
+      "A"
+    ],
+    [
+      "areach_-395911225839478783",
+      "B"
+    ],
+    [
+      "areach_-395911225839478783",
+      "A"
+    ],
+    [
+      "areach_-395911225839478783",
+      "C"
+    ],
+    [
+      "un_14_original",
+      "A"
+    ],
+    [
+      "un_14_original",
+      "B"
+    ],
+    [
+      "un_14_original",
+      "C"
+    ],
+    [
+      "reach_227479060233047288",
+      "B"
+    ],
+    [
+      "reach_227479060233047288",
+      "C"
+    ],
+    [
+      "reach_227479060233047288",
+      "A"
+    ],
+    [
+      "un_18_shifted_unpuzzle",
+      "C"
+    ],
+    [
+      "un_18_shifted_unpuzzle",
+      "A"
+    ],
+    [
+      "un_18_shifted_unpuzzle",
+      "B"
+    ],
+    [
+      "jug_05",
+      "A"
+    ],
+    [
+      "jug_05",
+      "C"
+    ],
+    [
+      "jug_05",
+      "B"
+    ],
+    [
+      "land_6552383347815092369",
+      "C"
+    ],
+    [
+      "land_6552383347815092369",
+      "B"
+    ],
+    [
+      "land_6552383347815092369",
+      "A"
+    ],
+    [
+      "jug_11",
+      "B"
+    ],
+    [
+      "jug_11",
+      "A"
+    ],
+    [
+      "jug_11",
+      "C"
+    ],
+    [
+      "jug_04",
+      "A"
+    ],
+    [
+      "jug_04",
+      "B"
+    ],
+    [
+      "jug_04",
+      "C"
+    ],
+    [
+      "jug_03",
+      "B"
+    ],
+    [
+      "jug_03",
+      "C"
+    ],
+    [
+      "jug_03",
+      "A"
+    ],
+    [
+      "areach_2566074982906870688",
+      "C"
+    ],
+    [
+      "areach_2566074982906870688",
+      "A"
+    ],
+    [
+      "areach_2566074982906870688",
+      "B"
+    ],
+    [
+      "jug_02",
+      "A"
+    ],
+    [
+      "jug_02",
+      "C"
+    ],
+    [
+      "jug_02",
+      "B"
+    ],
+    [
+      "reach_-3007841307099444791",
+      "C"
+    ],
+    [
+      "reach_-3007841307099444791",
+      "B"
+    ],
+    [
+      "reach_-3007841307099444791",
+      "A"
+    ],
+    [
+      "land_5174141819573240570",
+      "B"
+    ],
+    [
+      "land_5174141819573240570",
+      "A"
+    ],
+    [
+      "land_5174141819573240570",
+      "C"
+    ]
+  ],
+  "prompts_sha256": {
+    "areach_-4561319760216957932": {
+      "A": "0dba980195a04f216b7065bc7b189907a57b8f40b5ca9d1fc2421688ffa953b2",
+      "B": "0478d830074a1336b594d800a4916aac2121335981a428b48494e979a41db3f3",
+      "C": "f55c13fa0bef5848a4a356791538e8c9a72d0ea74be5c371a1d51eca67da3def"
+    },
+    "jug_14": {
+      "A": "65ea8076d4e19d9921efaa20e3d75f94fa453bf87a53380d704bf040421a1b6a",
+      "B": "0bf9fd9e8fc8a47f31ff607ebb4fb0e4155aa57cab708d031cf511ea973bfc24",
+      "C": "6b53b4573e3220dc96c5188905602be888561179b4a70ecf00ab936673926d4f"
+    },
+    "jug_09": {
+      "A": "5676e2ffd48e0418e1806efd583b6a55f8beb7439088f2d344bbe26131dd0d43",
+      "B": "0baba442fe8155a0e7377f27ce067e9c9fa83945cbaa76f11e50158b596371bf",
+      "C": "331899f80f186daf3619574fd02897522be624c454e83ed2b9698932dcc5ebea"
+    },
+    "areach_-7164236778301594118": {
+      "A": "910f1c475033970bb2441483c78563b463ccfa48bfed8bb6f09e07d1d7ca42df",
+      "B": "dfcffbc6e0a87f4d68ba3e09933edda4d57593b4c55fec9614a22280adf3243a",
+      "C": "9eae4135bf37cf38d571a7086cae39b8311ee4835aa9b2e4ce09e59f34e145ad"
+    },
+    "areach_1960596875631641725": {
+      "A": "a30d2997c9735bd03b7af47b88a42185ef570e406c01b264f7494682ac0baa82",
+      "B": "94c8560fcfba344e690fafcc256c11340b716a3f15d822c323364a2c2cee8c62",
+      "C": "04d800fcc38911646e40dc3cf742647124bff7630fd8bd0d01c440ad26ef6fc8"
+    },
+    "reach_6820260920843194592": {
+      "A": "b79bed952ba30f1ed94216766dd09154bcc448f723de2e75f37f65995946acda",
+      "B": "db11d68ffeebdc97f6115c69151fb61859fe0dc23d5a09e67e9e612d13713591",
+      "C": "901148eb350520c99924321a41dc27466857cbd2801dd859b7f6b92c7845d36e"
+    },
+    "un_46_unpuzzle": {
+      "A": "4570adffcc7733f0eb09b7113668cfda963512814ae354f705e0bc39e8bfc277",
+      "B": "252287c27b65bcad5b70644e0b9d0943ff4e69d416e8aa6f6e61db91ea8d3a7d",
+      "C": "41fa842838d48192cfa0a8b28d2e1d31165cc29da63f34152169d868dca6fcb1"
+    },
+    "jug_10": {
+      "A": "a8bb9c39348947fc7ee981af529e7b11bba8a957544eaffcc182d2646a33cee2",
+      "B": "4561f86b504fd8c9216e8d33aac852215a40c93d904b486dc19ff0e2b1360315",
+      "C": "903cf5b07fe99d6857f41fe675142440ccb8fdf69f491bce291d1b22cd4454e0"
+    },
+    "land_-8173230092299897472": {
+      "A": "ba60b553a680b88de6a0bc74440149914fdecea4b885d994932d5dd02e6edc26",
+      "B": "1837afbcdb8e3015bd322ac1764fe862bab9379714c25ce635e5fda0e043c1d8",
+      "C": "9985316655225ae53a074ddcafbda46282db3a30b111a1197dfc092d92c7635e"
+    },
+    "land_-6177815315037371298": {
+      "A": "7a5c7f2ee57da3ec11f6605a91e7e7239a30fe33aa511babf498012518b23dbe",
+      "B": "cd6e384bdefcfbb13e92f65f71c5967d8729dd5eec88d71ce2b134fcdecd5752",
+      "C": "8155f5129aac0afff1bf3535253e92ed42782a4c76168c47941275c1c5190728"
+    },
+    "un_24_shifted_unpuzzle": {
+      "A": "7da1b8aec42efd0ba226c6374dcf966dd36ba47eb4d97ee4589cb06c3c56d095",
+      "B": "c77cba1b5de23b20985218d0a958374678857dec6d9de336db8eb6752bcdccca",
+      "C": "5214a564ed95b1adbf2f5c5a1d84a1a39c64d1630bd7f09f6aae79515a09e6ad"
+    },
+    "reach_-3240788156726209860": {
+      "A": "a7c098fe77e635cc7498f7c645c2242e6855333377f5570ffc9a8bca3b041307",
+      "B": "280239f50a38c732c5f27e83b03763a1ff0b723992c7badffadd206ad40434e7",
+      "C": "dfcd78623dffbd032a1cd8bd91ab68919ab4952903156cc8d77a86007eb31b50"
+    },
+    "land_-306709117252800840": {
+      "A": "6eb83a173fc394f10f9566ccb8f50bf11acb6d3e463ec0e445483f0bd06d3c0b",
+      "B": "0549ca306a38838a56ba6ebcca11bcd5e6e9b462c852feca7c139dd583baf0b2",
+      "C": "3afacca7146b7dfb3cc6997bba9a90c1505e07038fc93ecfdc727c469c743ed9"
+    },
+    "land_4991027463510983589": {
+      "A": "62d189790f15b3b64a1dc9238215038ac7238dcb3df7b3b484e51b987a4820a8",
+      "B": "7d29c991bcfe8a11a399c26a23a397e20291a376370811f36e314265b57abbab",
+      "C": "e4e8387ccb8b48ebb29d094bcbc153a85e131b3c4b36be1c9deb0cc6bc5c8204"
+    },
+    "land_6667684931946719687": {
+      "A": "2fe608f0c034090a1e5be6bb4afd14261d8653de40f4ef8cf90932f3007ac74c",
+      "B": "b48036281281dda46c6ec03b26712fc9029539a3ce79ff19f6c03f08257fe7ca",
+      "C": "31455a8a1641a916dc822817d7043b4107fb91f1eb125a710680ac09c50599f9"
+    },
+    "un_24_unpuzzle": {
+      "A": "ded5110bd8510dc11f85ff01f8d7ac3194cfbdc75dde4a29bec251df969be374",
+      "B": "29a58279f577e149a6c1bcfcc4e4bd7a30954bcd1abd2b78cc7a71577d6cb255",
+      "C": "7874d75637efcc2bfc03645f8e97eae52daf61dce962358a3c6a0937b09ceac5"
+    },
+    "areach_-1502113976886974126": {
+      "A": "08924fb18055f51166b981bdccc971d0235c122511b2c18fcc1049e0f32fa89b",
+      "B": "171d4bc45905add33202baf1dcb78ca0e6e5c12a401b5ada6835cafc94258780",
+      "C": "7a53d59250a6e635dcd67983c325b156de0fd3ece6b3c4eff21f2867ce692422"
+    },
+    "un_46_original": {
+      "A": "5075e570dbd9bde7129000501cc047191201a6011ecb34dbd6bec003f0855e98",
+      "B": "b17f952dddc2d9bbbfc1e61af7c8a26295d6f8d86f9753b6c533599dd8ac8074",
+      "C": "2bfc36bd976fd27923331082642892198108e8ff3a4514cabd98d2a390fa0e23"
+    },
+    "jug_13": {
+      "A": "6812f41e0d13b632c937d501c284e8bdfbe1dc3713032c1d56fbf10a8efc8c05",
+      "B": "5379fafcdc4805f83645ac7899749b89f7418f6e78f85ca91d930a8740e7083d",
+      "C": "307472d3e8172a79e84939cc8b5fbe931a66a7e5892a9878360ca8d629c151f4"
+    },
+    "un_0_unpuzzle": {
+      "A": "f30caca5bc480754b0b959232a1ece415fa8ae28716c1fc35286dc0f7775569d",
+      "B": "bafb26f9e73b80fd2212c19d62370c97b2eed747925a6fdee0e8a80e2d4ae9ee",
+      "C": "9f6f712d47f9f88d86711ec40fd289ef1d9784ec3e169247112d231d0d2bbe39"
+    },
+    "areach_-1111435978795325206": {
+      "A": "ef5b47df1d1893e64bdbfdae775aa062b6a0c9a6c681b4cd10c4c823199ddba3",
+      "B": "7e4b0326a015379e097fba10d2220e20caa478c174006db31cb63e648ddc3761",
+      "C": "952c2a0ac1e730d09fb1cffea496c14956c9659dd39e1460b864e74db0b40c27"
+    },
+    "un_0_shifted_unpuzzle": {
+      "A": "efdbbbca740553b615d1bafff1bf40ca2ae19005e03d35eac2980e50be5ebe20",
+      "B": "7e1b530558df9cb6b05dd08226e4184adb627327c62a8b90ae8eaa9fad56274a",
+      "C": "fed2812a0e3d9a8ac4d9f1cf10393d3272df68daa386a2ec09b5b2eb72ba07c6"
+    },
+    "un_14_unpuzzle": {
+      "A": "39949fb3eb653f834d926c2b29ca59ac4f44ca676053a8606af1ab082b75eea2",
+      "B": "c4ab6f21a5d45c33e8ab88e6c0df95704e897c2f7af8597ad00826547a5c914e",
+      "C": "a8e154fe34a00c039f251e68b032df292efdbc48aa89764223ac6580b9970a55"
+    },
+    "jug_08": {
+      "A": "e838ce209281ab05f8f80c375cd18c3c1890efeb524767baed6d548b085321c5",
+      "B": "753e81b6542e90b9f7afaa704cae9ebc0a9a7fec2d9b3a8c9d7a252074dab645",
+      "C": "7a88b500fedb1c53ec2eee101d56c0b451f0b358828b6a43ba21369b3946b0e3"
+    },
+    "jug_12": {
+      "A": "9942289b9278669aa46d5d6e7be3d6b88a613a577e92f2d53cff476942eb50b1",
+      "B": "fc22a6bf06ea25fd089bda23e322943ec7644babe2d1cadc336c2f0942295398",
+      "C": "28f456a85ecca8ad25c6809cea237dff5b992d63bacfc8456b4b29e386c90c10"
+    },
+    "un_46_shifted_unpuzzle": {
+      "A": "fa73f3eade7b55f59edff29de73d621d6f81c747e606bd0c6c064eb1e5053831",
+      "B": "c8d1196843d54520e8e07faedfcfe32fd15e91d7d6a9fe686f70029d04ab72e5",
+      "C": "f633a74a12e9332695eb59cf3bd85f346f1cb75f25263b70caff7a877f692ab7"
+    },
+    "reach_-1048307014425651264": {
+      "A": "296b1d5aa479e1c4dffd1624db8db584500089ed3de8f5231c2321fd970c58db",
+      "B": "c01ea4a418c335ab343db9b4cacc519d5c35e87db4621a89bccac9684842ca09",
+      "C": "29b5945d43cf4da338ce6b05bf7a9df83c4dd58fe602ed27b54da73bee9ed987"
+    },
+    "jug_15": {
+      "A": "179746aae54806a83bcede33f8107712586458d475681fd41209287c5c661782",
+      "B": "a02b51e03228fba8e5f62130363d54104a5ab91b72e5be16bdcb4df1f0817346",
+      "C": "c90fbe23199f40aa2f18ecfccbaa13634f487ad73db81367263f117555b0a651"
+    },
+    "un_14_shifted_unpuzzle": {
+      "A": "052bd3444df61fbf622bc769b72845ae84bdeef998cad1ad76f452a3d4d344de",
+      "B": "677e802b0388a1777bca40e16763dec934bde0c58cc819861bd969659b33e6cb",
+      "C": "24ad1d4d3146eae3e659e76bca1cbfa704cc727b210f8137dbf57c9688b05bf9"
+    },
+    "jug_07": {
+      "A": "34bb68f20e1964a50e22561e14090f8f5916131fabf3f66b9d10bfbfaa726eb4",
+      "B": "36a259059cbf8788996001a4ceb19b342aac2e10075f77a6c98b860ddde0f45b",
+      "C": "e84b935b82603e9bcd24bcca61981cb82e7615868ecedc5341d59622e544a874"
+    },
+    "land_-7132194892185575922": {
+      "A": "164080b67cd8ed65e6e4fd6ff246eacb87bde30309b6c93ca2145538559612e2",
+      "B": "7406a953b562b9b15792780968f0e2d9a7b4bec1af0d1ad89a60c27c0783642c",
+      "C": "c4a11196bd2fcdba48b45b28007be37cb513020f111d169f0cf22f3674c65577"
+    },
+    "un_18_unpuzzle": {
+      "A": "e53893ab8d77d75a66c264767661e4f6fb84df32341ce3f63c76489e5e705605",
+      "B": "7c4e1a97b90a46eee7ab3589d8c96862fed911bb55439538326e9fb8c9a9e1e2",
+      "C": "a241188257cd6642b74a36150211441c7a07d45c20a959bbe601dc43dc7569e1"
+    },
+    "land_7526694284247197983": {
+      "A": "f87ed8713bc9e6e9e7a7a6994b3a0914229031f12cc6192f5d9204139ee65266",
+      "B": "582ca5a0d85c25409c088ca83a6ec34d9a6ea81f0877064f4938d50c8496cc38",
+      "C": "569658ba297abb49907a6c1a050044b38834467f004764b09c1e4e5f8d26e6ae"
+    },
+    "reach_4724179342319617331": {
+      "A": "1c3e4a4e8483970b839e6e8e62463abddaa89bef2b268df8e9bc5b9e6cb53aab",
+      "B": "c09d5df75c88429fe8d8d0d3b70fd05241ba6e1088947dd6be09f4c46e52b212",
+      "C": "da1d65bd8aad6ecc1bfdd20267c4ec1ba45d76d749dda8ee40c309bbf734db46"
+    },
+    "jug_01": {
+      "A": "2b9549c3aac10a933b9c7d75da81b3456cec39fcc28b6279ec59c425d48b6848",
+      "B": "8f7c7147d64b2a44e9a78a7d4518e2184db5b6aab518a08ea688d3e085d30acc",
+      "C": "b6800607f4635779de03a590cfac3e9b264f886cdef2dbb3c6f67e4ed07c1208"
+    },
+    "land_8271286163224714230": {
+      "A": "1ec5e1f8db3b28f70d2d1d522b900e5ce0e3fd88d9cb85ea8667e99ef481dcfb",
+      "B": "06fadb216f58db871a5f8a5d0b42d4a7f012c586e189af84e9e7e7f5309fba76",
+      "C": "e9f86b6d752ad5398037969b1dc9a2c1743ea6deaf8bd3ecccfb330003a5412a"
+    },
+    "un_24_original": {
+      "A": "578a873324eadb786b644df02dd579a878c4ee90dbddc6778341f865d4e375e6",
+      "B": "7a79266ce8ff145f3e7f28ed738d200e2f797afefe21722dd86515faf3e4ec66",
+      "C": "f63142994ebad4d43505f0718a8b801a31f4e33b199588b77ef8aefb3da90d62"
+    },
+    "reach_8455360622799739225": {
+      "A": "23092dbbdcb20ac4f481ac2fb64852d2150ea9b771ee602460cc4377ba9d4747",
+      "B": "fc998d619ea7b0025ea94cfdc9a78d95079580f0e2e62deb0248115c935ce0bb",
+      "C": "e43e22f4a5501efc3dbffb6ea08d1f34b01fbefaceef67e6a587555499d4e607"
+    },
+    "un_0_original": {
+      "A": "e51dcbf3d255d2f7d8d3713972f3e8ff82b258c0747fe79cc9618b3c8204b752",
+      "B": "446d94c29f5f9b641c1191260d32b6d45a34743905cbd06d4e0b2c0e150ee75e",
+      "C": "81c13ffbce9eb86499174867f34194f706c3635157cb3163111ba0f98aa2efe6"
+    },
+    "areach_-8042048943001215427": {
+      "A": "218c0fea7a08d879ee3b0a3fa48b3f1807f5aa1d5d462c6c0a89ba50ccbf27ca",
+      "B": "63a520f06ee5fb2894bca35ebf833fcca6814a93a7c910c40fb95ccf80203317",
+      "C": "f4d139f714e990103b042e49e77b51fd7ee935a98420b1aa083e07bf1896efa5"
+    },
+    "reach_4376933373471435824": {
+      "A": "98dc73fdba68a135506ad45cf329cb615d70122b0e20563f6693bbf2efa659c9",
+      "B": "dda519f69314285903b9a48f4946c1e434b6681d2ce7895a4d0f74cabb8dc27a",
+      "C": "9b60a043805cef85c01431f129bdd921723ed3303e43102a1c4ee0b208d97b4c"
+    },
+    "areach_-7341678854950350349": {
+      "A": "5481fe244c8ef4811fb0a9499ba11484f596aecf905a2b48929e795480079146",
+      "B": "47d0add424a7e6d2c68586c276cd3a11f237a237fc0002f5f7bc0acd02584f71",
+      "C": "bb37b7894f06f6840e5da608a900e5407f3ddda7bfd0918557f8ba7a3cd79ebb"
+    },
+    "un_18_original": {
+      "A": "600ca738ded1179f404d882c7464459d6457b65cfe6d96fb095117c9ce993a7f",
+      "B": "28fba6aa4fc4632933254934f86b70755555bea16b9fa474c6bbe9de878c0b93",
+      "C": "8c2e086a4f4eda396a174dface1e67a3c074f76993b33e22ec1ba8ee96057ec5"
+    },
+    "reach_8667516452484671595": {
+      "A": "2f9a02abefa76070e7e42757dd71135d2529130d95c2ed1b91f998b1b2a1831c",
+      "B": "5b7289b415fddd0901075b75ff51efa924e6a161f0f00216f95a3bccee443f52",
+      "C": "037f60d0d72760faf6f01d77b87700c0e8864b722f4e048725d175daff70344b"
+    },
+    "areach_3276849274604368659": {
+      "A": "5b269873822f998bbc220bcc00ca9eaed8c0ff9cd08e72c1f5f3be55c30da894",
+      "B": "7af1f2bc613f011af5f8f30709cae4bd2111cfec92ae6cd1a4d0b8fc49d1210c",
+      "C": "bedcc032e5efc1a6b4aaf2dbe2ca53fef6e39d3be8b2d2a4543b561cd7f56c1a"
+    },
+    "jug_06": {
+      "A": "885784590887db1d32364642208808547f125c300a2b7b93c5047850cb063217",
+      "B": "8c9497b1e75be2846b0c87e5ff7daf4a8a69a4ce197d8450078b5d9b06c57770",
+      "C": "af0ca7ae0791f4fdac6bf3a350b5475b9b1219ad1c1e0d019c8d7c5bf388389d"
+    },
+    "reach_488906920822912350": {
+      "A": "370f64105db6198c6ab37e7850f8cbb91117a486aa38aa0b3a79c2eca585e30e",
+      "B": "619357d78c30be96b31a282fce4b0727c8eb88dafd30d246dbb594f5219b0850",
+      "C": "aa4d6e00f60f9a05b9143e91bf9888e0cbcc3240c4d33b44e4eb8a08702e4902"
+    },
+    "areach_-395911225839478783": {
+      "A": "dadf4422360ad277eb893776780f4d0fa7ef2c64ec294367035e16f3855a87e2",
+      "B": "7589e2b4937f56740628a07b138d294971772e22a5414bc95c271d43f077d8ae",
+      "C": "ea8a6641aafe58833c21ad1bd9cd14274b6bd07c131b865929720ab5970d1e2d"
+    },
+    "un_14_original": {
+      "A": "8c561a372d10d361b364c88beeed4105586dd4c101dd637af89b24e69728b8e9",
+      "B": "45fb66aba836748e86a01e0300527ff3de13fe96fb2cad0f818434b4c5322e16",
+      "C": "0c7f2efb37754beab2c89fcb5ebf2422b640148fab94735cbc33eb683f935322"
+    },
+    "reach_227479060233047288": {
+      "A": "352f8fd16cd6774a8cd9175c7d16fc017310566cf2d51e01afc3d3712e2606ab",
+      "B": "12a6cb3d7e057a3e24f501d6c4acc5e4d0ecedb3ed8f8fa66ae83bef9fcfe3ad",
+      "C": "b5ddb0e607364eb0d09d1eb4f45b2ecf70f595bc9ca6547b9cfee961faaef43e"
+    },
+    "un_18_shifted_unpuzzle": {
+      "A": "6c0fb5679467e780aa95887f53a56db96bcdd4dd2fb5ff3951c1cbb64c76ecb8",
+      "B": "dcfaba75509b01ca3a634608ab7426671832637c0bc197df9372e662c88612fb",
+      "C": "2b07e4928901f254caa183faba8a8e80b70fca57a6d20063bfa4461bd3bc24e9"
+    },
+    "jug_05": {
+      "A": "9e88a524664f53ca3f2cc9188db98ebf5f4ef33b87e3fae1fbe54ca5a116ccd4",
+      "B": "511fd4cc2faa19ed6eef4fc27978df6ab6352a78b022d3c159135d3da556c7d1",
+      "C": "fd7c9307613632d36c2c5738dccdc77f602e5a72384613bdb88a9d255e164ea3"
+    },
+    "land_6552383347815092369": {
+      "A": "6a48441634f3d706ece83cd7269bd4221d5e91581ce281ef085e19b9ba789223",
+      "B": "fa03042c2df1b2f18701c2d0e4d39ca5f9a017fe9169ee1e10103fb8a01ffa64",
+      "C": "7386c27fa1d6a845f400e26076bb150e5d208fcd0739c1dcf399bb4083eb1199"
+    },
+    "jug_11": {
+      "A": "a66bab25360e14bdad3968d542bfbbc83516c8269e8eeee278fd7c52a0cbe19b",
+      "B": "51e2ce84e51c4ec34dc12995a7c9841e1b5124f746ed252370506aec9ff1159b",
+      "C": "6b3626e28de5d3c0582dfc194a42d5bf8823802bd4a80cf5e7f11fc9739b3e46"
+    },
+    "jug_04": {
+      "A": "a8ae920e112874b422691732ecd58098d3b72adae3eea55310254f34208114bf",
+      "B": "df835df461a89103b28a03c9ebba53514696ba3f0288abf3af53aa81701aab3a",
+      "C": "754ee61f6f742462addde5570259d05264901724e6b2f07194cc056f997f04f6"
+    },
+    "jug_03": {
+      "A": "3ca8e20dbdbcf9cb6115e6549b970437adc35f124d0ab31d2e9fa0be29d8fbb3",
+      "B": "cdbdc0e715ae8107b33de8b5069a0567d4057f132d4954e0f288c4aa6f2c6d2d",
+      "C": "e2da0b94f09cd1efd2173a79f1e7dd0497c6538b9e16e17c38dcec7745673b67"
+    },
+    "areach_2566074982906870688": {
+      "A": "7ac365719afdaccd7dc6e3e3fe2a9e97194be5b3ea239111e0ede0494f983909",
+      "B": "526ab37c2e1497e37df8aa77ed846d24806c65341ec7f4639d7ade1f07bae378",
+      "C": "d6fa891e8d98e129f41c68432d5267694b4b1ce3171a833226d8b58204daf8a0"
+    },
+    "jug_02": {
+      "A": "2a8e8031e0468207f9b220b4ae91744575c13862da76542c6073343fa6f0d486",
+      "B": "37dd61a8f89c53c7ba9db55f7ccdb615dbc87558179801e2fe867040bc3d8dcd",
+      "C": "eb6e9323428feaba316d3d18c96eee516ebf6ab939fa9cbd370a3ea3267946d3"
+    },
+    "reach_-3007841307099444791": {
+      "A": "e7ff19933ab104a52e136229f52f58ed470f647ca91b9f98909a27330ed6491a",
+      "B": "aa2b6bd8f609cfd81e8730ffc0c8ae10adf532a26337cc38aa3dba39ac046a9d",
+      "C": "a51939db64a4d192f24d36e00361b5d5328cf39fc681db5edaebf48bcb5b50e5"
+    },
+    "land_5174141819573240570": {
+      "A": "f0b80f76e91302c99cedb83af62ca0d68bd6f45deac43c80a406606288408fd1",
+      "B": "f1b49784fb0f832872d35813857b59d17a4efe0e25f34f9e50e7b71847d1ba59",
+      "C": "cf176aa8c1342de2457e7abda10536c8146784bd5e4ab68f9fbd70184250f6a6"
+    },
+    "land_619848753361065374": {
+      "A": "47c7f7a7420b7e94a474e807015036678eb3d60d1bbc6fcd6dc8eb5128b0c9bb",
+      "B": "6571e2e76568dcb38c1e51a8ec260003e32b4bce23ad0095be9e722c338e7656",
+      "C": "487dae69f97c5a61910fef4229cac8788139b25df702317c26feff1f2aae52a6"
+    },
+    "dev_jug": {
+      "A": "916c8706cf915604b0fc4ec689260f02304358158dafa4005b8bd3a607e8a2b6",
+      "B": "0d4198bed92564f6df19a2d0d2cc7ce4f74d78d3200e4304e3258850f5e9f64a",
+      "C": "d23d4077ff9436eec0bbd3780f01f50ae2d75bf9b0de53a7d72a9b536ef8527b"
+    },
+    "un_4_original": {
+      "A": "ea1b63a521b28e2fd10785b3b480aeec9f9c8961c3ae938ce61075da7af038f8",
+      "B": "93d14f5cf5b0ec77cd79a2977877a60c8875bc40d2813fbb7566fb60d8f14ce6",
+      "C": "b15d8557eec789b7b96588d2d7d5326ab3ba12a75c0725d63ccc9d840836e2b1"
+    }
+  }
+}

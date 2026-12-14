@@ -1,0 +1,1059 @@
+{
+  "phase": "dev3",
+  "arms": {
+    "A": ""
+  },
+  "formats": {
+    "bool": "Return only the single word yes or no. No explanation or formatting.",
+    "int": "Return only the integer answer in decimal digits. No explanation, units or formatting.",
+    "jugs": "Return only a JSON array of moves using these formats: \"fill A\", \"empty B\", \"pour A->B\". Substitute any jug labels A, B, C. If impossible, return only IMPOSSIBLE."
+  },
+  "items": [
+    {
+      "id": "dev3_cover_shift_00",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 1,
+      "slot": 0,
+      "cluster": "dev3_cover_00",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            15,
+            15
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            12,
+            7
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "6",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 15 credits: P, Q, R, S\n2. 2 credits: S\n3. 10 credits: Q, R, T\n4. 4 credits: P, Q, R, T\n5. 8 credits: P, R, T\n6. 14 credits: Q, R\n7. 12 credits: P, Q, R\nWhat is the minimum total cost in credits?",
+      "seed": 33025500
+    },
+    {
+      "id": "dev3_colors_00",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 0,
+      "cluster": "dev3_colors_00",
+      "data": {
+        "start": [
+          5,
+          3,
+          6
+        ],
+        "goal": [
+          7,
+          5,
+          2
+        ],
+        "limit": 4
+      },
+      "gold": "yes",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (5, 3, 6). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (7, 5, 2) after at most 4 moves?",
+      "seed": 33022500
+    },
+    {
+      "id": "dev3_packing_01",
+      "task": "packing",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "dev3_packing_01",
+      "data": {
+        "cap": [
+          15,
+          12,
+          17
+        ],
+        "offers": [
+          [
+            5,
+            4,
+            2,
+            9,
+            1
+          ],
+          [
+            4,
+            4,
+            5,
+            3,
+            3
+          ],
+          [
+            4,
+            2,
+            2,
+            6,
+            3
+          ],
+          [
+            3,
+            1,
+            2,
+            6,
+            3
+          ],
+          [
+            2,
+            4,
+            3,
+            13,
+            3
+          ],
+          [
+            2,
+            4,
+            3,
+            13,
+            2
+          ]
+        ],
+        "certificate": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          2
+        ]
+      },
+      "gold": "44",
+      "question": "A workshop has one shared stock of 15 wood, 12 glass and 17 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (5, 4, 2, 9, 1)\nRecipe 2: (4, 4, 5, 3, 3)\nRecipe 3: (4, 2, 2, 6, 3)\nRecipe 4: (3, 1, 2, 6, 3)\nRecipe 5: (2, 4, 3, 13, 3)\nRecipe 6: (2, 4, 3, 13, 2)\nWhat is the maximum total number of points obtainable?",
+      "seed": 33024600
+    },
+    {
+      "id": "dev3_switch_cost_01",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 1,
+      "cluster": "dev3_panels_01",
+      "data": {
+        "width": 5,
+        "masks": [
+          730,
+          871,
+          783,
+          110,
+          991,
+          147,
+          597,
+          207,
+          791,
+          513,
+          172,
+          564,
+          95,
+          651
+        ],
+        "prices": [
+          18,
+          9,
+          6,
+          14,
+          3,
+          7,
+          13,
+          5,
+          11,
+          5,
+          7,
+          6,
+          10,
+          16
+        ],
+        "target": 136
+      },
+      "gold": "32",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 18, mask 10110|11010\n2. fee 9, mask 11011|00111\n3. fee 6, mask 11000|01111\n4. fee 14, mask 00011|01110\n5. fee 3, mask 11110|11111\n6. fee 7, mask 00100|10011\n7. fee 13, mask 10010|10101\n8. fee 5, mask 00110|01111\n9. fee 11, mask 11000|10111\n10. fee 5, mask 10000|00001\n11. fee 7, mask 00101|01100\n12. fee 6, mask 10001|10100\n13. fee 10, mask 00010|11111\n14. fee 16, mask 10100|01011\nThe exact joint target 00100|01000 is reachable. What is the minimum total fee to reach it?",
+      "seed": 33021510
+    },
+    {
+      "id": "dev3_cover_single_00",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 1,
+      "slot": 0,
+      "cluster": "dev3_cover_00",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            12,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            15,
+            30
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "18",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 12 credits: B, C, E\n2. 4 credits: A, B, C, E\n3. 14 credits: C, E\n4. 2 credits: D\n5. 10 credits: A, C, E\n6. 8 credits: A, B, E\n7. 15 credits: B, C, D, E\nWhat is the minimum total cost in credits?",
+      "seed": 33025500
+    },
+    {
+      "id": "dev3_cover_single_01",
+      "task": "cover_single",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "dev3_cover_01",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            9,
+            93
+          ],
+          [
+            10,
+            83
+          ],
+          [
+            7,
+            101
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            13,
+            88
+          ],
+          [
+            14,
+            63
+          ],
+          [
+            6,
+            124
+          ],
+          [
+            15,
+            60
+          ],
+          [
+            11,
+            82
+          ]
+        ],
+        "mode": "single"
+      },
+      "gold": "37",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks exactly ONE function of your choice from that offer's list. To get two functions from that offer you must buy it twice. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 9 credits: A, C, D, E, G\n2. 10 credits: A, B, E, G\n3. 7 credits: A, C, F, G\n4. 3 credits: B, E\n5. 13 credits: D, E, G\n6. 14 credits: A, B, C, D, E, F\n7. 6 credits: C, D, E, F, G\n8. 15 credits: C, D, E, F\n9. 11 credits: B, E, G\nWhat is the minimum total cost in credits?",
+      "seed": 33025600
+    },
+    {
+      "id": "dev3_switch_cost_03",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 3,
+      "cluster": "dev3_panels_03",
+      "data": {
+        "width": 6,
+        "masks": [
+          3385,
+          3382,
+          125,
+          441,
+          1791,
+          2997,
+          2846,
+          1689,
+          352,
+          2840,
+          3070,
+          2006,
+          159,
+          1820,
+          867,
+          2449,
+          1936
+        ],
+        "prices": [
+          3,
+          13,
+          7,
+          12,
+          4,
+          19,
+          8,
+          4,
+          16,
+          14,
+          9,
+          18,
+          13,
+          13,
+          6,
+          3,
+          11
+        ],
+        "target": 172
+      },
+      "gold": "38",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 3, mask 110100|111001\n2. fee 13, mask 110100|110110\n3. fee 7, mask 000001|111101\n4. fee 12, mask 000110|111001\n5. fee 4, mask 011011|111111\n6. fee 19, mask 101110|110101\n7. fee 8, mask 101100|011110\n8. fee 4, mask 011010|011001\n9. fee 16, mask 000101|100000\n10. fee 14, mask 101100|011000\n11. fee 9, mask 101111|111110\n12. fee 18, mask 011111|010110\n13. fee 13, mask 000010|011111\n14. fee 13, mask 011100|011100\n15. fee 6, mask 001101|100011\n16. fee 3, mask 100110|010001\n17. fee 11, mask 011110|010000\nThe exact joint target 000010|101100 is reachable. What is the minimum total fee to reach it?",
+      "seed": 33021610
+    },
+    {
+      "id": "dev3_colors_02",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 2,
+      "cluster": "dev3_colors_02",
+      "data": {
+        "start": [
+          9,
+          1,
+          20
+        ],
+        "goal": [
+          1,
+          8,
+          21
+        ],
+        "limit": 9
+      },
+      "gold": "yes",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (9, 1, 20). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (1, 8, 21) after at most 9 moves?",
+      "seed": 33022600
+    },
+    {
+      "id": "dev3_jugs_02",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 2,
+      "cluster": "dev3_jugs_02",
+      "data": {
+        "caps": [
+          18,
+          11,
+          22
+        ],
+        "goal": [
+          15,
+          11,
+          10
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill A",
+          "pour A->B",
+          "pour A->C",
+          "fill A",
+          "pour A->C",
+          "empty B",
+          "pour A->B",
+          "pour C->A",
+          "pour A->B",
+          "pour B->C",
+          "pour A->B",
+          "pour C->A",
+          "pour B->C",
+          "fill B"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 18, 11 and 22 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (15, 11, 10) litres in (A, B, C), simultaneously.",
+      "seed": 33023600
+    },
+    {
+      "id": "dev3_switch_cost_02",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 7,
+      "slot": 2,
+      "cluster": "dev3_panels_02",
+      "data": {
+        "width": 6,
+        "masks": [
+          1562,
+          2270,
+          3094,
+          2783,
+          2871,
+          3436,
+          3898,
+          3726,
+          3478,
+          3687,
+          1485,
+          579,
+          988,
+          2766,
+          870,
+          1308,
+          342
+        ],
+        "prices": [
+          4,
+          16,
+          10,
+          18,
+          13,
+          6,
+          19,
+          4,
+          18,
+          14,
+          14,
+          6,
+          14,
+          16,
+          11,
+          14,
+          10
+        ],
+        "target": 1907
+      },
+      "gold": "46",
+      "question": "Two panels of 6 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 4, mask 011000|011010\n2. fee 16, mask 100011|011110\n3. fee 10, mask 110000|010110\n4. fee 18, mask 101011|011111\n5. fee 13, mask 101100|110111\n6. fee 6, mask 110101|101100\n7. fee 19, mask 111100|111010\n8. fee 4, mask 111010|001110\n9. fee 18, mask 110110|010110\n10. fee 14, mask 111001|100111\n11. fee 14, mask 010111|001101\n12. fee 6, mask 001001|000011\n13. fee 14, mask 001111|011100\n14. fee 16, mask 101011|001110\n15. fee 11, mask 001101|100110\n16. fee 14, mask 010100|011100\n17. fee 10, mask 000101|010110\nThe exact joint target 011101|110011 is reachable. What is the minimum total fee to reach it?",
+      "seed": 33021600
+    },
+    {
+      "id": "dev3_colors_03",
+      "task": "colors",
+      "kind": "bool",
+      "level": 3,
+      "slot": 3,
+      "cluster": "dev3_colors_03",
+      "data": {
+        "start": [
+          19,
+          1,
+          10
+        ],
+        "goal": [
+          10,
+          5,
+          15
+        ],
+        "limit": 11
+      },
+      "gold": "no",
+      "question": "A bag contains 30 counters. Counts are always written in the order (red, green, blue). The initial counts are (19, 1, 10). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (10, 5, 15) after at most 11 moves?",
+      "seed": 33022610
+    },
+    {
+      "id": "dev3_jugs_01",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 1,
+      "cluster": "dev3_jugs_01",
+      "data": {
+        "caps": [
+          5,
+          4,
+          17
+        ],
+        "goal": [
+          5,
+          1,
+          13
+        ],
+        "limit": 8
+      },
+      "gold": {
+        "shortest": 8,
+        "certificate": [
+          "fill A",
+          "pour A->B",
+          "empty B",
+          "fill C",
+          "pour C->B",
+          "empty B",
+          "pour A->B",
+          "fill A"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 5, 4 and 17 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 8 moves ending with water volumes exactly (5, 1, 13) litres in (A, B, C), simultaneously.",
+      "seed": 33023510
+    },
+    {
+      "id": "dev3_cover_shared_00",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 1,
+      "slot": 0,
+      "cluster": "dev3_cover_00",
+      "data": {
+        "n": 5,
+        "offers": [
+          [
+            12,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            15,
+            30
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "6",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 12 credits: B, C, E\n2. 4 credits: A, B, C, E\n3. 14 credits: C, E\n4. 2 credits: D\n5. 10 credits: A, C, E\n6. 8 credits: A, B, E\n7. 15 credits: B, C, D, E\nWhat is the minimum total cost in credits?",
+      "seed": 33025500
+    },
+    {
+      "id": "dev3_packing_00",
+      "task": "packing",
+      "kind": "int",
+      "level": 2,
+      "slot": 0,
+      "cluster": "dev3_packing_00",
+      "data": {
+        "cap": [
+          11,
+          14,
+          16
+        ],
+        "offers": [
+          [
+            3,
+            1,
+            1,
+            12,
+            1
+          ],
+          [
+            4,
+            5,
+            4,
+            7,
+            2
+          ],
+          [
+            2,
+            1,
+            5,
+            14,
+            3
+          ],
+          [
+            2,
+            5,
+            2,
+            6,
+            2
+          ],
+          [
+            3,
+            3,
+            4,
+            11,
+            3
+          ]
+        ],
+        "certificate": [
+          1,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      "gold": "54",
+      "question": "A workshop has one shared stock of 11 wood, 14 glass and 16 cloth units. Each use of a recipe consumes the specified units permanently and earns points. Use any nonnegative whole number of copies of each recipe up to its own copy limit. Leftovers are allowed. Nothing is replenished. Each row is (wood cost, glass cost, cloth cost, points per copy, maximum copies).\nRecipe 1: (3, 1, 1, 12, 1)\nRecipe 2: (4, 5, 4, 7, 2)\nRecipe 3: (2, 1, 5, 14, 3)\nRecipe 4: (2, 5, 2, 6, 2)\nRecipe 5: (3, 3, 4, 11, 3)\nWhat is the maximum total number of points obtainable?",
+      "seed": 33024500
+    },
+    {
+      "id": "dev3_cover_shared_01",
+      "task": "cover_shared",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "dev3_cover_01",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            9,
+            93
+          ],
+          [
+            10,
+            83
+          ],
+          [
+            7,
+            101
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            13,
+            88
+          ],
+          [
+            14,
+            63
+          ],
+          [
+            6,
+            124
+          ],
+          [
+            15,
+            60
+          ],
+          [
+            11,
+            82
+          ]
+        ],
+        "mode": "shared"
+      },
+      "gold": "16",
+      "question": "A lab must unlock every function in this list: A, B, C, D, E, F, G. Each offer has a fixed fee. Each purchase unlocks ALL the functions on that offer's list together. Offers may overlap. You may purchase any offers, as often as desired. Fees add. Each row gives the fee and the available functions.\n1. 9 credits: A, C, D, E, G\n2. 10 credits: A, B, E, G\n3. 7 credits: A, C, F, G\n4. 3 credits: B, E\n5. 13 credits: D, E, G\n6. 14 credits: A, B, C, D, E, F\n7. 6 credits: C, D, E, F, G\n8. 15 credits: C, D, E, F\n9. 11 credits: B, E, G\nWhat is the minimum total cost in credits?",
+      "seed": 33025600
+    },
+    {
+      "id": "dev3_jugs_00",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 2,
+      "slot": 0,
+      "cluster": "dev3_jugs_00",
+      "data": {
+        "caps": [
+          6,
+          15,
+          10
+        ],
+        "goal": [
+          3,
+          0,
+          1
+        ],
+        "limit": 9
+      },
+      "gold": {
+        "shortest": 9,
+        "certificate": [
+          "fill A",
+          "pour A->B",
+          "fill C",
+          "pour C->B",
+          "pour B->A",
+          "empty A",
+          "pour B->A",
+          "empty A",
+          "pour B->A"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 6, 15 and 10 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 9 moves ending with water volumes exactly (3, 0, 1) litres in (A, B, C), simultaneously.",
+      "seed": 33023500
+    },
+    {
+      "id": "dev3_cover_shift_01",
+      "task": "cover_shift",
+      "kind": "int",
+      "level": 3,
+      "slot": 1,
+      "cluster": "dev3_cover_01",
+      "data": {
+        "n": 7,
+        "offers": [
+          [
+            9,
+            79
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            15,
+            92
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            6,
+            94
+          ],
+          [
+            11,
+            42
+          ],
+          [
+            10,
+            43
+          ],
+          [
+            7,
+            83
+          ],
+          [
+            14,
+            125
+          ]
+        ],
+        "mode": "shift"
+      },
+      "gold": "16",
+      "question": "A festival must provide a shuttle service to every stop in this list: P, Q, R, S, T, U, V. Each route has a fixed fee. Paying it once serves ALL the stops on that route together. Routes may overlap. You may purchase any routes, as often as desired. Fees add. Each row gives the route fee and the stops it serves.\n1. 9 credits: P, Q, R, S, V\n2. 3 credits: S, U\n3. 15 credits: R, S, T, V\n4. 13 credits: Q, R, S\n5. 6 credits: Q, R, S, T, V\n6. 11 credits: Q, S, U\n7. 10 credits: P, Q, S, U\n8. 7 credits: P, Q, T, V\n9. 14 credits: P, R, S, T, U, V\nWhat is the minimum total cost in credits?",
+      "seed": 33025600
+    },
+    {
+      "id": "dev3_switch_cost_00",
+      "task": "switch_cost",
+      "kind": "int",
+      "level": 6,
+      "slot": 0,
+      "cluster": "dev3_panels_00",
+      "data": {
+        "width": 5,
+        "masks": [
+          504,
+          1004,
+          39,
+          231,
+          530,
+          777,
+          909,
+          488,
+          872,
+          358,
+          649,
+          881,
+          111,
+          258
+        ],
+        "prices": [
+          9,
+          10,
+          8,
+          16,
+          15,
+          2,
+          18,
+          10,
+          2,
+          8,
+          5,
+          2,
+          12,
+          10
+        ],
+        "target": 985
+      },
+      "gold": "43",
+      "question": "Two panels of 5 bits each start at all zeros. Pressing a button once toggles every bit marked 1 in BOTH panels at once, leaving all other bits unchanged. The bar separates the left and right masks. Each press incurs the stated fee once for both panels together. You may press any button repeatedly in any order. Fees add. There are no other moves.\n1. fee 9, mask 01111|11000\n2. fee 10, mask 11111|01100\n3. fee 8, mask 00001|00111\n4. fee 16, mask 00111|00111\n5. fee 15, mask 10000|10010\n6. fee 2, mask 11000|01001\n7. fee 18, mask 11100|01101\n8. fee 10, mask 01111|01000\n9. fee 2, mask 11011|01000\n10. fee 8, mask 01011|00110\n11. fee 5, mask 10100|01001\n12. fee 2, mask 11011|10001\n13. fee 12, mask 00011|01111\n14. fee 10, mask 01000|00010\nThe exact joint target 11110|11001 is reachable. What is the minimum total fee to reach it?",
+      "seed": 33021500
+    },
+    {
+      "id": "dev3_colors_01",
+      "task": "colors",
+      "kind": "bool",
+      "level": 1,
+      "slot": 1,
+      "cluster": "dev3_colors_01",
+      "data": {
+        "start": [
+          8,
+          2,
+          4
+        ],
+        "goal": [
+          0,
+          13,
+          1
+        ],
+        "limit": 8
+      },
+      "gold": "no",
+      "question": "A bag contains 14 counters. Counts are always written in the order (red, green, blue). The initial counts are (8, 2, 4). In one move, pick any two counters of different colours currently present and recolour both to the third colour. Only these two counters change. No counters are added or removed. Can the counts become exactly (0, 13, 1) after at most 8 moves?",
+      "seed": 33022510
+    },
+    {
+      "id": "dev3_jugs_03",
+      "task": "jugs",
+      "kind": "jugs",
+      "level": 4,
+      "slot": 3,
+      "cluster": "dev3_jugs_03",
+      "data": {
+        "caps": [
+          11,
+          26,
+          18
+        ],
+        "goal": [
+          1,
+          2,
+          0
+        ],
+        "limit": 14
+      },
+      "gold": {
+        "shortest": 14,
+        "certificate": [
+          "fill B",
+          "pour B->C",
+          "pour B->A",
+          "pour C->B",
+          "pour A->C",
+          "fill A",
+          "pour A->C",
+          "pour C->B",
+          "empty B",
+          "pour C->B",
+          "fill C",
+          "pour C->B",
+          "empty B",
+          "pour C->B"
+        ]
+      },
+      "question": "Three jugs A, B and C have capacities 11, 26 and 18 litres respectively. All start empty. You have unlimited water and a drain. One move fills one jug completely, empties one jug completely, or pours from one jug into another until the source is empty or the destination is full. No partial pours. Give any sequence of at most 14 moves ending with water volumes exactly (1, 2, 0) litres in (A, B, C), simultaneously.",
+      "seed": 33023610
+    }
+  ],
+  "plan": [
+    [
+      "dev3_cover_shift_00",
+      "A"
+    ],
+    [
+      "dev3_colors_00",
+      "A"
+    ],
+    [
+      "dev3_packing_01",
+      "A"
+    ],
+    [
+      "dev3_switch_cost_01",
+      "A"
+    ],
+    [
+      "dev3_cover_single_00",
+      "A"
+    ],
+    [
+      "dev3_cover_single_01",
+      "A"
+    ],
+    [
+      "dev3_switch_cost_03",
+      "A"
+    ],
+    [
+      "dev3_colors_02",
+      "A"
+    ],
+    [
+      "dev3_jugs_02",
+      "A"
+    ],
+    [
+      "dev3_switch_cost_02",
+      "A"
+    ],
+    [
+      "dev3_colors_03",
+      "A"
+    ],
+    [
+      "dev3_jugs_01",
+      "A"
+    ],
+    [
+      "dev3_cover_shared_00",
+      "A"
+    ],
+    [
+      "dev3_packing_00",
+      "A"
+    ],
+    [
+      "dev3_cover_shared_01",
+      "A"
+    ],
+    [
+      "dev3_jugs_00",
+      "A"
+    ],
+    [
+      "dev3_cover_shift_01",
+      "A"
+    ],
+    [
+      "dev3_switch_cost_00",
+      "A"
+    ],
+    [
+      "dev3_colors_01",
+      "A"
+    ],
+    [
+      "dev3_jugs_03",
+      "A"
+    ]
+  ],
+  "prompts_sha256": {
+    "dev3_cover_shift_00": {
+      "A": "cce161fd9502f32dba7c658ba890ed99d6b37979b675704dbbe8d57135b5601b"
+    },
+    "dev3_colors_00": {
+      "A": "d846a64d37762d4b81edd6e2b170418a9e3e4c5582e1e7a21745558e1ba37d46"
+    },
+    "dev3_packing_01": {
+      "A": "6b4bc43316fb39e52d2e714f1771d860a47c089042f35e9ded712c320b59a6ac"
+    },
+    "dev3_switch_cost_01": {
+      "A": "ba3af2df6d139096ac44251bf42f2d8b6642025db20aa5dbb45d0449ce56ea71"
+    },
+    "dev3_cover_single_00": {
+      "A": "b10ced365c9fc5fe70dd32d616e2a47600cffe8fdf2ed1d768eb32fe5566d2f6"
+    },
+    "dev3_cover_single_01": {
+      "A": "6d94be95061e0d8b74328e1fc14da79de6837aaaba708b6b598874fd6b9dcf89"
+    },
+    "dev3_switch_cost_03": {
+      "A": "79270e72e7d398d43beb42f7f2a3d56ecb61ee9868c6ca23cf1f8b0f292aeaa7"
+    },
+    "dev3_colors_02": {
+      "A": "475fe84b3d202beaf78fb77c3b9802e051ef8763d1deb25e6cd8f47d44915740"
+    },
+    "dev3_jugs_02": {
+      "A": "b43f648fb3e8e903c3173d41c61cedac0dec33601a06106a6cc334de176347d1"
+    },
+    "dev3_switch_cost_02": {
+      "A": "2c90db5135e328795283f096ef3e0b012f06fd88537388b93c12ecba4b9056b2"
+    },
+    "dev3_colors_03": {
+      "A": "c002d6b1ed500e407e895417c8376d74d5e48441241d19fe7fe9af77fdaad4a0"
+    },
+    "dev3_jugs_01": {
+      "A": "a057d30d7fac08a8d0b392a9dc1a1aeca54d1ffc1dbdae12749f620d886d944f"
+    },
+    "dev3_cover_shared_00": {
+      "A": "1eff6f5c9bd0dedc0301265c593a9146ac5d10b43fb65fff32ceec60f34ed1d1"
+    },
+    "dev3_packing_00": {
+      "A": "8cb9a53441250bbfed2a1a0fae55896c8f8dd18e1f2e82128bca96df8a70873f"
+    },
+    "dev3_cover_shared_01": {
+      "A": "10bc037b50814816a80772014d955d99ab94a95bec9c44f4ff8ff9094e95d436"
+    },
+    "dev3_jugs_00": {
+      "A": "0d10b8f065b8dc7f8d54841993a1b45b2c05619232efdb7292750f571ebf139c"
+    },
+    "dev3_cover_shift_01": {
+      "A": "8fd3d71eb10c0ee73e57a0608afecd29d5f14a3a1e84c2bd7c61063e02b41a17"
+    },
+    "dev3_switch_cost_00": {
+      "A": "05d00e6c9d7d2f2dd0e18daa6477b5df619019ab52c1a4e19943dd66d036b004"
+    },
+    "dev3_colors_01": {
+      "A": "047e9ddeec72b0637b0091a60c02663687f47a2b10700c2561802e734154c7f2"
+    },
+    "dev3_jugs_03": {
+      "A": "83ac29346f4b4d0b6c52ca6a7b74979d0a461a2bed2ee7d720559609fc6a99ee"
+    }
+  },
+  "levels": [
+    [
+      6,
+      7
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "seed": 33021500
+}
