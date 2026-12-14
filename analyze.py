@@ -336,7 +336,9 @@ def analyze(n):
         ],
     }
     (out / "summary.json").write_text(
-        json.dumps(summary, indent=2, allow_nan=False) + "\n", encoding="utf8"
+        json.dumps(summary, indent=2, allow_nan=False) + "\n",
+        encoding="utf8",
+        newline="\n",
     )
     print(
         f"Round {n}: {len(test)} test calls, {len(rows) - len(test)} development calls."
