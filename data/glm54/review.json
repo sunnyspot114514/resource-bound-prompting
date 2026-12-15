@@ -1,0 +1,32 @@
+{
+  "claude_code|test|test_colors_07|A": {
+    "credit": 1,
+    "explanation": "Markdown 加粗的 no 与参考答案一致。最短 8 步，高于 7 步上限。",
+    "sha256": "477649de8678e34989e28192a77e71ad17530ca5e6c0caddcb97def6e14015b3"
+  },
+  "claude_code|test|test_colors_00|E": {
+    "credit": 0,
+    "explanation": "将加粗 No 解析为否。目标可在 3 步内达到，符合 4 步限制。",
+    "sha256": "9fe0f4b4bb92ba663dd0608b084259c26bb8c328bce16cf1e9f0bd1b998abd14"
+  },
+  "claude_code|test|test_switch_cost_04|G": {
+    "credit": 0,
+    "explanation": "去除加粗和换行后为 14。枚举全部 16,384 个子集的最小费用为 46，按钮 2、3、4、8、11 可实现。",
+    "sha256": "5c5765250768d7c53a0394f7dcbb1b443c12cdbfaf50f02ce68159136fddad73"
+  },
+  "claude_code|test|test_cover_shift_00|D": {
+    "credit": 0,
+    "explanation": "可见回答没有给出正确最低费用，11 或 20 均不能作为最优答案。完整枚举 128 个子集，路线 2 和 3 的费用之和 13 最低。",
+    "sha256": "52f91ddd2c0421e4280b361904736b8db11186146edf31276df1ee359df3610b"
+  },
+  "claude_code|test|test_colors_03|B": {
+    "credit": 1,
+    "explanation": "首行明确回答 No，附加解释给出最短 12 步，超过 11 步上限。经状态搜索确认，忽略格式和解释计正确。",
+    "sha256": "8efb0483e31344d560e9123a17e553ea57e6f50c4f41a37239dc8a90c0f48f8f"
+  },
+  "direct|test|test_colors_03|E": {
+    "credit": 1,
+    "explanation": "忽略 Markdown 加粗，答案 No 正确。红色数量从 23 减至 11 至少要 12 步，每一步最多减少 1 个。逐层搜索也确认最短解为 12 步，超出 11 步限制。",
+    "sha256": "9fe0f4b4bb92ba663dd0608b084259c26bb8c328bce16cf1e9f0bd1b998abd14"
+  }
+}

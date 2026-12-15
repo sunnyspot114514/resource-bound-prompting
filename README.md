@@ -8,6 +8,8 @@ Can a short instruction inspired by [Euclidean geometry in the asymptotic spectr
 
 **2 rounds · 120 test questions · 1,560 test responses · 4 models in the pilot · 2 complete models in the harder round**
 
+**Supplement · [GLM-5.4 through direct API and Claude Code](results/glm54/README.md)** — 420 matched pairs on the same Round 2 items. These runs are reported separately from the main comparison.
+
 ## 1. The size of the gain depends on the comparison
 
 ![Correct responses for the basic instruction, general control and resource-bound prompt in each round](figures/01_rounds.png)

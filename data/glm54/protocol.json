@@ -1,0 +1,51 @@
+{
+  "model": "glm-5.4",
+  "collection_order": [
+    "claude_code",
+    "direct"
+  ],
+  "development": "data/round2/dev3.json",
+  "formal": "data/round2/test.json",
+  "matched_by": [
+    "phase",
+    "id",
+    "arm"
+  ],
+  "low_effort": true,
+  "max_output_tokens": 8192,
+  "tools": false,
+  "sampling": "provider defaults",
+  "direct": {
+    "endpoint": "https://api.z.ai/api/coding/paas/v4/chat/completions",
+    "payload": {
+      "model": "glm-5.4",
+      "messages": [
+        {
+          "role": "user",
+          "content": "{frozen message}"
+        }
+      ],
+      "reasoning_effort": "low",
+      "thinking": {
+        "type": "enabled"
+      },
+      "max_tokens": 8192,
+      "stream": false
+    }
+  },
+  "claude_code": {
+    "client": "Claude Code 2.1.284",
+    "endpoint": "https://api.z.ai/api/anthropic/v1/messages",
+    "stream": true,
+    "thinking": "adaptive",
+    "output_effort": "low",
+    "system": "First paragraph of the core prompt, plus built-in client identity, date and metadata",
+    "user": "Remainder of core prompt"
+  },
+  "billing": "Z.AI Coding Plan, equivalent USD at published prices. No account-specific billing data.",
+  "rates_per_million": {
+    "uncached": 1.4,
+    "cache_read": 0.26,
+    "output": 4.4
+  }
+}
